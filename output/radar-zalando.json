@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-27",
+  "date": "2026-11-30",
   "quadrants": [
     {
       "name": "Confiance & Régulation"
@@ -38,52 +38,20 @@
       "link": "https://tabbyml.github.io/weight-space-playground/"
     },
     {
-      "label": "Ai--Manus2 Ai Manus",
-      "quadrant": 3,
-      "ring": 2,
-      "moved": 0,
-      "active": true,
-      "link": "https://github.com/topapothecarycanal/ai--manus2.0"
-    },
-    {
-      "label": "Agent-Native Desktop Experience",
+      "label": "Coding Agents",
       "quadrant": 2,
-      "ring": 2,
+      "ring": 0,
       "moved": 2,
       "active": true,
-      "link": "https://github.com/trackersnailgrip/GitHub-Copilot-app"
+      "link": "https://github.com/nexu-io/opengame"
     },
     {
-      "label": "Finding Running Steering",
+      "label": "Mcp Tools",
       "quadrant": 2,
-      "ring": 2,
-      "moved": 0,
-      "active": true,
-      "link": "https://github.com/trackersnailgrip/GitHub-Copilot-app"
-    },
-    {
-      "label": "Github Repositories",
-      "quadrant": 2,
-      "ring": 2,
-      "moved": 0,
-      "active": true,
-      "link": "https://github.com/trackersnailgrip/GitHub-Copilot-app"
-    },
-    {
-      "label": "Github Copilot",
-      "quadrant": 2,
-      "ring": 2,
-      "moved": 2,
-      "active": true,
-      "link": "https://github.com/trackersnailgrip/GitHub-Copilot-app"
-    },
-    {
-      "label": "AI Act",
-      "quadrant": 0,
       "ring": 1,
-      "moved": 0,
+      "moved": 2,
       "active": true,
-      "link": "https://github.com/topapothecarycanal/ai--manus2.0"
+      "link": "https://github.com/CodeGeek04/agent-desktop-fleet"
     },
     {
       "label": "Model Context Protocol",
@@ -91,7 +59,31 @@
       "ring": 0,
       "moved": 0,
       "active": true,
-      "link": "https://github.com/erkamyaman/rust-anything"
+      "link": "https://github.com/nexu-io/opengame"
+    },
+    {
+      "label": "Sues Openai",
+      "quadrant": 0,
+      "ring": 2,
+      "moved": 2,
+      "active": true,
+      "link": "https://www.nytimes.com/2026/11/16/technology/california-openai-ai-safety.html"
+    },
+    {
+      "label": "Ai Assistants",
+      "quadrant": 2,
+      "ring": 0,
+      "moved": 2,
+      "active": true,
+      "link": "https://github.com/sol1560/Captae"
+    },
+    {
+      "label": "Robotic Manipulation",
+      "quadrant": 2,
+      "ring": 3,
+      "moved": 2,
+      "active": true,
+      "link": "http://arxiv.org/abs/2611.37948v1"
     },
     {
       "label": "Speculative decoding",
@@ -102,22 +94,6 @@
       "link": "https://github.com/sybil-solutions/inference-optimisation-skill"
     },
     {
-      "label": "Quantization 1-4 bits",
-      "quadrant": 1,
-      "ring": 0,
-      "moved": 0,
-      "active": true,
-      "link": "https://github.com/sybil-solutions/inference-optimisation-skill"
-    },
-    {
-      "label": "Interpretability",
-      "quadrant": 0,
-      "ring": 0,
-      "moved": 0,
-      "active": true,
-      "link": "https://github.com/manuelgscom/inside-llm"
-    },
-    {
       "label": "Computer use",
       "quadrant": 2,
       "ring": 1,
@@ -126,12 +102,28 @@
       "link": "https://github.com/w01fb0ss/PiBot"
     },
     {
-      "label": "On-device AI",
+      "label": "Quantization 1-4 bits",
       "quadrant": 1,
-      "ring": 1,
+      "ring": 0,
       "moved": 0,
       "active": true,
       "link": "https://github.com/sybil-solutions/inference-optimisation-skill"
+    },
+    {
+      "label": "On-device AI",
+      "quadrant": 1,
+      "ring": 0,
+      "moved": 1,
+      "active": true,
+      "link": "https://github.com/sybil-solutions/inference-optimisation-skill"
+    },
+    {
+      "label": "Prompt injection",
+      "quadrant": 0,
+      "ring": 0,
+      "moved": 0,
+      "active": true,
+      "link": "https://github.com/1276486/ZERO-X-Bypass-Jailbreak"
     },
     {
       "label": "RAG",
@@ -142,12 +134,20 @@
       "link": "https://github.com/ntu0831/RAG-MCP-Server"
     },
     {
-      "label": "Prompt injection",
-      "quadrant": 0,
-      "ring": 0,
+      "label": "World Models",
+      "quadrant": 3,
+      "ring": 2,
       "moved": 2,
       "active": true,
-      "link": "https://github.com/1276486/ZERO-X-Bypass-Jailbreak"
+      "link": "https://news.ycombinator.com/item?id=50542286"
+    },
+    {
+      "label": "AI Act",
+      "quadrant": 0,
+      "ring": 1,
+      "moved": 0,
+      "active": true,
+      "link": "https://github.com/abodeahsz00az-cmd/ai--manus2.0"
     }
   ]
 }
