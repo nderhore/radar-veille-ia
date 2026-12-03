@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "quadrants": [
     {
       "name": "Confiance & Régulation"
@@ -54,14 +54,6 @@
       "link": "https://github.com/CodeGeek04/agent-desktop-fleet"
     },
     {
-      "label": "Ai Assistants",
-      "quadrant": 2,
-      "ring": 0,
-      "moved": 0,
-      "active": true,
-      "link": "https://github.com/sol1560/Captae"
-    },
-    {
       "label": "Robotic Manipulation",
       "quadrant": 2,
       "ring": 3,
@@ -70,12 +62,12 @@
       "link": "http://arxiv.org/abs/2611.37948v1"
     },
     {
-      "label": "Speculative decoding",
+      "label": "Quantization 1-4 bits",
       "quadrant": 1,
-      "ring": 1,
+      "ring": 0,
       "moved": 0,
       "active": true,
-      "link": "https://github.com/enwove/flyx"
+      "link": "https://arxiv.org/abs/2611.34924"
     },
     {
       "label": "Computer use",
@@ -94,28 +86,28 @@
       "link": "https://github.com/abenalisrandolph/riverse-ai-agent"
     },
     {
-      "label": "Quantization 1-4 bits",
+      "label": "Speculative decoding",
       "quadrant": 1,
-      "ring": 0,
+      "ring": 1,
       "moved": 0,
       "active": true,
-      "link": "https://arxiv.org/abs/2611.34924"
+      "link": "https://github.com/enwove/flyx"
     },
     {
-      "label": "Prompt injection",
+      "label": "Interpretability",
       "quadrant": 0,
       "ring": 0,
-      "moved": 0,
-      "active": true,
-      "link": "https://github.com/1276486/ZERO-X-Bypass-Jailbreak"
-    },
-    {
-      "label": "Anthropic S",
-      "quadrant": 0,
-      "ring": 2,
       "moved": 2,
       "active": true,
-      "link": "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off"
+      "link": "https://github.com/NandhaKishorM/sthiti"
+    },
+    {
+      "label": "Machine unlearning",
+      "quadrant": 0,
+      "ring": 3,
+      "moved": 0,
+      "active": true,
+      "link": "http://arxiv.org/abs/2612.03711v1"
     },
     {
       "label": "RAG",
@@ -126,28 +118,36 @@
       "link": "https://github.com/ntu0831/RAG-MCP-Server"
     },
     {
-      "label": "World Models",
-      "quadrant": 3,
+      "label": "Anthropic S",
+      "quadrant": 0,
       "ring": 2,
       "moved": 0,
       "active": true,
-      "link": "https://news.ycombinator.com/item?id=50542286"
+      "link": "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off"
+    },
+    {
+      "label": "World Models",
+      "quadrant": 3,
+      "ring": 3,
+      "moved": -1,
+      "active": true,
+      "link": "http://arxiv.org/abs/2612.03945v1"
+    },
+    {
+      "label": "Prompt injection",
+      "quadrant": 0,
+      "ring": 0,
+      "moved": 0,
+      "active": true,
+      "link": "https://github.com/capture0x/redwitness"
     },
     {
       "label": "Mixture of Experts",
       "quadrant": 3,
       "ring": 3,
-      "moved": 2,
+      "moved": 0,
       "active": true,
-      "link": "http://arxiv.org/abs/2611.37751v1"
-    },
-    {
-      "label": "Machine unlearning",
-      "quadrant": 0,
-      "ring": 3,
-      "moved": 2,
-      "active": true,
-      "link": "http://arxiv.org/abs/2611.37104v1"
+      "link": "http://arxiv.org/abs/2612.04220v1"
     }
   ]
 }
