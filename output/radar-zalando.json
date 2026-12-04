@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "quadrants": [
     {
       "name": "Confiance & Régulation"
@@ -30,28 +30,20 @@
   ],
   "entries": [
     {
-      "label": "Weight-Space Programming",
-      "quadrant": 3,
-      "ring": 2,
-      "moved": 0,
-      "active": true,
-      "link": "https://tabbyml.github.io/weight-space-playground/"
-    },
-    {
       "label": "Model Context Protocol",
       "quadrant": 2,
       "ring": 0,
       "moved": 0,
       "active": true,
-      "link": "https://github.com/nexu-io/opengame"
+      "link": "https://github.com/wrong-nebula/forma"
     },
     {
-      "label": "Mcp Tools",
+      "label": "Video Generation",
       "quadrant": 2,
       "ring": 1,
-      "moved": 0,
+      "moved": 2,
       "active": true,
-      "link": "https://github.com/CodeGeek04/agent-desktop-fleet"
+      "link": "https://github.com/local-uncensored-ai/darknode-local-uncensored-ai"
     },
     {
       "label": "Robotic Manipulation",
@@ -59,31 +51,7 @@
       "ring": 3,
       "moved": 0,
       "active": true,
-      "link": "http://arxiv.org/abs/2611.37948v1"
-    },
-    {
-      "label": "Quantization 1-4 bits",
-      "quadrant": 1,
-      "ring": 0,
-      "moved": 0,
-      "active": true,
-      "link": "https://arxiv.org/abs/2611.34924"
-    },
-    {
-      "label": "Computer use",
-      "quadrant": 2,
-      "ring": 1,
-      "moved": 0,
-      "active": true,
-      "link": "https://github.com/w01fb0ss/PiBot"
-    },
-    {
-      "label": "On-device AI",
-      "quadrant": 1,
-      "ring": 0,
-      "moved": 0,
-      "active": true,
-      "link": "https://github.com/abenalisrandolph/riverse-ai-agent"
+      "link": "http://arxiv.org/abs/2612.05107v1"
     },
     {
       "label": "Speculative decoding",
@@ -94,10 +62,42 @@
       "link": "https://github.com/enwove/flyx"
     },
     {
+      "label": "Computer use",
+      "quadrant": 2,
+      "ring": 1,
+      "moved": 0,
+      "active": true,
+      "link": "https://github.com/w01fb0ss/PiBot"
+    },
+    {
+      "label": "Mixture of Experts",
+      "quadrant": 3,
+      "ring": 2,
+      "moved": 1,
+      "active": true,
+      "link": "https://github.com/MiniMax-AI/MiniMax-M4"
+    },
+    {
+      "label": "Quantization 1-4 bits",
+      "quadrant": 1,
+      "ring": 0,
+      "moved": 0,
+      "active": true,
+      "link": "https://arxiv.org/abs/2611.34924"
+    },
+    {
+      "label": "On-device AI",
+      "quadrant": 1,
+      "ring": 0,
+      "moved": 0,
+      "active": true,
+      "link": "https://github.com/abenalisrandolph/riverse-ai-agent"
+    },
+    {
       "label": "Interpretability",
       "quadrant": 0,
       "ring": 0,
-      "moved": 2,
+      "moved": 0,
       "active": true,
       "link": "https://github.com/NandhaKishorM/sthiti"
     },
@@ -107,7 +107,15 @@
       "ring": 3,
       "moved": 0,
       "active": true,
-      "link": "http://arxiv.org/abs/2612.03711v1"
+      "link": "http://arxiv.org/abs/2612.05616v1"
+    },
+    {
+      "label": "World Models",
+      "quadrant": 3,
+      "ring": 3,
+      "moved": 0,
+      "active": true,
+      "link": "http://arxiv.org/abs/2612.05986v1"
     },
     {
       "label": "RAG",
@@ -115,23 +123,7 @@
       "ring": 0,
       "moved": 0,
       "active": true,
-      "link": "https://github.com/ntu0831/RAG-MCP-Server"
-    },
-    {
-      "label": "Anthropic S",
-      "quadrant": 0,
-      "ring": 2,
-      "moved": 0,
-      "active": true,
-      "link": "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off"
-    },
-    {
-      "label": "World Models",
-      "quadrant": 3,
-      "ring": 3,
-      "moved": -1,
-      "active": true,
-      "link": "http://arxiv.org/abs/2612.03945v1"
+      "link": "https://github.com/svetlovtech/capsa"
     },
     {
       "label": "Prompt injection",
@@ -142,12 +134,20 @@
       "link": "https://github.com/capture0x/redwitness"
     },
     {
-      "label": "Mixture of Experts",
+      "label": "Small Language Models",
       "quadrant": 3,
       "ring": 3,
-      "moved": 0,
+      "moved": 2,
       "active": true,
-      "link": "http://arxiv.org/abs/2612.04220v1"
+      "link": "http://arxiv.org/abs/2612.05680v1"
+    },
+    {
+      "label": "Test-time compute",
+      "quadrant": 3,
+      "ring": 3,
+      "moved": 2,
+      "active": true,
+      "link": "http://arxiv.org/abs/2612.05094v1"
     }
   ]
 }
