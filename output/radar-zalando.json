@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "quadrants": [
     {
       "name": "Confiance & Régulation"
@@ -35,45 +35,21 @@
       "ring": 0,
       "moved": 0,
       "active": true,
-      "link": "https://github.com/wrong-nebula/forma"
+      "link": "https://github.com/wrong-nebula/sculta"
     },
     {
-      "label": "Video Generation",
+      "label": "Amazon Ergo",
       "quadrant": 2,
       "ring": 1,
       "moved": 2,
       "active": true,
-      "link": "https://github.com/local-uncensored-ai/darknode-local-uncensored-ai"
-    },
-    {
-      "label": "Robotic Manipulation",
-      "quadrant": 2,
-      "ring": 3,
-      "moved": 0,
-      "active": true,
-      "link": "http://arxiv.org/abs/2612.05107v1"
-    },
-    {
-      "label": "Speculative decoding",
-      "quadrant": 1,
-      "ring": 1,
-      "moved": 0,
-      "active": true,
-      "link": "https://github.com/enwove/flyx"
-    },
-    {
-      "label": "Computer use",
-      "quadrant": 2,
-      "ring": 1,
-      "moved": 0,
-      "active": true,
-      "link": "https://github.com/w01fb0ss/PiBot"
+      "link": "https://www.aboutamazon.com/amazon-ergo"
     },
     {
       "label": "Mixture of Experts",
       "quadrant": 3,
       "ring": 2,
-      "moved": 1,
+      "moved": 0,
       "active": true,
       "link": "https://github.com/MiniMax-AI/MiniMax-M4"
     },
@@ -86,12 +62,12 @@
       "link": "https://arxiv.org/abs/2611.34924"
     },
     {
-      "label": "On-device AI",
-      "quadrant": 1,
-      "ring": 0,
+      "label": "Computer use",
+      "quadrant": 2,
+      "ring": 1,
       "moved": 0,
       "active": true,
-      "link": "https://github.com/abenalisrandolph/riverse-ai-agent"
+      "link": "https://github.com/sarvarbekabdupattoyev/dictator-win"
     },
     {
       "label": "Interpretability",
@@ -102,20 +78,28 @@
       "link": "https://github.com/NandhaKishorM/sthiti"
     },
     {
-      "label": "Machine unlearning",
-      "quadrant": 0,
-      "ring": 3,
-      "moved": 0,
-      "active": true,
-      "link": "http://arxiv.org/abs/2612.05616v1"
-    },
-    {
       "label": "World Models",
       "quadrant": 3,
       "ring": 3,
       "moved": 0,
       "active": true,
-      "link": "http://arxiv.org/abs/2612.05986v1"
+      "link": "http://arxiv.org/abs/2612.07818v1"
+    },
+    {
+      "label": "AI Act",
+      "quadrant": 0,
+      "ring": 1,
+      "moved": 2,
+      "active": true,
+      "link": "https://github.com/dongtl/hivescope-agent"
+    },
+    {
+      "label": "On-device AI",
+      "quadrant": 1,
+      "ring": 0,
+      "moved": 0,
+      "active": true,
+      "link": "https://github.com/abenalisrandolph/riverse-ai-agent"
     },
     {
       "label": "RAG",
@@ -134,20 +118,36 @@
       "link": "https://github.com/capture0x/redwitness"
     },
     {
+      "label": "Machine unlearning",
+      "quadrant": 0,
+      "ring": 3,
+      "moved": 0,
+      "active": true,
+      "link": "http://arxiv.org/abs/2612.06673v1"
+    },
+    {
+      "label": "Speculative decoding",
+      "quadrant": 1,
+      "ring": 3,
+      "moved": -1,
+      "active": true,
+      "link": "http://arxiv.org/abs/2612.06227v1"
+    },
+    {
       "label": "Small Language Models",
       "quadrant": 3,
       "ring": 3,
-      "moved": 2,
+      "moved": 0,
       "active": true,
-      "link": "http://arxiv.org/abs/2612.05680v1"
+      "link": "http://arxiv.org/abs/2612.07314v1"
     },
     {
-      "label": "Test-time compute",
+      "label": "Diffusion LLM",
       "quadrant": 3,
       "ring": 3,
       "moved": 2,
       "active": true,
-      "link": "http://arxiv.org/abs/2612.05094v1"
+      "link": "http://arxiv.org/abs/2612.06732v1"
     }
   ]
 }

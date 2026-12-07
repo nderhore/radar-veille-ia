@@ -11,14 +11,14 @@ th, td { text-align:left; padding:6px 8px; border-bottom:1px solid var(--line); 
 a { color:inherit; } h1 { font-size:1.6rem; }
 </style></head><body><main>
 <p><a href="index.html">Retour au radar</a></p>
-<h1>Note de veille du radar d'innovation IA (arrêté au 2026-12-04)</h1>
+<h1>Note de veille du radar d'innovation IA (arrêté au 2026-12-07)</h1>
 <table>
 <tr><th>Rubrique</th><th>Valeur</th></tr>
 <tr><td>Émetteur</td><td>Cellule veille et prospective, direction technique</td></tr>
 <tr><td>Destinataires</td><td>CODIR, Direction technique, Product managers</td></tr>
 <tr><td>Version du protocole</td><td>1.0.0</td></tr>
 <tr><td>Méthode de qualification</td><td>heuristique</td></tr>
-<tr><td>Corpus</td><td>2748 signaux récents, 13373 signaux de référence</td></tr>
+<tr><td>Corpus</td><td>2614 signaux récents, 13199 signaux de référence</td></tr>
 <tr><td>Classification</td><td>Diffusion restreinte (interne)</td></tr>
 </table>
 <h2>1. Synthèse exécutive</h2>
@@ -29,28 +29,28 @@ a { color:inherit; } h1 { font-size:1.6rem; }
 </ul>
 <h2>2. Mouvements depuis le radar précédent</h2>
 <ul>
-<li>Entrées nouvelles : Video Generation, Small Language Models, Test-time compute</li>
-<li>Rapprochements du centre : Mixture of Experts</li>
-<li>Éloignements : aucun</li>
+<li>Entrées nouvelles : Amazon Ergo, AI Act, Diffusion LLM</li>
+<li>Rapprochements du centre : aucun</li>
+<li>Éloignements : Speculative decoding</li>
 </ul>
 <h2>3. Tableau du radar</h2>
 <table>
 <tr><th>Sujet</th><th>Quadrant</th><th>Anneau</th><th>TRL</th><th>Type</th><th>Impact</th><th>Confiance</th><th>Indice</th><th>Mouvement</th></tr>
-<tr><td>Model Context Protocol</td><td>Agents &amp; Applications</td><td>Agir</td><td>7</td><td>incrémentale</td><td>5/5</td><td>3/5</td><td>0.491</td><td>stable</td></tr>
-<tr><td>Quantization 1-4 bits</td><td>Infrastructure &amp; Outillage</td><td>Agir</td><td>7</td><td>incrémentale</td><td>4/5</td><td>3/5</td><td>0.250</td><td>stable</td></tr>
-<tr><td>Interpretability</td><td>Confiance &amp; Régulation</td><td>Agir</td><td>7</td><td>incrémentale</td><td>4/5</td><td>3/5</td><td>0.237</td><td>stable</td></tr>
-<tr><td>On-device AI</td><td>Infrastructure &amp; Outillage</td><td>Agir</td><td>7</td><td>incrémentale</td><td>3/5</td><td>3/5</td><td>0.247</td><td>stable</td></tr>
-<tr><td>RAG</td><td>Infrastructure &amp; Outillage</td><td>Agir</td><td>7</td><td>incrémentale</td><td>2/5</td><td>3/5</td><td>0.156</td><td>stable</td></tr>
-<tr><td>Prompt injection</td><td>Confiance &amp; Régulation</td><td>Agir</td><td>7</td><td>incrémentale</td><td>2/5</td><td>3/5</td><td>0.147</td><td>stable</td></tr>
-<tr><td>Computer use</td><td>Agents &amp; Applications</td><td>Préparer</td><td>5</td><td>incrémentale</td><td>4/5</td><td>3/5</td><td>0.292</td><td>stable</td></tr>
-<tr><td>Speculative decoding</td><td>Infrastructure &amp; Outillage</td><td>Préparer</td><td>5</td><td>incrémentale</td><td>3/5</td><td>3/5</td><td>0.330</td><td>stable</td></tr>
-<tr><td>Video Generation</td><td>Agents &amp; Applications</td><td>Préparer</td><td>5</td><td>incrémentale</td><td>1/5</td><td>3/5</td><td>0.432</td><td>nouveau</td></tr>
-<tr><td>Mixture of Experts</td><td>Modèles &amp; Techniques</td><td>Explorer</td><td>4</td><td>incrémentale</td><td>5/5</td><td>3/5</td><td>0.257</td><td>rapproché du centre</td></tr>
-<tr><td>Robotic Manipulation</td><td>Agents &amp; Applications</td><td>Surveiller</td><td>3</td><td>incrémentale</td><td>1/5</td><td>3/5</td><td>0.384</td><td>stable</td></tr>
-<tr><td>Machine unlearning</td><td>Confiance &amp; Régulation</td><td>Surveiller</td><td>3</td><td>incrémentale</td><td>1/5</td><td>2/5</td><td>0.207</td><td>stable</td></tr>
-<tr><td>World Models</td><td>Modèles &amp; Techniques</td><td>Surveiller</td><td>3</td><td>incrémentale</td><td>1/5</td><td>2/5</td><td>0.176</td><td>stable</td></tr>
-<tr><td>Small Language Models</td><td>Modèles &amp; Techniques</td><td>Surveiller</td><td>3</td><td>incrémentale</td><td>1/5</td><td>2/5</td><td>0.075</td><td>nouveau</td></tr>
-<tr><td>Test-time compute</td><td>Modèles &amp; Techniques</td><td>Surveiller</td><td>3</td><td>incrémentale</td><td>1/5</td><td>2/5</td><td>0.064</td><td>nouveau</td></tr>
+<tr><td>Model Context Protocol</td><td>Agents &amp; Applications</td><td>Agir</td><td>7</td><td>incrémentale</td><td>5/5</td><td>3/5</td><td>0.488</td><td>stable</td></tr>
+<tr><td>Quantization 1-4 bits</td><td>Infrastructure &amp; Outillage</td><td>Agir</td><td>7</td><td>incrémentale</td><td>4/5</td><td>3/5</td><td>0.248</td><td>stable</td></tr>
+<tr><td>Interpretability</td><td>Confiance &amp; Régulation</td><td>Agir</td><td>7</td><td>incrémentale</td><td>4/5</td><td>3/5</td><td>0.233</td><td>stable</td></tr>
+<tr><td>On-device AI</td><td>Infrastructure &amp; Outillage</td><td>Agir</td><td>7</td><td>incrémentale</td><td>2/5</td><td>3/5</td><td>0.206</td><td>stable</td></tr>
+<tr><td>RAG</td><td>Infrastructure &amp; Outillage</td><td>Agir</td><td>7</td><td>incrémentale</td><td>2/5</td><td>3/5</td><td>0.196</td><td>stable</td></tr>
+<tr><td>Prompt injection</td><td>Confiance &amp; Régulation</td><td>Agir</td><td>7</td><td>incrémentale</td><td>2/5</td><td>3/5</td><td>0.190</td><td>stable</td></tr>
+<tr><td>AI Act</td><td>Confiance &amp; Régulation</td><td>Préparer</td><td>5</td><td>incrémentale</td><td>4/5</td><td>3/5</td><td>0.207</td><td>nouveau</td></tr>
+<tr><td>Amazon Ergo</td><td>Agents &amp; Applications</td><td>Préparer</td><td>5</td><td>radicale</td><td>3/5</td><td>3/5</td><td>0.447</td><td>nouveau</td></tr>
+<tr><td>Computer use</td><td>Agents &amp; Applications</td><td>Préparer</td><td>5</td><td>incrémentale</td><td>3/5</td><td>3/5</td><td>0.242</td><td>stable</td></tr>
+<tr><td>Mixture of Experts</td><td>Modèles &amp; Techniques</td><td>Explorer</td><td>4</td><td>incrémentale</td><td>5/5</td><td>3/5</td><td>0.277</td><td>stable</td></tr>
+<tr><td>World Models</td><td>Modèles &amp; Techniques</td><td>Surveiller</td><td>3</td><td>incrémentale</td><td>1/5</td><td>2/5</td><td>0.211</td><td>stable</td></tr>
+<tr><td>Machine unlearning</td><td>Confiance &amp; Régulation</td><td>Surveiller</td><td>3</td><td>incrémentale</td><td>1/5</td><td>2/5</td><td>0.173</td><td>stable</td></tr>
+<tr><td>Speculative decoding</td><td>Infrastructure &amp; Outillage</td><td>Surveiller</td><td>3</td><td>incrémentale</td><td>1/5</td><td>2/5</td><td>0.119</td><td>éloigné du centre</td></tr>
+<tr><td>Small Language Models</td><td>Modèles &amp; Techniques</td><td>Surveiller</td><td>3</td><td>incrémentale</td><td>1/5</td><td>2/5</td><td>0.066</td><td>stable</td></tr>
+<tr><td>Diffusion LLM</td><td>Modèles &amp; Techniques</td><td>Surveiller</td><td>3</td><td>incrémentale</td><td>1/5</td><td>2/5</td><td>0.061</td><td>nouveau</td></tr>
 </table>
 <p>Lecture des colonnes :</p>
 <ul>
@@ -66,198 +66,198 @@ a { color:inherit; } h1 { font-size:1.6rem; }
 <h2>4. Fiches d'analyse</h2>
 <h3>Model Context Protocol</h3>
 <p><em>Agents &amp; Applications, Agir (0–6 mois), TRL 7</em></p>
-<p><strong>Analyse.</strong> Axe KIT-2 « Agents autonomes et automatisation des processus métier ». 95 documents récents contre 299 sur la période de référence : sujet en forte accélération (G² = 13.0, significatif). Présent dans : recherche, code ouvert, communauté ; maturité estimée TRL 7. Enjeu pour l'organisation : Nouvelles offres d'automatisation de bout en bout pour nos clients ; menace sur nos prestations à faible valeur ajoutée.</p>
+<p><strong>Analyse.</strong> Axe KIT-2 « Agents autonomes et automatisation des processus métier ». 102 documents récents contre 303 sur la période de référence : sujet en forte accélération (G² = 20.1, significatif). Présent dans : recherche, code ouvert, communauté ; maturité estimée TRL 7. Enjeu pour l'organisation : Nouvelles offres d'automatisation de bout en bout pour nos clients ; menace sur nos prestations à faible valeur ajoutée.</p>
 <p><strong>Action recommandée.</strong> Décider (KIQ-2.2) : instruire au prochain comité radar une décision d'investissement ou d'industrialisation, avec chiffrage du gain attendu et désignation d'un responsable. Question à éclairer : Quels standards d'interopérabilité entre agents s'imposent (MCP, A2A, etc.) ?</p>
 <p><strong>KIQ adressées.</strong> KIQ-2.2 : Quels standards d'interopérabilité entre agents s'imposent (MCP, A2A, etc.) ?</p>
 <p><strong>Preuves.</strong></p>
 <ul>
+<li><a href="https://github.com/wrong-nebula/sculta" rel="noopener noreferrer">https://github.com/wrong-nebula/sculta</a></li>
 <li><a href="https://github.com/wrong-nebula/forma" rel="noopener noreferrer">https://github.com/wrong-nebula/forma</a></li>
 <li><a href="https://github.com/nexu-io/opengame" rel="noopener noreferrer">https://github.com/nexu-io/opengame</a></li>
+<li><a href="https://github.com/okimesem1983/blender-ai-mcp-addon" rel="noopener noreferrer">https://github.com/okimesem1983/blender-ai-mcp-addon</a></li>
 <li><a href="https://github.com/sol1560/Captae" rel="noopener noreferrer">https://github.com/sol1560/Captae</a></li>
-<li><a href="https://github.com/erkamyaman/safe-anything" rel="noopener noreferrer">https://github.com/erkamyaman/safe-anything</a></li>
-<li><a href="https://techstackups.com/articles/google-workspace-ai-agents-mcp/" rel="noopener noreferrer">https://techstackups.com/articles/google-workspace-ai-agents-mcp/</a></li>
 </ul>
 <h3>Quantization 1-4 bits</h3>
 <p><em>Infrastructure &amp; Outillage, Agir (0–6 mois), TRL 7</em></p>
-<p><strong>Analyse.</strong> Axe KIT-3 « Infrastructure, inférence, coûts et outillage MLOps/LLMOps ». 63 documents récents contre 389 sur la période de référence : sujet stable (G² = -3.3). Présent dans : recherche, code ouvert, communauté ; maturité estimée TRL 7. Enjeu pour l'organisation : Baisse du coût d'inférence et hébergement souverain : marge des offres IA et réponse aux exigences clients.</p>
+<p><strong>Analyse.</strong> Axe KIT-3 « Infrastructure, inférence, coûts et outillage MLOps/LLMOps ». 65 documents récents contre 366 sur la période de référence : sujet stable (G² = -0.7). Présent dans : recherche, code ouvert, communauté ; maturité estimée TRL 7. Enjeu pour l'organisation : Baisse du coût d'inférence et hébergement souverain : marge des offres IA et réponse aux exigences clients.</p>
 <p><strong>Action recommandée.</strong> Décider (KIQ-3.1) : instruire au prochain comité radar une décision d'investissement ou d'industrialisation, avec chiffrage du gain attendu et désignation d'un responsable. Question à éclairer : Quelle trajectoire du coût d'inférence par million de tokens à 18 mois ?</p>
 <p><strong>KIQ adressées.</strong> KIQ-3.1 : Quelle trajectoire du coût d'inférence par million de tokens à 18 mois ?</p>
 <p><strong>Preuves.</strong></p>
 <ul>
 <li><a href="https://arxiv.org/abs/2611.34924" rel="noopener noreferrer">https://arxiv.org/abs/2611.34924</a></li>
 <li><a href="https://github.com/zellige-ai/basinkv" rel="noopener noreferrer">https://github.com/zellige-ai/basinkv</a></li>
+<li><a href="https://arxiv.org/abs/2612.00568" rel="noopener noreferrer">https://arxiv.org/abs/2612.00568</a></li>
 <li><a href="https://github.com/Morrowmake/fitq" rel="noopener noreferrer">https://github.com/Morrowmake/fitq</a></li>
-<li><a href="http://arxiv.org/abs/2612.05825v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.05825v1</a></li>
-<li><a href="http://arxiv.org/abs/2612.04985v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.04985v1</a></li>
+<li><a href="https://github.com/SergiioB/xe-serve" rel="noopener noreferrer">https://github.com/SergiioB/xe-serve</a></li>
 </ul>
 <h3>Interpretability</h3>
 <p><em>Confiance &amp; Régulation, Agir (0–6 mois), TRL 7</em></p>
-<p><strong>Analyse.</strong> Axe KIT-4 « Sécurité, fiabilité, conformité réglementaire et éthique de l'IA ». 29 documents récents contre 147 sur la période de référence : sujet stable (G² = -0.0). Présent dans : recherche, code ouvert ; maturité estimée TRL 7. Enjeu pour l'organisation : Conformité (AI Act, RGPD) et sécurité de nos produits IA : condition d'accès aux marchés santé et public.</p>
+<p><strong>Analyse.</strong> Axe KIT-4 « Sécurité, fiabilité, conformité réglementaire et éthique de l'IA ». 26 documents récents contre 146 sur la période de référence : sujet stable (G² = -0.3). Présent dans : recherche, code ouvert ; maturité estimée TRL 7. Enjeu pour l'organisation : Conformité (AI Act, RGPD) et sécurité de nos produits IA : condition d'accès aux marchés santé et public.</p>
 <p><strong>Action recommandée.</strong> Décider (KIQ-4.1) : instruire au prochain comité radar une décision d'investissement ou d'industrialisation, avec chiffrage du gain attendu et désignation d'un responsable. Question à éclairer : Quelles obligations de l'AI Act s'appliquent à nos produits et à quelle échéance ?</p>
 <p><strong>KIQ adressées.</strong> KIQ-4.1 : Quelles obligations de l'AI Act s'appliquent à nos produits et à quelle échéance ?</p>
 <p><strong>Preuves.</strong></p>
 <ul>
 <li><a href="https://github.com/NandhaKishorM/sthiti" rel="noopener noreferrer">https://github.com/NandhaKishorM/sthiti</a></li>
-<li><a href="http://arxiv.org/abs/2612.04835v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.04835v1</a></li>
-<li><a href="http://arxiv.org/abs/2612.03206v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.03206v1</a></li>
-<li><a href="http://arxiv.org/abs/2612.02560v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.02560v1</a></li>
-<li><a href="http://arxiv.org/abs/2612.02381v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.02381v1</a></li>
+<li><a href="http://arxiv.org/abs/2612.07896v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.07896v1</a></li>
+<li><a href="http://arxiv.org/abs/2612.07865v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.07865v1</a></li>
+<li><a href="http://arxiv.org/abs/2612.07587v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.07587v1</a></li>
+<li><a href="http://arxiv.org/abs/2612.06646v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.06646v1</a></li>
 </ul>
 <h3>On-device AI</h3>
 <p><em>Infrastructure &amp; Outillage, Agir (0–6 mois), TRL 7</em></p>
-<p><strong>Analyse.</strong> Axe KIT-3 « Infrastructure, inférence, coûts et outillage MLOps/LLMOps ». 27 documents récents contre 114 sur la période de référence : sujet en progression (G² = 0.4, non significatif). Présent dans : recherche, code ouvert, presse ; maturité estimée TRL 7. Enjeu pour l'organisation : Baisse du coût d'inférence et hébergement souverain : marge des offres IA et réponse aux exigences clients.</p>
+<p><strong>Analyse.</strong> Axe KIT-3 « Infrastructure, inférence, coûts et outillage MLOps/LLMOps ». 23 documents récents contre 108 sur la période de référence : sujet en progression (G² = 0.1, non significatif). Présent dans : recherche, code ouvert, presse ; maturité estimée TRL 7. Enjeu pour l'organisation : Baisse du coût d'inférence et hébergement souverain : marge des offres IA et réponse aux exigences clients.</p>
 <p><strong>Action recommandée.</strong> Décider (KIQ-3.2) : instruire au prochain comité radar une décision d'investissement ou d'industrialisation, avec chiffrage du gain attendu et désignation d'un responsable. Question à éclairer : Quelles technologies permettent une IA souveraine ou embarquée (on-device) ?</p>
 <p><strong>KIQ adressées.</strong> KIQ-3.2 : Quelles technologies permettent une IA souveraine ou embarquée (on-device) ?</p>
 <p><strong>Preuves.</strong></p>
 <ul>
 <li><a href="https://github.com/abenalisrandolph/riverse-ai-agent" rel="noopener noreferrer">https://github.com/abenalisrandolph/riverse-ai-agent</a></li>
-<li><a href="https://github.com/enwove/flyx" rel="noopener noreferrer">https://github.com/enwove/flyx</a></li>
 <li><a href="https://github.com/XiaoMi/os-memory" rel="noopener noreferrer">https://github.com/XiaoMi/os-memory</a></li>
 <li><a href="https://github.com/DojoCodingLabs/hermit" rel="noopener noreferrer">https://github.com/DojoCodingLabs/hermit</a></li>
 <li><a href="https://huggingface.co/blog/qwen4" rel="noopener noreferrer">https://huggingface.co/blog/qwen4</a></li>
+<li><a href="http://arxiv.org/abs/2612.06285v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.06285v1</a></li>
 </ul>
 <h3>RAG</h3>
 <p><em>Infrastructure &amp; Outillage, Agir (0–6 mois), TRL 7</em></p>
-<p><strong>Analyse.</strong> Axe KIT-3 « Infrastructure, inférence, coûts et outillage MLOps/LLMOps ». 45 documents récents contre 217 sur la période de référence : sujet stable (G² = 0.0). Présent dans : recherche, code ouvert ; maturité estimée TRL 7. Enjeu pour l'organisation : Baisse du coût d'inférence et hébergement souverain : marge des offres IA et réponse aux exigences clients.</p>
+<p><strong>Analyse.</strong> Axe KIT-3 « Infrastructure, inférence, coûts et outillage MLOps/LLMOps ». 42 documents récents contre 204 sur la période de référence : sujet en progression (G² = 0.1, non significatif). Présent dans : recherche, code ouvert, communauté ; maturité estimée TRL 7. Enjeu pour l'organisation : Baisse du coût d'inférence et hébergement souverain : marge des offres IA et réponse aux exigences clients.</p>
 <p><strong>Action recommandée.</strong> Décider (KIQ-3.1) : instruire au prochain comité radar une décision d'investissement ou d'industrialisation, avec chiffrage du gain attendu et désignation d'un responsable. Question à éclairer : Quelle trajectoire du coût d'inférence par million de tokens à 18 mois ?</p>
 <p><strong>KIQ adressées.</strong> KIQ-3.1 : Quelle trajectoire du coût d'inférence par million de tokens à 18 mois ?</p>
 <p><strong>Preuves.</strong></p>
 <ul>
 <li><a href="https://github.com/svetlovtech/capsa" rel="noopener noreferrer">https://github.com/svetlovtech/capsa</a></li>
+<li><a href="https://github.com/0xTaoZ/brain-recall" rel="noopener noreferrer">https://github.com/0xTaoZ/brain-recall</a></li>
 <li><a href="https://github.com/capture0x/redwitness" rel="noopener noreferrer">https://github.com/capture0x/redwitness</a></li>
-<li><a href="https://github.com/harshabolla/genai-agentic-ai-interview-questions" rel="noopener noreferrer">https://github.com/harshabolla/genai-agentic-ai-interview-questions</a></li>
-<li><a href="http://arxiv.org/abs/2612.06141v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.06141v1</a></li>
-<li><a href="http://arxiv.org/abs/2612.05509v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.05509v1</a></li>
+<li><a href="https://openrouter.ai/blog/insights/rag-vs-mcp/" rel="noopener noreferrer">https://openrouter.ai/blog/insights/rag-vs-mcp/</a></li>
+<li><a href="http://arxiv.org/abs/2612.07324v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.07324v1</a></li>
 </ul>
 <h3>Prompt injection</h3>
 <p><em>Confiance &amp; Régulation, Agir (0–6 mois), TRL 7</em></p>
-<p><strong>Analyse.</strong> Axe KIT-4 « Sécurité, fiabilité, conformité réglementaire et éthique de l'IA ». 37 documents récents contre 188 sur la période de référence : sujet stable (G² = -0.1). Présent dans : recherche, code ouvert ; maturité estimée TRL 7. Enjeu pour l'organisation : Conformité (AI Act, RGPD) et sécurité de nos produits IA : condition d'accès aux marchés santé et public.</p>
+<p><strong>Analyse.</strong> Axe KIT-4 « Sécurité, fiabilité, conformité réglementaire et éthique de l'IA ». 37 documents récents contre 182 sur la période de référence : sujet en progression (G² = 0.0, non significatif). Présent dans : recherche, code ouvert, communauté ; maturité estimée TRL 7. Enjeu pour l'organisation : Conformité (AI Act, RGPD) et sécurité de nos produits IA : condition d'accès aux marchés santé et public.</p>
 <p><strong>Action recommandée.</strong> Décider (KIQ-4.2) : instruire au prochain comité radar une décision d'investissement ou d'industrialisation, avec chiffrage du gain attendu et désignation d'un responsable. Question à éclairer : Quelles nouvelles classes d'attaques menacent nos systèmes à base de LLM ?</p>
 <p><strong>KIQ adressées.</strong> KIQ-4.2 : Quelles nouvelles classes d'attaques menacent nos systèmes à base de LLM ?</p>
 <p><strong>Preuves.</strong></p>
 <ul>
 <li><a href="https://github.com/capture0x/redwitness" rel="noopener noreferrer">https://github.com/capture0x/redwitness</a></li>
-<li><a href="http://arxiv.org/abs/2612.05583v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.05583v1</a></li>
-<li><a href="http://arxiv.org/abs/2612.05556v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.05556v1</a></li>
-<li><a href="http://arxiv.org/abs/2612.04847v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.04847v1</a></li>
-<li><a href="http://arxiv.org/abs/2612.02318v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.02318v1</a></li>
+<li><a href="https://news.ycombinator.com/item?id=50787779" rel="noopener noreferrer">https://news.ycombinator.com/item?id=50787779</a></li>
+<li><a href="http://arxiv.org/abs/2612.07401v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.07401v1</a></li>
+<li><a href="http://arxiv.org/abs/2612.07271v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.07271v1</a></li>
+<li><a href="http://arxiv.org/abs/2612.07106v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.07106v1</a></li>
 </ul>
-<h3>Computer use</h3>
+<h3>AI Act</h3>
+<p><em>Confiance &amp; Régulation, Préparer (6–18 mois), TRL 5</em></p>
+<p><strong>Analyse.</strong> Axe KIT-4 « Sécurité, fiabilité, conformité réglementaire et éthique de l'IA ». 7 documents récents contre 117 sur la période de référence : sujet en recul relatif (G² = -13.7) : sujet probablement banalisé, à vérifier avant tout investissement. Présent dans : recherche, code ouvert ; maturité estimée TRL 5. Enjeu pour l'organisation : Conformité (AI Act, RGPD) et sécurité de nos produits IA : condition d'accès aux marchés santé et public.</p>
+<p><strong>Action recommandée.</strong> Expérimenter (KIQ-4.1) : lancer une preuve de concept limitée (4 à 6 semaines) sur un cas d'usage interne, avec un critère de succès mesurable. Question à éclairer : Quelles obligations de l'AI Act s'appliquent à nos produits et à quelle échéance ?</p>
+<p><strong>KIQ adressées.</strong> KIQ-4.1 : Quelles obligations de l'AI Act s'appliquent à nos produits et à quelle échéance ?</p>
+<p><strong>Preuves.</strong></p>
+<ul>
+<li><a href="https://github.com/dongtl/hivescope-agent" rel="noopener noreferrer">https://github.com/dongtl/hivescope-agent</a></li>
+<li><a href="http://arxiv.org/abs/2612.05675v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.05675v1</a></li>
+<li><a href="http://arxiv.org/abs/2612.04626v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.04626v1</a></li>
+<li><a href="http://arxiv.org/abs/2612.04420v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.04420v1</a></li>
+<li><a href="http://arxiv.org/abs/2611.40700v1" rel="noopener noreferrer">http://arxiv.org/abs/2611.40700v1</a></li>
+</ul>
+<h3>Amazon Ergo</h3>
 <p><em>Agents &amp; Applications, Préparer (6–18 mois), TRL 5</em></p>
-<p><strong>Analyse.</strong> Axe KIT-2 « Agents autonomes et automatisation des processus métier ». 24 documents récents contre 97 sur la période de référence : sujet en progression (G² = 0.6, non significatif). Présent dans : recherche, code ouvert, communauté ; maturité estimée TRL 5. Enjeu pour l'organisation : Nouvelles offres d'automatisation de bout en bout pour nos clients ; menace sur nos prestations à faible valeur ajoutée.</p>
+<p><strong>Analyse.</strong> Axe KIT-2 « Agents autonomes et automatisation des processus métier ». 5 documents récents contre 0 sur la période de référence : sujet en forte accélération (G² = 18.0, significatif). Présent dans : code ouvert, communauté ; maturité estimée TRL 5. Enjeu pour l'organisation : Nouvelles offres d'automatisation de bout en bout pour nos clients ; menace sur nos prestations à faible valeur ajoutée.</p>
 <p><strong>Action recommandée.</strong> Expérimenter (KIQ-2.1) : lancer une preuve de concept limitée (4 à 6 semaines) sur un cas d'usage interne, avec un critère de succès mesurable. Question à éclairer : Quels processus métier deviennent automatisables de bout en bout par des agents ?</p>
 <p><strong>KIQ adressées.</strong> KIQ-2.1 : Quels processus métier deviennent automatisables de bout en bout par des agents ?</p>
 <p><strong>Preuves.</strong></p>
 <ul>
-<li><a href="https://github.com/w01fb0ss/PiBot" rel="noopener noreferrer">https://github.com/w01fb0ss/PiBot</a></li>
+<li><a href="https://www.aboutamazon.com/amazon-ergo" rel="noopener noreferrer">https://www.aboutamazon.com/amazon-ergo</a></li>
+<li><a href="https://github.com/blessingyakubu400-art/-ai-trends-december-3-2026-gemini-live-ai-agents-overseas-business" rel="noopener noreferrer">https://github.com/blessingyakubu400-art/-ai-trends-december-3-2026-gemini-live-ai-agents-overseas-business</a></li>
+<li><a href="https://github.com/gutrfgtd-cyber/ai-agent-automation-ecommerce-independent-store-overseas-business-guide" rel="noopener noreferrer">https://github.com/gutrfgtd-cyber/ai-agent-automation-ecommerce-independent-store-overseas-business-guide</a></li>
+<li><a href="https://github.com/eyuputku57-ops/amazon-ergo-open-weights-coding-model-ai-developer-tools-cost-guide" rel="noopener noreferrer">https://github.com/eyuputku57-ops/amazon-ergo-open-weights-coding-model-ai-developer-tools-cost-guide</a></li>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/" rel="noopener noreferrer">https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</a></li>
+</ul>
+<h3>Computer use</h3>
+<p><em>Agents &amp; Applications, Préparer (6–18 mois), TRL 5</em></p>
+<p><strong>Analyse.</strong> Axe KIT-2 « Agents autonomes et automatisation des processus métier ». 21 documents récents contre 97 sur la période de référence : sujet en progression (G² = 0.1, non significatif). Présent dans : recherche, code ouvert, communauté ; maturité estimée TRL 5. Enjeu pour l'organisation : Nouvelles offres d'automatisation de bout en bout pour nos clients ; menace sur nos prestations à faible valeur ajoutée.</p>
+<p><strong>Action recommandée.</strong> Expérimenter (KIQ-2.1) : lancer une preuve de concept limitée (4 à 6 semaines) sur un cas d'usage interne, avec un critère de succès mesurable. Question à éclairer : Quels processus métier deviennent automatisables de bout en bout par des agents ?</p>
+<p><strong>KIQ adressées.</strong> KIQ-2.1 : Quels processus métier deviennent automatisables de bout en bout par des agents ?</p>
+<p><strong>Preuves.</strong></p>
+<ul>
+<li><a href="https://github.com/sarvarbekabdupattoyev/dictator-win" rel="noopener noreferrer">https://github.com/sarvarbekabdupattoyev/dictator-win</a></li>
 <li><a href="https://github.com/CodeGeek04/agent-desktop-fleet" rel="noopener noreferrer">https://github.com/CodeGeek04/agent-desktop-fleet</a></li>
 <li><a href="https://github.com/webbrain-one/webbrain" rel="noopener noreferrer">https://github.com/webbrain-one/webbrain</a></li>
 <li><a href="https://github.com/Sensrey/windows-computer-use-pro" rel="noopener noreferrer">https://github.com/Sensrey/windows-computer-use-pro</a></li>
 <li><a href="https://github.com/Rahuchpred/agentic-color-grading" rel="noopener noreferrer">https://github.com/Rahuchpred/agentic-color-grading</a></li>
 </ul>
-<h3>Speculative decoding</h3>
-<p><em>Infrastructure &amp; Outillage, Préparer (6–18 mois), TRL 5</em></p>
-<p><strong>Analyse.</strong> Axe KIT-3 « Infrastructure, inférence, coûts et outillage MLOps/LLMOps ». 28 documents récents contre 99 sur la période de référence : sujet en progression (G² = 2.1, non significatif). Présent dans : recherche, code ouvert ; maturité estimée TRL 5. Enjeu pour l'organisation : Baisse du coût d'inférence et hébergement souverain : marge des offres IA et réponse aux exigences clients.</p>
-<p><strong>Action recommandée.</strong> Expérimenter (KIQ-3.1) : lancer une preuve de concept limitée (4 à 6 semaines) sur un cas d'usage interne, avec un critère de succès mesurable. Question à éclairer : Quelle trajectoire du coût d'inférence par million de tokens à 18 mois ?</p>
-<p><strong>KIQ adressées.</strong> KIQ-3.1 : Quelle trajectoire du coût d'inférence par million de tokens à 18 mois ?</p>
-<p><strong>Preuves.</strong></p>
-<ul>
-<li><a href="https://github.com/enwove/flyx" rel="noopener noreferrer">https://github.com/enwove/flyx</a></li>
-<li><a href="http://arxiv.org/abs/2612.06227v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.06227v1</a></li>
-<li><a href="http://arxiv.org/abs/2612.05672v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.05672v1</a></li>
-<li><a href="http://arxiv.org/abs/2612.05507v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.05507v1</a></li>
-<li><a href="http://arxiv.org/abs/2612.05252v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.05252v1</a></li>
-</ul>
-<h3>Video Generation</h3>
-<p><em>Agents &amp; Applications, Préparer (6–18 mois), TRL 5</em></p>
-<p><strong>Analyse.</strong> Axe KIT-2 « Agents autonomes et automatisation des processus métier ». 10 documents récents contre 9 sur la période de référence : sujet en forte accélération (G² = 12.5, significatif). Présent dans : recherche, code ouvert ; maturité estimée TRL 5. Enjeu pour l'organisation : Nouvelles offres d'automatisation de bout en bout pour nos clients ; menace sur nos prestations à faible valeur ajoutée.</p>
-<p><strong>Action recommandée.</strong> Expérimenter (KIQ-2.1) : lancer une preuve de concept limitée (4 à 6 semaines) sur un cas d'usage interne, avec un critère de succès mesurable. Question à éclairer : Quels processus métier deviennent automatisables de bout en bout par des agents ?</p>
-<p><strong>KIQ adressées.</strong> KIQ-2.1 : Quels processus métier deviennent automatisables de bout en bout par des agents ?</p>
-<p><strong>Preuves.</strong></p>
-<ul>
-<li><a href="https://github.com/local-uncensored-ai/darknode-local-uncensored-ai" rel="noopener noreferrer">https://github.com/local-uncensored-ai/darknode-local-uncensored-ai</a></li>
-<li><a href="http://arxiv.org/abs/2612.05419v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.05419v1</a></li>
-<li><a href="http://arxiv.org/abs/2612.05088v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.05088v1</a></li>
-<li><a href="http://arxiv.org/abs/2612.03471v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.03471v1</a></li>
-<li><a href="http://arxiv.org/abs/2611.37090v1" rel="noopener noreferrer">http://arxiv.org/abs/2611.37090v1</a></li>
-</ul>
 <h3>Mixture of Experts</h3>
 <p><em>Modèles &amp; Techniques, Explorer (18–36 mois), TRL 4</em></p>
-<p><strong>Analyse.</strong> Axe KIT-1 « Modèles de fondation et architectures d'apprentissage ». 41 documents récents contre 217 sur la période de référence : sujet stable (G² = -0.2). Présent dans : recherche, communauté ; maturité estimée TRL 4. Enjeu pour l'organisation : Qualité et coût des modèles intégrés à nos offres ; dépendance aux fournisseurs de modèles.</p>
+<p><strong>Analyse.</strong> Axe KIT-1 « Modèles de fondation et architectures d'apprentissage ». 45 documents récents contre 211 sur la période de référence : sujet en progression (G² = 0.2, non significatif). Présent dans : recherche, communauté ; maturité estimée TRL 4. Enjeu pour l'organisation : Qualité et coût des modèles intégrés à nos offres ; dépendance aux fournisseurs de modèles.</p>
 <p><strong>Action recommandée.</strong> Approfondir (KIQ-1.1) : rédiger une fiche d'analyse, identifier 2 ou 3 acteurs ou laboratoires de référence et renforcer la collecte sur ce sujet. Question à éclairer : Quelle architecture est en passe de remplacer le Transformer dense sur nos cas d'usage ?</p>
 <p><strong>KIQ adressées.</strong> KIQ-1.1 : Quelle architecture est en passe de remplacer le Transformer dense sur nos cas d'usage ?</p>
 <p><strong>Preuves.</strong></p>
 <ul>
 <li><a href="https://github.com/MiniMax-AI/MiniMax-M4" rel="noopener noreferrer">https://github.com/MiniMax-AI/MiniMax-M4</a></li>
-<li><a href="http://arxiv.org/abs/2612.05815v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.05815v1</a></li>
-<li><a href="http://arxiv.org/abs/2612.04520v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.04520v1</a></li>
-<li><a href="http://arxiv.org/abs/2612.04220v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.04220v1</a></li>
-<li><a href="http://arxiv.org/abs/2612.03678v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.03678v1</a></li>
+<li><a href="http://arxiv.org/abs/2612.07431v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.07431v1</a></li>
+<li><a href="http://arxiv.org/abs/2612.06928v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.06928v1</a></li>
+<li><a href="http://arxiv.org/abs/2612.06721v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.06721v1</a></li>
+<li><a href="http://arxiv.org/abs/2612.06719v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.06719v1</a></li>
 </ul>
-<h3>Robotic Manipulation</h3>
-<p><em>Agents &amp; Applications, Surveiller (&gt; 36 mois), TRL 3</em></p>
-<p><strong>Analyse.</strong> Axe KIT-2 « Agents autonomes et automatisation des processus métier ». 8 documents récents contre 6 sur la période de référence : sujet en forte accélération (G² = 11.4, significatif). Présent dans : recherche, presse ; maturité estimée TRL 3. Enjeu pour l'organisation : Nouvelles offres d'automatisation de bout en bout pour nos clients ; menace sur nos prestations à faible valeur ajoutée.</p>
-<p><strong>Action recommandée.</strong> Surveiller (KIQ-2.1) : maintenir le sujet en liste de surveillance et le réévaluer à la prochaine revue trimestrielle. Question à éclairer : Quels processus métier deviennent automatisables de bout en bout par des agents ?</p>
-<p><strong>KIQ adressées.</strong> KIQ-2.1 : Quels processus métier deviennent automatisables de bout en bout par des agents ?</p>
+<h3>World Models</h3>
+<p><em>Modèles &amp; Techniques, Surveiller (&gt; 36 mois), TRL 3</em></p>
+<p><strong>Analyse.</strong> Axe KIT-1 « Modèles de fondation et architectures d'apprentissage ». 44 documents récents contre 161 sur la période de référence : sujet en progression (G² = 3.4, non significatif). Présent dans : recherche ; maturité estimée TRL 3. Enjeu pour l'organisation : Qualité et coût des modèles intégrés à nos offres ; dépendance aux fournisseurs de modèles.</p>
+<p><strong>Action recommandée.</strong> Surveiller (KIQ-1.1) : maintenir le sujet en liste de surveillance et le réévaluer à la prochaine revue trimestrielle. Question à éclairer : Quelle architecture est en passe de remplacer le Transformer dense sur nos cas d'usage ?</p>
+<p><strong>KIQ adressées.</strong> KIQ-1.1 : Quelle architecture est en passe de remplacer le Transformer dense sur nos cas d'usage ?</p>
 <p><strong>Preuves.</strong></p>
 <ul>
-<li><a href="http://arxiv.org/abs/2612.05107v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.05107v1</a></li>
-<li><a href="http://arxiv.org/abs/2611.37948v1" rel="noopener noreferrer">http://arxiv.org/abs/2611.37948v1</a></li>
-<li><a href="http://arxiv.org/abs/2611.33390v1" rel="noopener noreferrer">http://arxiv.org/abs/2611.33390v1</a></li>
-<li><a href="http://arxiv.org/abs/2611.32533v1" rel="noopener noreferrer">http://arxiv.org/abs/2611.32533v1</a></li>
-<li><a href="https://huggingface.co/blog/allenai/robotrack" rel="noopener noreferrer">https://huggingface.co/blog/allenai/robotrack</a></li>
+<li><a href="http://arxiv.org/abs/2612.07818v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.07818v1</a></li>
+<li><a href="http://arxiv.org/abs/2612.06903v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.06903v1</a></li>
+<li><a href="http://arxiv.org/abs/2612.06631v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.06631v1</a></li>
+<li><a href="http://arxiv.org/abs/2612.05986v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.05986v1</a></li>
+<li><a href="http://arxiv.org/abs/2612.05986v2" rel="noopener noreferrer">http://arxiv.org/abs/2612.05986v2</a></li>
 </ul>
 <h3>Machine unlearning</h3>
 <p><em>Confiance &amp; Régulation, Surveiller (&gt; 36 mois), TRL 3</em></p>
-<p><strong>Analyse.</strong> Axe KIT-4 « Sécurité, fiabilité, conformité réglementaire et éthique de l'IA ». 18 documents récents contre 57 sur la période de référence : sujet en progression (G² = 2.4, non significatif). Présent dans : recherche ; maturité estimée TRL 3. Enjeu pour l'organisation : Conformité (AI Act, RGPD) et sécurité de nos produits IA : condition d'accès aux marchés santé et public.</p>
+<p><strong>Analyse.</strong> Axe KIT-4 « Sécurité, fiabilité, conformité réglementaire et éthique de l'IA ». 17 documents récents contre 58 sur la période de référence : sujet en progression (G² = 1.9, non significatif). Présent dans : recherche ; maturité estimée TRL 3. Enjeu pour l'organisation : Conformité (AI Act, RGPD) et sécurité de nos produits IA : condition d'accès aux marchés santé et public.</p>
 <p><strong>Action recommandée.</strong> Surveiller (KIQ-4.1) : maintenir le sujet en liste de surveillance et le réévaluer à la prochaine revue trimestrielle. Question à éclairer : Quelles obligations de l'AI Act s'appliquent à nos produits et à quelle échéance ?</p>
 <p><strong>KIQ adressées.</strong> KIQ-4.1 : Quelles obligations de l'AI Act s'appliquent à nos produits et à quelle échéance ?</p>
 <p><strong>Preuves.</strong></p>
 <ul>
+<li><a href="http://arxiv.org/abs/2612.06673v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.06673v1</a></li>
+<li><a href="http://arxiv.org/abs/2612.06638v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.06638v1</a></li>
 <li><a href="http://arxiv.org/abs/2612.05616v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.05616v1</a></li>
 <li><a href="http://arxiv.org/abs/2612.03711v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.03711v1</a></li>
 <li><a href="http://arxiv.org/abs/2612.03002v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.03002v1</a></li>
-<li><a href="http://arxiv.org/abs/2612.02055v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.02055v1</a></li>
-<li><a href="http://arxiv.org/abs/2612.01883v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.01883v1</a></li>
 </ul>
-<h3>World Models</h3>
-<p><em>Modèles &amp; Techniques, Surveiller (&gt; 36 mois), TRL 3</em></p>
-<p><strong>Analyse.</strong> Axe KIT-1 « Modèles de fondation et architectures d'apprentissage ». 42 documents récents contre 163 sur la période de référence : sujet en progression (G² = 1.7, non significatif). Présent dans : recherche ; maturité estimée TRL 3. Enjeu pour l'organisation : Qualité et coût des modèles intégrés à nos offres ; dépendance aux fournisseurs de modèles.</p>
-<p><strong>Action recommandée.</strong> Surveiller (KIQ-1.1) : maintenir le sujet en liste de surveillance et le réévaluer à la prochaine revue trimestrielle. Question à éclairer : Quelle architecture est en passe de remplacer le Transformer dense sur nos cas d'usage ?</p>
-<p><strong>KIQ adressées.</strong> KIQ-1.1 : Quelle architecture est en passe de remplacer le Transformer dense sur nos cas d'usage ?</p>
+<h3>Speculative decoding</h3>
+<p><em>Infrastructure &amp; Outillage, Surveiller (&gt; 36 mois), TRL 3</em></p>
+<p><strong>Analyse.</strong> Axe KIT-3 « Infrastructure, inférence, coûts et outillage MLOps/LLMOps ». 24 documents récents contre 100 sur la période de référence : sujet en progression (G² = 0.7, non significatif). Présent dans : recherche ; maturité estimée TRL 3. Enjeu pour l'organisation : Baisse du coût d'inférence et hébergement souverain : marge des offres IA et réponse aux exigences clients.</p>
+<p><strong>Action recommandée.</strong> Surveiller (KIQ-3.1) : maintenir le sujet en liste de surveillance et le réévaluer à la prochaine revue trimestrielle. Question à éclairer : Quelle trajectoire du coût d'inférence par million de tokens à 18 mois ?</p>
+<p><strong>KIQ adressées.</strong> KIQ-3.1 : Quelle trajectoire du coût d'inférence par million de tokens à 18 mois ?</p>
 <p><strong>Preuves.</strong></p>
 <ul>
-<li><a href="http://arxiv.org/abs/2612.05986v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.05986v1</a></li>
-<li><a href="http://arxiv.org/abs/2612.05107v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.05107v1</a></li>
-<li><a href="http://arxiv.org/abs/2612.04946v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.04946v1</a></li>
-<li><a href="http://arxiv.org/abs/2612.03945v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.03945v1</a></li>
-<li><a href="http://arxiv.org/abs/2612.03884v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.03884v1</a></li>
+<li><a href="http://arxiv.org/abs/2612.06227v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.06227v1</a></li>
+<li><a href="http://arxiv.org/abs/2612.05672v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.05672v1</a></li>
+<li><a href="http://arxiv.org/abs/2612.05507v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.05507v1</a></li>
+<li><a href="http://arxiv.org/abs/2612.05252v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.05252v1</a></li>
+<li><a href="http://arxiv.org/abs/2612.05210v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.05210v1</a></li>
 </ul>
 <h3>Small Language Models</h3>
 <p><em>Modèles &amp; Techniques, Surveiller (&gt; 36 mois), TRL 3</em></p>
-<p><strong>Analyse.</strong> Axe KIT-1 « Modèles de fondation et architectures d'apprentissage ». 22 documents récents contre 101 sur la période de référence : sujet en progression (G² = 0.1, non significatif). Présent dans : recherche ; maturité estimée TRL 3. Enjeu pour l'organisation : Qualité et coût des modèles intégrés à nos offres ; dépendance aux fournisseurs de modèles.</p>
+<p><strong>Analyse.</strong> Axe KIT-1 « Modèles de fondation et architectures d'apprentissage ». 20 documents récents contre 101 sur la période de référence : sujet stable (G² = -0.0). Présent dans : recherche ; maturité estimée TRL 3. Enjeu pour l'organisation : Qualité et coût des modèles intégrés à nos offres ; dépendance aux fournisseurs de modèles.</p>
 <p><strong>Action recommandée.</strong> Surveiller (KIQ-1.2) : maintenir le sujet en liste de surveillance et le réévaluer à la prochaine revue trimestrielle. Question à éclairer : Quand un petit modèle (&lt; 10 Md de paramètres) atteindra-t-il le niveau de nos modèles actuels ?</p>
 <p><strong>KIQ adressées.</strong> KIQ-1.2 : Quand un petit modèle (&lt; 10 Md de paramètres) atteindra-t-il le niveau de nos modèles actuels ?</p>
 <p><strong>Preuves.</strong></p>
 <ul>
+<li><a href="http://arxiv.org/abs/2612.07314v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.07314v1</a></li>
+<li><a href="http://arxiv.org/abs/2612.07094v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.07094v1</a></li>
 <li><a href="http://arxiv.org/abs/2612.05680v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.05680v1</a></li>
 <li><a href="http://arxiv.org/abs/2612.05670v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.05670v1</a></li>
 <li><a href="http://arxiv.org/abs/2612.05231v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.05231v1</a></li>
-<li><a href="http://arxiv.org/abs/2612.04941v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.04941v1</a></li>
-<li><a href="http://arxiv.org/abs/2612.04106v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.04106v1</a></li>
 </ul>
-<h3>Test-time compute</h3>
+<h3>Diffusion LLM</h3>
 <p><em>Modèles &amp; Techniques, Surveiller (&gt; 36 mois), TRL 3</em></p>
-<p><strong>Analyse.</strong> Axe KIT-1 « Modèles de fondation et architectures d'apprentissage ». 16 documents récents contre 90 sur la période de référence : sujet stable (G² = -0.3). Présent dans : recherche ; maturité estimée TRL 3. Enjeu pour l'organisation : Qualité et coût des modèles intégrés à nos offres ; dépendance aux fournisseurs de modèles.</p>
+<p><strong>Analyse.</strong> Axe KIT-1 « Modèles de fondation et architectures d'apprentissage ». 9 documents récents contre 59 sur la période de référence : sujet stable (G² = -0.6). Présent dans : recherche ; maturité estimée TRL 3. Enjeu pour l'organisation : Qualité et coût des modèles intégrés à nos offres ; dépendance aux fournisseurs de modèles.</p>
 <p><strong>Action recommandée.</strong> Surveiller (KIQ-1.1) : maintenir le sujet en liste de surveillance et le réévaluer à la prochaine revue trimestrielle. Question à éclairer : Quelle architecture est en passe de remplacer le Transformer dense sur nos cas d'usage ?</p>
 <p><strong>KIQ adressées.</strong> KIQ-1.1 : Quelle architecture est en passe de remplacer le Transformer dense sur nos cas d'usage ?</p>
 <p><strong>Preuves.</strong></p>
 <ul>
-<li><a href="http://arxiv.org/abs/2612.05094v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.05094v1</a></li>
-<li><a href="http://arxiv.org/abs/2612.05089v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.05089v1</a></li>
-<li><a href="http://arxiv.org/abs/2612.02425v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.02425v1</a></li>
-<li><a href="http://arxiv.org/abs/2612.01677v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.01677v1</a></li>
-<li><a href="http://arxiv.org/abs/2612.00191v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.00191v1</a></li>
+<li><a href="http://arxiv.org/abs/2612.06732v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.06732v1</a></li>
+<li><a href="http://arxiv.org/abs/2612.06298v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.06298v1</a></li>
+<li><a href="http://arxiv.org/abs/2612.06003v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.06003v1</a></li>
+<li><a href="http://arxiv.org/abs/2612.06379v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.06379v1</a></li>
+<li><a href="http://arxiv.org/abs/2612.05484v1" rel="noopener noreferrer">http://arxiv.org/abs/2612.05484v1</a></li>
 </ul>
 <h2>5. Méthodologie et limites</h2>
 <ul>
