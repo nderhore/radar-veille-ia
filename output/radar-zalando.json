@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "quadrants": [
     {
       "name": "Confiance & Régulation"
@@ -41,57 +41,25 @@
       "label": "Amazon Ergo",
       "quadrant": 2,
       "ring": 1,
-      "moved": 2,
+      "moved": 0,
       "active": true,
       "link": "https://www.aboutamazon.com/amazon-ergo"
     },
     {
-      "label": "Mixture of Experts",
-      "quadrant": 3,
-      "ring": 2,
-      "moved": 0,
-      "active": true,
-      "link": "https://github.com/MiniMax-AI/MiniMax-M4"
-    },
-    {
-      "label": "Quantization 1-4 bits",
-      "quadrant": 1,
-      "ring": 0,
-      "moved": 0,
-      "active": true,
-      "link": "https://arxiv.org/abs/2611.34924"
-    },
-    {
-      "label": "Computer use",
+      "label": "Gui Grounding",
       "quadrant": 2,
-      "ring": 1,
-      "moved": 0,
-      "active": true,
-      "link": "https://github.com/sarvarbekabdupattoyev/dictator-win"
-    },
-    {
-      "label": "Interpretability",
-      "quadrant": 0,
-      "ring": 0,
-      "moved": 0,
-      "active": true,
-      "link": "https://github.com/NandhaKishorM/sthiti"
-    },
-    {
-      "label": "World Models",
-      "quadrant": 3,
       "ring": 3,
-      "moved": 0,
-      "active": true,
-      "link": "http://arxiv.org/abs/2612.07818v1"
-    },
-    {
-      "label": "AI Act",
-      "quadrant": 0,
-      "ring": 1,
       "moved": 2,
       "active": true,
-      "link": "https://github.com/dongtl/hivescope-agent"
+      "link": "http://arxiv.org/abs/2612.11116v1"
+    },
+    {
+      "label": "Mixture of Experts",
+      "quadrant": 3,
+      "ring": 0,
+      "moved": 1,
+      "active": true,
+      "link": "https://github.com/MiniMax-AI/MiniMax-M4"
     },
     {
       "label": "On-device AI",
@@ -102,12 +70,20 @@
       "link": "https://github.com/abenalisrandolph/riverse-ai-agent"
     },
     {
-      "label": "RAG",
+      "label": "Quantization 1-4 bits",
       "quadrant": 1,
       "ring": 0,
       "moved": 0,
       "active": true,
-      "link": "https://github.com/svetlovtech/capsa"
+      "link": "https://arxiv.org/abs/2611.34924"
+    },
+    {
+      "label": "Machine unlearning",
+      "quadrant": 0,
+      "ring": 3,
+      "moved": 0,
+      "active": true,
+      "link": "http://arxiv.org/abs/2612.11626v1"
     },
     {
       "label": "Prompt injection",
@@ -118,20 +94,52 @@
       "link": "https://github.com/capture0x/redwitness"
     },
     {
-      "label": "Machine unlearning",
+      "label": "Interpretability",
       "quadrant": 0,
+      "ring": 0,
+      "moved": 0,
+      "active": true,
+      "link": "https://github.com/NandhaKishorM/sthiti"
+    },
+    {
+      "label": "Computer use",
+      "quadrant": 2,
+      "ring": 1,
+      "moved": 0,
+      "active": true,
+      "link": "https://github.com/sarvarbekabdupattoyev/dictator-win"
+    },
+    {
+      "label": "AI Act",
+      "quadrant": 0,
+      "ring": 1,
+      "moved": 0,
+      "active": true,
+      "link": "https://github.com/dongtl/hivescope-agent"
+    },
+    {
+      "label": "RAG",
+      "quadrant": 1,
+      "ring": 0,
+      "moved": 0,
+      "active": true,
+      "link": "https://github.com/svetlovtech/capsa"
+    },
+    {
+      "label": "World Models",
+      "quadrant": 3,
       "ring": 3,
       "moved": 0,
       "active": true,
-      "link": "http://arxiv.org/abs/2612.06673v1"
+      "link": "http://arxiv.org/abs/2612.09871v1"
     },
     {
       "label": "Speculative decoding",
       "quadrant": 1,
       "ring": 3,
-      "moved": -1,
+      "moved": 0,
       "active": true,
-      "link": "http://arxiv.org/abs/2612.06227v1"
+      "link": "http://arxiv.org/abs/2612.10981v1"
     },
     {
       "label": "Small Language Models",
@@ -139,15 +147,7 @@
       "ring": 3,
       "moved": 0,
       "active": true,
-      "link": "http://arxiv.org/abs/2612.07314v1"
-    },
-    {
-      "label": "Diffusion LLM",
-      "quadrant": 3,
-      "ring": 3,
-      "moved": 2,
-      "active": true,
-      "link": "http://arxiv.org/abs/2612.06732v1"
+      "link": "http://arxiv.org/abs/2612.09347v1"
     }
   ]
 }
