@@ -1,10 +1,10 @@
 {
   "meta": {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-09",
     "protocol_version": "1.0.0",
     "method": "heuristique",
-    "n_recent": 2712,
-    "n_baseline": 13295
+    "n_recent": 2732,
+    "n_baseline": 13345
   },
   "entries": [
     {
@@ -15,21 +15,21 @@
       "innovation_type": "incrementale",
       "impact": 5,
       "confidence": 3,
-      "rationale": "Axe KIT-2 « Agents autonomes et automatisation des processus métier ». 109 documents récents contre 307 sur la période de référence : sujet en forte accélération (G² = 23.1, significatif). Présent dans : recherche, code ouvert, communauté ; maturité estimée TRL 7. Enjeu pour l'organisation : Nouvelles offres d'automatisation de bout en bout pour nos clients ; menace sur nos prestations à faible valeur ajoutée.",
+      "rationale": "Axe KIT-2 « Agents autonomes et automatisation des processus métier ». 112 documents récents contre 320 sur la période de référence : sujet en forte accélération (G² = 22.4, significatif). Présent dans : recherche, code ouvert, communauté ; maturité estimée TRL 7. Enjeu pour l'organisation : Nouvelles offres d'automatisation de bout en bout pour nos clients ; menace sur nos prestations à faible valeur ajoutée.",
       "action": "Décider (KIQ-2.2) : instruire au prochain comité radar une décision d'investissement ou d'industrialisation, avec chiffrage du gain attendu et désignation d'un responsable. Question à éclairer : Quels standards d'interopérabilité entre agents s'imposent (MCP, A2A, etc.) ?",
       "kiq": [
         "KIQ-2.2 : Quels standards d'interopérabilité entre agents s'imposent (MCP, A2A, etc.) ?"
       ],
-      "disruption_index": 0.4887,
+      "disruption_index": 0.483,
       "evidence_urls": [
         "https://github.com/wrong-nebula/sculta",
         "https://github.com/wrong-nebula/forma",
-        "https://github.com/nexu-io/opengame",
         "https://github.com/okimesem1983/blender-ai-mcp-addon",
         "https://github.com/sol1560/Captae",
-        "https://github.com/sarvarbekabdupattoyev/dictator-win",
         "https://github.com/QwinkleTee/fastsh",
-        "https://techstackups.com/articles/google-workspace-ai-agents-mcp/"
+        "https://github.com/sarvarbekabdupattoyev/dictator-win",
+        "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
+        "https://github.com/es-ine/mcp"
       ],
       "moved": "stable"
     },
@@ -41,12 +41,12 @@
       "innovation_type": "radicale",
       "impact": 3,
       "confidence": 3,
-      "rationale": "Axe KIT-2 « Agents autonomes et automatisation des processus métier ». 5 documents récents contre 0 sur la période de référence : sujet en forte accélération (G² = 17.8, significatif). Présent dans : code ouvert, communauté ; maturité estimée TRL 5. Enjeu pour l'organisation : Nouvelles offres d'automatisation de bout en bout pour nos clients ; menace sur nos prestations à faible valeur ajoutée.",
+      "rationale": "Axe KIT-2 « Agents autonomes et automatisation des processus métier ». 5 documents récents contre 0 sur la période de référence : sujet en forte accélération (G² = 17.7, significatif). Présent dans : code ouvert, communauté ; maturité estimée TRL 5. Enjeu pour l'organisation : Nouvelles offres d'automatisation de bout en bout pour nos clients ; menace sur nos prestations à faible valeur ajoutée.",
       "action": "Expérimenter (KIQ-2.1) : lancer une preuve de concept limitée (4 à 6 semaines) sur un cas d'usage interne, avec un critère de succès mesurable. Question à éclairer : Quels processus métier deviennent automatisables de bout en bout par des agents ?",
       "kiq": [
         "KIQ-2.1 : Quels processus métier deviennent automatisables de bout en bout par des agents ?"
       ],
-      "disruption_index": 0.4399,
+      "disruption_index": 0.4429,
       "evidence_urls": [
         "https://www.aboutamazon.com/amazon-ergo",
         "https://github.com/blessingyakubu400-art/-ai-trends-december-3-2026-gemini-live-ai-agents-overseas-business",
@@ -64,14 +64,15 @@
       "innovation_type": "incrementale",
       "impact": 1,
       "confidence": 2,
-      "rationale": "Axe KIT-2 « Agents autonomes et automatisation des processus métier ». 7 documents récents contre 4 sur la période de référence : sujet en forte accélération (G² = 11.9, significatif). Présent dans : recherche ; maturité estimée TRL 3. Enjeu pour l'organisation : Nouvelles offres d'automatisation de bout en bout pour nos clients ; menace sur nos prestations à faible valeur ajoutée.",
+      "rationale": "Axe KIT-2 « Agents autonomes et automatisation des processus métier ». 8 documents récents contre 4 sur la période de référence : sujet en forte accélération (G² = 14.6, significatif). Présent dans : recherche ; maturité estimée TRL 3. Enjeu pour l'organisation : Nouvelles offres d'automatisation de bout en bout pour nos clients ; menace sur nos prestations à faible valeur ajoutée.",
       "action": "Surveiller (KIQ-2.1) : maintenir le sujet en liste de surveillance et le réévaluer à la prochaine revue trimestrielle. Question à éclairer : Quels processus métier deviennent automatisables de bout en bout par des agents ?",
       "kiq": [
         "KIQ-2.1 : Quels processus métier deviennent automatisables de bout en bout par des agents ?"
       ],
-      "disruption_index": 0.3669,
+      "disruption_index": 0.3905,
       "evidence_urls": [
         "http://arxiv.org/abs/2612.11116v1",
+        "http://arxiv.org/abs/2612.11116v2",
         "http://arxiv.org/abs/2612.07265v1",
         "http://arxiv.org/abs/2612.05094v1",
         "http://arxiv.org/abs/2612.05094v2",
@@ -79,33 +80,7 @@
         "http://arxiv.org/abs/2612.00985v1",
         "http://arxiv.org/abs/2611.41659v1"
       ],
-      "moved": "new"
-    },
-    {
-      "label": "Mixture of Experts",
-      "quadrant": "Modèles & Techniques",
-      "ring": "agir",
-      "trl": 7,
-      "innovation_type": "incrementale",
-      "impact": 3,
-      "confidence": 3,
-      "rationale": "Axe KIT-1 « Modèles de fondation et architectures d'apprentissage ». 53 documents récents contre 212 sur la période de référence : sujet en progression (G² = 1.7, non significatif). Présent dans : recherche, code ouvert, communauté ; maturité estimée TRL 7. Enjeu pour l'organisation : Qualité et coût des modèles intégrés à nos offres ; dépendance aux fournisseurs de modèles.",
-      "action": "Décider (KIQ-1.1) : instruire au prochain comité radar une décision d'investissement ou d'industrialisation, avec chiffrage du gain attendu et désignation d'un responsable. Question à éclairer : Quelle architecture est en passe de remplacer le Transformer dense sur nos cas d'usage ?",
-      "kiq": [
-        "KIQ-1.1 : Quelle architecture est en passe de remplacer le Transformer dense sur nos cas d'usage ?"
-      ],
-      "disruption_index": 0.3329,
-      "evidence_urls": [
-        "https://github.com/MiniMax-AI/MiniMax-M4",
-        "https://github.com/hyperionaidev/smol-metal",
-        "http://arxiv.org/abs/2612.11484v1",
-        "http://arxiv.org/abs/2612.10721v1",
-        "http://arxiv.org/abs/2612.10578v1",
-        "http://arxiv.org/abs/2612.10463v1",
-        "http://arxiv.org/abs/2612.10247v1",
-        "http://arxiv.org/abs/2612.10105v1"
-      ],
-      "moved": "in"
+      "moved": "stable"
     },
     {
       "label": "On-device AI",
@@ -115,21 +90,73 @@
       "innovation_type": "incrementale",
       "impact": 3,
       "confidence": 4,
-      "rationale": "Axe KIT-3 « Infrastructure, inférence, coûts et outillage MLOps/LLMOps ». 27 documents récents contre 107 sur la période de référence : sujet en progression (G² = 0.9, non significatif). Présent dans : recherche, code ouvert, communauté, presse ; maturité estimée TRL 7. Enjeu pour l'organisation : Baisse du coût d'inférence et hébergement souverain : marge des offres IA et réponse aux exigences clients.",
+      "rationale": "Axe KIT-3 « Infrastructure, inférence, coûts et outillage MLOps/LLMOps ». 29 documents récents contre 108 sur la période de référence : sujet en progression (G² = 1.6, non significatif). Présent dans : recherche, code ouvert, communauté, presse ; maturité estimée TRL 7. Enjeu pour l'organisation : Baisse du coût d'inférence et hébergement souverain : marge des offres IA et réponse aux exigences clients.",
       "action": "Décider (KIQ-3.2) : instruire au prochain comité radar une décision d'investissement ou d'industrialisation, avec chiffrage du gain attendu et désignation d'un responsable. Question à éclairer : Quelles technologies permettent une IA souveraine ou embarquée (on-device) ?",
       "kiq": [
         "KIQ-3.2 : Quelles technologies permettent une IA souveraine ou embarquée (on-device) ?"
       ],
-      "disruption_index": 0.3157,
+      "disruption_index": 0.3439,
       "evidence_urls": [
-        "https://github.com/abenalisrandolph/riverse-ai-agent",
         "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-        "https://github.com/XiaoMi/os-memory",
+        "https://github.com/abenalisrandolph/riverse-ai-agent",
+        "https://github.com/Scorp1o117/plinth",
         "https://github.com/DojoCodingLabs/hermit",
+        "http://arxiv.org/abs/2612.13627v1",
+        "http://arxiv.org/abs/2612.12523v1",
         "http://arxiv.org/abs/2612.11081v1",
-        "http://arxiv.org/abs/2612.10988v1",
-        "http://arxiv.org/abs/2612.09280v1",
-        "http://arxiv.org/abs/2612.09052v1"
+        "http://arxiv.org/abs/2612.10988v2"
+      ],
+      "moved": "stable"
+    },
+    {
+      "label": "Mixture of Experts",
+      "quadrant": "Modèles & Techniques",
+      "ring": "agir",
+      "trl": 7,
+      "innovation_type": "incrementale",
+      "impact": 4,
+      "confidence": 3,
+      "rationale": "Axe KIT-1 « Modèles de fondation et architectures d'apprentissage ». 53 documents récents contre 213 sur la période de référence : sujet en progression (G² = 1.6, non significatif). Présent dans : recherche, code ouvert, communauté ; maturité estimée TRL 7. Enjeu pour l'organisation : Qualité et coût des modèles intégrés à nos offres ; dépendance aux fournisseurs de modèles.",
+      "action": "Décider (KIQ-1.1) : instruire au prochain comité radar une décision d'investissement ou d'industrialisation, avec chiffrage du gain attendu et désignation d'un responsable. Question à éclairer : Quelle architecture est en passe de remplacer le Transformer dense sur nos cas d'usage ?",
+      "kiq": [
+        "KIQ-1.1 : Quelle architecture est en passe de remplacer le Transformer dense sur nos cas d'usage ?"
+      ],
+      "disruption_index": 0.3404,
+      "evidence_urls": [
+        "https://github.com/MiniMax-AI/MiniMax-M4",
+        "https://github.com/hyperionaidev/smol-metal",
+        "http://arxiv.org/abs/2612.13386v1",
+        "http://arxiv.org/abs/2612.13385v1",
+        "http://arxiv.org/abs/2612.13265v1",
+        "http://arxiv.org/abs/2612.12933v1",
+        "http://arxiv.org/abs/2612.12529v1",
+        "http://arxiv.org/abs/2612.12477v1"
+      ],
+      "moved": "stable"
+    },
+    {
+      "label": "RAG",
+      "quadrant": "Infrastructure & Outillage",
+      "ring": "agir",
+      "trl": 7,
+      "innovation_type": "incrementale",
+      "impact": 4,
+      "confidence": 3,
+      "rationale": "Axe KIT-3 « Infrastructure, inférence, coûts et outillage MLOps/LLMOps ». 49 documents récents contre 207 sur la période de référence : sujet en progression (G² = 0.8, non significatif). Présent dans : recherche, code ouvert, communauté ; maturité estimée TRL 7. Enjeu pour l'organisation : Baisse du coût d'inférence et hébergement souverain : marge des offres IA et réponse aux exigences clients.",
+      "action": "Décider (KIQ-3.1) : instruire au prochain comité radar une décision d'investissement ou d'industrialisation, avec chiffrage du gain attendu et désignation d'un responsable. Question à éclairer : Quelle trajectoire du coût d'inférence par million de tokens à 18 mois ?",
+      "kiq": [
+        "KIQ-3.1 : Quelle trajectoire du coût d'inférence par million de tokens à 18 mois ?"
+      ],
+      "disruption_index": 0.3056,
+      "evidence_urls": [
+        "https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab",
+        "https://github.com/raingracklegive/AI-Engineering-Workshop",
+        "https://github.com/withabdul/eling",
+        "https://github.com/mirabase/mirabase",
+        "https://github.com/svetlovtech/capsa",
+        "https://github.com/0xTaoZ/brain-recall",
+        "https://github.com/capture0x/redwitness",
+        "https://openrouter.ai/blog/insights/rag-vs-mcp/"
       ],
       "moved": "stable"
     },
@@ -141,21 +168,21 @@
       "innovation_type": "incrementale",
       "impact": 4,
       "confidence": 3,
-      "rationale": "Axe KIT-3 « Infrastructure, inférence, coûts et outillage MLOps/LLMOps ». 64 documents récents contre 364 sur la période de référence : sujet stable (G² = -1.3). Présent dans : recherche, code ouvert, communauté ; maturité estimée TRL 7. Enjeu pour l'organisation : Baisse du coût d'inférence et hébergement souverain : marge des offres IA et réponse aux exigences clients.",
+      "rationale": "Axe KIT-3 « Infrastructure, inférence, coûts et outillage MLOps/LLMOps ». 67 documents récents contre 368 sur la période de référence : sujet stable (G² = -0.8). Présent dans : recherche, code ouvert, communauté ; maturité estimée TRL 7. Enjeu pour l'organisation : Baisse du coût d'inférence et hébergement souverain : marge des offres IA et réponse aux exigences clients.",
       "action": "Décider (KIQ-3.1) : instruire au prochain comité radar une décision d'investissement ou d'industrialisation, avec chiffrage du gain attendu et désignation d'un responsable. Question à éclairer : Quelle trajectoire du coût d'inférence par million de tokens à 18 mois ?",
       "kiq": [
         "KIQ-3.1 : Quelle trajectoire du coût d'inférence par million de tokens à 18 mois ?"
       ],
-      "disruption_index": 0.2475,
+      "disruption_index": 0.2494,
       "evidence_urls": [
         "https://arxiv.org/abs/2611.34924",
         "https://github.com/zellige-ai/basinkv",
         "https://arxiv.org/abs/2612.00568",
         "https://github.com/Morrowmake/fitq",
         "https://github.com/SergiioB/xe-serve",
-        "http://arxiv.org/abs/2612.11281v1",
-        "http://arxiv.org/abs/2612.10972v1",
-        "http://arxiv.org/abs/2612.10105v1"
+        "https://github.com/Scorp1o117/plinth",
+        "http://arxiv.org/abs/2612.13627v1",
+        "http://arxiv.org/abs/2612.13263v1"
       ],
       "moved": "stable"
     },
@@ -167,47 +194,21 @@
       "innovation_type": "incrementale",
       "impact": 1,
       "confidence": 2,
-      "rationale": "Axe KIT-4 « Sécurité, fiabilité, conformité réglementaire et éthique de l'IA ». 21 documents récents contre 56 sur la période de référence : sujet en progression (G² = 5.2, non significatif). Présent dans : recherche ; maturité estimée TRL 3. Enjeu pour l'organisation : Conformité (AI Act, RGPD) et sécurité de nos produits IA : condition d'accès aux marchés santé et public.",
+      "rationale": "Axe KIT-4 « Sécurité, fiabilité, conformité réglementaire et éthique de l'IA ». 21 documents récents contre 57 sur la période de référence : sujet en progression (G² = 4.8, non significatif). Présent dans : recherche ; maturité estimée TRL 3. Enjeu pour l'organisation : Conformité (AI Act, RGPD) et sécurité de nos produits IA : condition d'accès aux marchés santé et public.",
       "action": "Surveiller (KIQ-4.1) : maintenir le sujet en liste de surveillance et le réévaluer à la prochaine revue trimestrielle. Question à éclairer : Quelles obligations de l'AI Act s'appliquent à nos produits et à quelle échéance ?",
       "kiq": [
         "KIQ-4.1 : Quelles obligations de l'AI Act s'appliquent à nos produits et à quelle échéance ?"
       ],
-      "disruption_index": 0.2433,
+      "disruption_index": 0.2396,
       "evidence_urls": [
+        "http://arxiv.org/abs/2612.13071v1",
+        "http://arxiv.org/abs/2612.12945v1",
         "http://arxiv.org/abs/2612.11626v1",
         "http://arxiv.org/abs/2612.10811v1",
         "http://arxiv.org/abs/2612.09757v1",
         "http://arxiv.org/abs/2612.09419v1",
         "http://arxiv.org/abs/2612.06673v1",
-        "http://arxiv.org/abs/2612.06638v1",
-        "http://arxiv.org/abs/2612.05616v1",
-        "http://arxiv.org/abs/2612.03711v1"
-      ],
-      "moved": "stable"
-    },
-    {
-      "label": "Prompt injection",
-      "quadrant": "Confiance & Régulation",
-      "ring": "agir",
-      "trl": 7,
-      "innovation_type": "incrementale",
-      "impact": 2,
-      "confidence": 3,
-      "rationale": "Axe KIT-4 « Sécurité, fiabilité, conformité réglementaire et éthique de l'IA ». 43 documents récents contre 181 sur la période de référence : sujet en progression (G² = 0.8, non significatif). Présent dans : recherche, code ouvert, communauté ; maturité estimée TRL 7. Enjeu pour l'organisation : Conformité (AI Act, RGPD) et sécurité de nos produits IA : condition d'accès aux marchés santé et public.",
-      "action": "Décider (KIQ-4.2) : instruire au prochain comité radar une décision d'investissement ou d'industrialisation, avec chiffrage du gain attendu et désignation d'un responsable. Question à éclairer : Quelles nouvelles classes d'attaques menacent nos systèmes à base de LLM ?",
-      "kiq": [
-        "KIQ-4.2 : Quelles nouvelles classes d'attaques menacent nos systèmes à base de LLM ?"
-      ],
-      "disruption_index": 0.2432,
-      "evidence_urls": [
-        "https://github.com/capture0x/redwitness",
-        "https://news.ycombinator.com/item?id=50787779",
-        "https://browsesafe.perplexity.ai/leaderboard/",
-        "http://arxiv.org/abs/2612.11588v1",
-        "http://arxiv.org/abs/2612.11370v1",
-        "http://arxiv.org/abs/2612.11013v1",
-        "http://arxiv.org/abs/2612.10967v1",
-        "http://arxiv.org/abs/2612.10623v1"
+        "http://arxiv.org/abs/2612.06638v1"
       ],
       "moved": "stable"
     },
@@ -219,21 +220,21 @@
       "innovation_type": "incrementale",
       "impact": 4,
       "confidence": 3,
-      "rationale": "Axe KIT-4 « Sécurité, fiabilité, conformité réglementaire et éthique de l'IA ». 28 documents récents contre 147 sur la période de référence : sujet stable (G² = -0.1). Présent dans : recherche, code ouvert ; maturité estimée TRL 7. Enjeu pour l'organisation : Conformité (AI Act, RGPD) et sécurité de nos produits IA : condition d'accès aux marchés santé et public.",
+      "rationale": "Axe KIT-4 « Sécurité, fiabilité, conformité réglementaire et éthique de l'IA ». 28 documents récents contre 146 sur la période de référence : sujet stable (G² = -0.1). Présent dans : recherche, code ouvert ; maturité estimée TRL 7. Enjeu pour l'organisation : Conformité (AI Act, RGPD) et sécurité de nos produits IA : condition d'accès aux marchés santé et public.",
       "action": "Décider (KIQ-4.1) : instruire au prochain comité radar une décision d'investissement ou d'industrialisation, avec chiffrage du gain attendu et désignation d'un responsable. Question à éclairer : Quelles obligations de l'AI Act s'appliquent à nos produits et à quelle échéance ?",
       "kiq": [
         "KIQ-4.1 : Quelles obligations de l'AI Act s'appliquent à nos produits et à quelle échéance ?"
       ],
-      "disruption_index": 0.2338,
+      "disruption_index": 0.2369,
       "evidence_urls": [
         "https://github.com/NandhaKishorM/sthiti",
+        "http://arxiv.org/abs/2612.13645v1",
+        "http://arxiv.org/abs/2612.12434v1",
+        "http://arxiv.org/abs/2612.12226v1",
         "http://arxiv.org/abs/2612.11588v1",
         "http://arxiv.org/abs/2612.10174v1",
         "http://arxiv.org/abs/2612.09775v1",
-        "http://arxiv.org/abs/2612.09098v1",
-        "http://arxiv.org/abs/2612.07896v1",
-        "http://arxiv.org/abs/2612.07865v1",
-        "http://arxiv.org/abs/2612.07587v1"
+        "http://arxiv.org/abs/2612.09098v1"
       ],
       "moved": "stable"
     },
@@ -245,21 +246,21 @@
       "innovation_type": "incrementale",
       "impact": 3,
       "confidence": 3,
-      "rationale": "Axe KIT-2 « Agents autonomes et automatisation des processus métier ». 17 documents récents contre 98 sur la période de référence : sujet stable (G² = -0.4). Présent dans : recherche, code ouvert, communauté ; maturité estimée TRL 5. Enjeu pour l'organisation : Nouvelles offres d'automatisation de bout en bout pour nos clients ; menace sur nos prestations à faible valeur ajoutée.",
+      "rationale": "Axe KIT-2 « Agents autonomes et automatisation des processus métier ». 17 documents récents contre 95 sur la période de référence : sujet stable (G² = -0.3). Présent dans : recherche, code ouvert, communauté ; maturité estimée TRL 5. Enjeu pour l'organisation : Nouvelles offres d'automatisation de bout en bout pour nos clients ; menace sur nos prestations à faible valeur ajoutée.",
       "action": "Expérimenter (KIQ-2.1) : lancer une preuve de concept limitée (4 à 6 semaines) sur un cas d'usage interne, avec un critère de succès mesurable. Question à éclairer : Quels processus métier deviennent automatisables de bout en bout par des agents ?",
       "kiq": [
         "KIQ-2.1 : Quels processus métier deviennent automatisables de bout en bout par des agents ?"
       ],
-      "disruption_index": 0.2234,
+      "disruption_index": 0.2258,
       "evidence_urls": [
         "https://github.com/sarvarbekabdupattoyev/dictator-win",
         "https://github.com/CodeGeek04/agent-desktop-fleet",
         "https://github.com/webbrain-one/webbrain",
         "https://github.com/Sensrey/windows-computer-use-pro",
         "https://github.com/Rahuchpred/agentic-color-grading",
-        "http://arxiv.org/abs/2612.07780v1",
-        "http://arxiv.org/abs/2612.06078v1",
-        "http://arxiv.org/abs/2612.04357v1"
+        "http://arxiv.org/abs/2612.12181v1",
+        "http://arxiv.org/abs/2612.12163v1",
+        "http://arxiv.org/abs/2612.07780v1"
       ],
       "moved": "stable"
     },
@@ -271,46 +272,45 @@
       "innovation_type": "incrementale",
       "impact": 4,
       "confidence": 3,
-      "rationale": "Axe KIT-4 « Sécurité, fiabilité, conformité réglementaire et éthique de l'IA ». 7 documents récents contre 117 sur la période de référence : sujet en recul relatif (G² = -14.5) : sujet probablement banalisé, à vérifier avant tout investissement. Présent dans : recherche, code ouvert ; maturité estimée TRL 5. Enjeu pour l'organisation : Conformité (AI Act, RGPD) et sécurité de nos produits IA : condition d'accès aux marchés santé et public.",
+      "rationale": "Axe KIT-4 « Sécurité, fiabilité, conformité réglementaire et éthique de l'IA ». 6 documents récents contre 118 sur la période de référence : sujet en recul relatif (G² = -17.3) : sujet probablement banalisé, à vérifier avant tout investissement. Présent dans : recherche, code ouvert ; maturité estimée TRL 5. Enjeu pour l'organisation : Conformité (AI Act, RGPD) et sécurité de nos produits IA : condition d'accès aux marchés santé et public.",
       "action": "Expérimenter (KIQ-4.1) : lancer une preuve de concept limitée (4 à 6 semaines) sur un cas d'usage interne, avec un critère de succès mesurable. Question à éclairer : Quelles obligations de l'AI Act s'appliquent à nos produits et à quelle échéance ?",
       "kiq": [
         "KIQ-4.1 : Quelles obligations de l'AI Act s'appliquent à nos produits et à quelle échéance ?"
       ],
-      "disruption_index": 0.2073,
+      "disruption_index": 0.2041,
       "evidence_urls": [
         "https://github.com/dongtl/hivescope-agent",
         "http://arxiv.org/abs/2612.05675v1",
         "http://arxiv.org/abs/2612.04626v1",
         "http://arxiv.org/abs/2612.04420v1",
         "http://arxiv.org/abs/2611.40700v1",
-        "http://arxiv.org/abs/2611.37276v1",
-        "http://arxiv.org/abs/2611.33926v1"
+        "http://arxiv.org/abs/2611.37276v1"
       ],
       "moved": "stable"
     },
     {
-      "label": "RAG",
-      "quadrant": "Infrastructure & Outillage",
+      "label": "Prompt injection",
+      "quadrant": "Confiance & Régulation",
       "ring": "agir",
       "trl": 7,
       "innovation_type": "incrementale",
       "impact": 2,
       "confidence": 3,
-      "rationale": "Axe KIT-3 « Infrastructure, inférence, coûts et outillage MLOps/LLMOps ». 45 documents récents contre 206 sur la période de référence : sujet en progression (G² = 0.2, non significatif). Présent dans : recherche, code ouvert, communauté ; maturité estimée TRL 7. Enjeu pour l'organisation : Baisse du coût d'inférence et hébergement souverain : marge des offres IA et réponse aux exigences clients.",
-      "action": "Décider (KIQ-3.1) : instruire au prochain comité radar une décision d'investissement ou d'industrialisation, avec chiffrage du gain attendu et désignation d'un responsable. Question à éclairer : Quelle trajectoire du coût d'inférence par million de tokens à 18 mois ?",
+      "rationale": "Axe KIT-4 « Sécurité, fiabilité, conformité réglementaire et éthique de l'IA ». 38 documents récents contre 187 sur la période de référence : sujet stable (G² = -0.0). Présent dans : recherche, code ouvert, communauté ; maturité estimée TRL 7. Enjeu pour l'organisation : Conformité (AI Act, RGPD) et sécurité de nos produits IA : condition d'accès aux marchés santé et public.",
+      "action": "Décider (KIQ-4.2) : instruire au prochain comité radar une décision d'investissement ou d'industrialisation, avec chiffrage du gain attendu et désignation d'un responsable. Question à éclairer : Quelles nouvelles classes d'attaques menacent nos systèmes à base de LLM ?",
       "kiq": [
-        "KIQ-3.1 : Quelle trajectoire du coût d'inférence par million de tokens à 18 mois ?"
+        "KIQ-4.2 : Quelles nouvelles classes d'attaques menacent nos systèmes à base de LLM ?"
       ],
-      "disruption_index": 0.2059,
+      "disruption_index": 0.1951,
       "evidence_urls": [
-        "https://github.com/svetlovtech/capsa",
-        "https://github.com/0xTaoZ/brain-recall",
-        "https://github.com/withabdul/eling",
+        "https://github.com/superstresser/claude-jailbreak",
         "https://github.com/capture0x/redwitness",
-        "https://openrouter.ai/blog/insights/rag-vs-mcp/",
-        "http://arxiv.org/abs/2612.10638v1",
-        "http://arxiv.org/abs/2612.10478v1",
-        "http://arxiv.org/abs/2612.09422v1"
+        "https://news.ycombinator.com/item?id=50787779",
+        "https://browsesafe.perplexity.ai/leaderboard/",
+        "http://arxiv.org/abs/2612.12436v1",
+        "http://arxiv.org/abs/2612.12274v1",
+        "http://arxiv.org/abs/2612.11588v1",
+        "http://arxiv.org/abs/2612.11370v1"
       ],
       "moved": "stable"
     },
@@ -327,42 +327,16 @@
       "kiq": [
         "KIQ-1.1 : Quelle architecture est en passe de remplacer le Transformer dense sur nos cas d'usage ?"
       ],
-      "disruption_index": 0.146,
+      "disruption_index": 0.1449,
       "evidence_urls": [
+        "http://arxiv.org/abs/2612.13675v1",
+        "http://arxiv.org/abs/2612.13192v1",
+        "http://arxiv.org/abs/2612.12801v1",
+        "http://arxiv.org/abs/2612.11873v1",
         "http://arxiv.org/abs/2612.09871v1",
         "http://arxiv.org/abs/2612.09260v1",
         "http://arxiv.org/abs/2612.08999v1",
-        "http://arxiv.org/abs/2612.07818v1",
-        "http://arxiv.org/abs/2612.06903v1",
-        "http://arxiv.org/abs/2612.06631v1",
-        "http://arxiv.org/abs/2612.05986v2",
-        "http://arxiv.org/abs/2612.05986v1"
-      ],
-      "moved": "stable"
-    },
-    {
-      "label": "Speculative decoding",
-      "quadrant": "Infrastructure & Outillage",
-      "ring": "surveiller",
-      "trl": 3,
-      "innovation_type": "incrementale",
-      "impact": 1,
-      "confidence": 2,
-      "rationale": "Axe KIT-3 « Infrastructure, inférence, coûts et outillage MLOps/LLMOps ». 24 documents récents contre 101 sur la période de référence : sujet en progression (G² = 0.4, non significatif). Présent dans : recherche ; maturité estimée TRL 3. Enjeu pour l'organisation : Baisse du coût d'inférence et hébergement souverain : marge des offres IA et réponse aux exigences clients.",
-      "action": "Surveiller (KIQ-3.1) : maintenir le sujet en liste de surveillance et le réévaluer à la prochaine revue trimestrielle. Question à éclairer : Quelle trajectoire du coût d'inférence par million de tokens à 18 mois ?",
-      "kiq": [
-        "KIQ-3.1 : Quelle trajectoire du coût d'inférence par million de tokens à 18 mois ?"
-      ],
-      "disruption_index": 0.1029,
-      "evidence_urls": [
-        "http://arxiv.org/abs/2612.10981v1",
-        "http://arxiv.org/abs/2612.09298v1",
-        "http://arxiv.org/abs/2612.06227v1",
-        "http://arxiv.org/abs/2612.05672v1",
-        "http://arxiv.org/abs/2612.05507v1",
-        "http://arxiv.org/abs/2612.05252v1",
-        "http://arxiv.org/abs/2612.05210v1",
-        "http://arxiv.org/abs/2612.05048v1"
+        "http://arxiv.org/abs/2612.07818v1"
       ],
       "moved": "stable"
     },
@@ -374,21 +348,47 @@
       "innovation_type": "incrementale",
       "impact": 1,
       "confidence": 2,
-      "rationale": "Axe KIT-1 « Modèles de fondation et architectures d'apprentissage ». 21 documents récents contre 99 sur la période de référence : sujet en progression (G² = 0.0, non significatif). Présent dans : recherche ; maturité estimée TRL 3. Enjeu pour l'organisation : Qualité et coût des modèles intégrés à nos offres ; dépendance aux fournisseurs de modèles.",
+      "rationale": "Axe KIT-1 « Modèles de fondation et architectures d'apprentissage ». 20 documents récents contre 101 sur la période de référence : sujet stable (G² = -0.0). Présent dans : recherche ; maturité estimée TRL 3. Enjeu pour l'organisation : Qualité et coût des modèles intégrés à nos offres ; dépendance aux fournisseurs de modèles.",
       "action": "Surveiller (KIQ-1.2) : maintenir le sujet en liste de surveillance et le réévaluer à la prochaine revue trimestrielle. Question à éclairer : Quand un petit modèle (< 10 Md de paramètres) atteindra-t-il le niveau de nos modèles actuels ?",
       "kiq": [
         "KIQ-1.2 : Quand un petit modèle (< 10 Md de paramètres) atteindra-t-il le niveau de nos modèles actuels ?"
       ],
-      "disruption_index": 0.0703,
+      "disruption_index": 0.0664,
       "evidence_urls": [
+        "http://arxiv.org/abs/2612.12682v1",
+        "http://arxiv.org/abs/2612.12439v1",
         "http://arxiv.org/abs/2612.09347v1",
         "http://arxiv.org/abs/2612.07314v1",
         "http://arxiv.org/abs/2612.07094v1",
         "http://arxiv.org/abs/2612.05680v1",
         "http://arxiv.org/abs/2612.05670v1",
-        "http://arxiv.org/abs/2612.05231v1",
-        "http://arxiv.org/abs/2612.04941v1",
-        "http://arxiv.org/abs/2612.04106v1"
+        "http://arxiv.org/abs/2612.05231v1"
+      ],
+      "moved": "stable"
+    },
+    {
+      "label": "Speculative decoding",
+      "quadrant": "Infrastructure & Outillage",
+      "ring": "surveiller",
+      "trl": 3,
+      "innovation_type": "incrementale",
+      "impact": 1,
+      "confidence": 2,
+      "rationale": "Axe KIT-3 « Infrastructure, inférence, coûts et outillage MLOps/LLMOps ». 17 documents récents contre 107 sur la période de référence : sujet stable (G² = -1.0). Présent dans : recherche ; maturité estimée TRL 3. Enjeu pour l'organisation : Baisse du coût d'inférence et hébergement souverain : marge des offres IA et réponse aux exigences clients.",
+      "action": "Surveiller (KIQ-3.1) : maintenir le sujet en liste de surveillance et le réévaluer à la prochaine revue trimestrielle. Question à éclairer : Quelle trajectoire du coût d'inférence par million de tokens à 18 mois ?",
+      "kiq": [
+        "KIQ-3.1 : Quelle trajectoire du coût d'inférence par million de tokens à 18 mois ?"
+      ],
+      "disruption_index": 0.0619,
+      "evidence_urls": [
+        "http://arxiv.org/abs/2612.10981v1",
+        "http://arxiv.org/abs/2612.09298v1",
+        "http://arxiv.org/abs/2612.06227v1",
+        "http://arxiv.org/abs/2612.05672v1",
+        "http://arxiv.org/abs/2612.05507v1",
+        "http://arxiv.org/abs/2612.05252v1",
+        "http://arxiv.org/abs/2612.05210v1",
+        "http://arxiv.org/abs/2612.05048v1"
       ],
       "moved": "stable"
     }

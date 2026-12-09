@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "quadrants": [
     {
       "name": "Confiance & Régulation"
@@ -49,17 +49,9 @@
       "label": "Gui Grounding",
       "quadrant": 2,
       "ring": 3,
-      "moved": 2,
+      "moved": 0,
       "active": true,
       "link": "http://arxiv.org/abs/2612.11116v1"
-    },
-    {
-      "label": "Mixture of Experts",
-      "quadrant": 3,
-      "ring": 0,
-      "moved": 1,
-      "active": true,
-      "link": "https://github.com/MiniMax-AI/MiniMax-M4"
     },
     {
       "label": "On-device AI",
@@ -67,7 +59,23 @@
       "ring": 0,
       "moved": 0,
       "active": true,
-      "link": "https://github.com/abenalisrandolph/riverse-ai-agent"
+      "link": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/"
+    },
+    {
+      "label": "Mixture of Experts",
+      "quadrant": 3,
+      "ring": 0,
+      "moved": 0,
+      "active": true,
+      "link": "https://github.com/MiniMax-AI/MiniMax-M4"
+    },
+    {
+      "label": "RAG",
+      "quadrant": 1,
+      "ring": 0,
+      "moved": 0,
+      "active": true,
+      "link": "https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab"
     },
     {
       "label": "Quantization 1-4 bits",
@@ -83,15 +91,7 @@
       "ring": 3,
       "moved": 0,
       "active": true,
-      "link": "http://arxiv.org/abs/2612.11626v1"
-    },
-    {
-      "label": "Prompt injection",
-      "quadrant": 0,
-      "ring": 0,
-      "moved": 0,
-      "active": true,
-      "link": "https://github.com/capture0x/redwitness"
+      "link": "http://arxiv.org/abs/2612.13071v1"
     },
     {
       "label": "Interpretability",
@@ -118,12 +118,12 @@
       "link": "https://github.com/dongtl/hivescope-agent"
     },
     {
-      "label": "RAG",
-      "quadrant": 1,
+      "label": "Prompt injection",
+      "quadrant": 0,
       "ring": 0,
       "moved": 0,
       "active": true,
-      "link": "https://github.com/svetlovtech/capsa"
+      "link": "https://github.com/superstresser/claude-jailbreak"
     },
     {
       "label": "World Models",
@@ -131,7 +131,15 @@
       "ring": 3,
       "moved": 0,
       "active": true,
-      "link": "http://arxiv.org/abs/2612.09871v1"
+      "link": "http://arxiv.org/abs/2612.13675v1"
+    },
+    {
+      "label": "Small Language Models",
+      "quadrant": 3,
+      "ring": 3,
+      "moved": 0,
+      "active": true,
+      "link": "http://arxiv.org/abs/2612.12682v1"
     },
     {
       "label": "Speculative decoding",
@@ -140,14 +148,6 @@
       "moved": 0,
       "active": true,
       "link": "http://arxiv.org/abs/2612.10981v1"
-    },
-    {
-      "label": "Small Language Models",
-      "quadrant": 3,
-      "ring": 3,
-      "moved": 0,
-      "active": true,
-      "link": "http://arxiv.org/abs/2612.09347v1"
     }
   ]
 }
