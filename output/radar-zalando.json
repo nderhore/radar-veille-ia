@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "quadrants": [
     {
       "name": "Confiance & Régulation"
@@ -46,12 +46,20 @@
       "link": "https://www.aboutamazon.com/amazon-ergo"
     },
     {
+      "label": "Alzheimer S",
+      "quadrant": 3,
+      "ring": 3,
+      "moved": 2,
+      "active": true,
+      "link": "http://arxiv.org/abs/2612.14201v1"
+    },
+    {
       "label": "Gui Grounding",
       "quadrant": 2,
       "ring": 3,
       "moved": 0,
       "active": true,
-      "link": "http://arxiv.org/abs/2612.11116v1"
+      "link": "http://arxiv.org/abs/2612.11116v2"
     },
     {
       "label": "On-device AI",
@@ -62,14 +70,6 @@
       "link": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/"
     },
     {
-      "label": "Mixture of Experts",
-      "quadrant": 3,
-      "ring": 0,
-      "moved": 0,
-      "active": true,
-      "link": "https://github.com/MiniMax-AI/MiniMax-M4"
-    },
-    {
       "label": "RAG",
       "quadrant": 1,
       "ring": 0,
@@ -78,20 +78,20 @@
       "link": "https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab"
     },
     {
+      "label": "Mixture of Experts",
+      "quadrant": 3,
+      "ring": 0,
+      "moved": 0,
+      "active": true,
+      "link": "https://github.com/MiniMax-AI/MiniMax-M4"
+    },
+    {
       "label": "Quantization 1-4 bits",
       "quadrant": 1,
       "ring": 0,
       "moved": 0,
       "active": true,
-      "link": "https://arxiv.org/abs/2611.34924"
-    },
-    {
-      "label": "Machine unlearning",
-      "quadrant": 0,
-      "ring": 3,
-      "moved": 0,
-      "active": true,
-      "link": "http://arxiv.org/abs/2612.13071v1"
+      "link": "https://github.com/zellige-ai/basinkv"
     },
     {
       "label": "Interpretability",
@@ -110,6 +110,22 @@
       "link": "https://github.com/sarvarbekabdupattoyev/dictator-win"
     },
     {
+      "label": "Machine unlearning",
+      "quadrant": 0,
+      "ring": 3,
+      "moved": 0,
+      "active": true,
+      "link": "http://arxiv.org/abs/2612.15395v1"
+    },
+    {
+      "label": "Prompt injection",
+      "quadrant": 0,
+      "ring": 0,
+      "moved": 0,
+      "active": true,
+      "link": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/"
+    },
+    {
       "label": "AI Act",
       "quadrant": 0,
       "ring": 1,
@@ -118,20 +134,12 @@
       "link": "https://github.com/dongtl/hivescope-agent"
     },
     {
-      "label": "Prompt injection",
-      "quadrant": 0,
-      "ring": 0,
-      "moved": 0,
-      "active": true,
-      "link": "https://github.com/superstresser/claude-jailbreak"
-    },
-    {
       "label": "World Models",
       "quadrant": 3,
       "ring": 3,
       "moved": 0,
       "active": true,
-      "link": "http://arxiv.org/abs/2612.13675v1"
+      "link": "http://arxiv.org/abs/2612.15307v1"
     },
     {
       "label": "Small Language Models",
@@ -139,15 +147,7 @@
       "ring": 3,
       "moved": 0,
       "active": true,
-      "link": "http://arxiv.org/abs/2612.12682v1"
-    },
-    {
-      "label": "Speculative decoding",
-      "quadrant": 1,
-      "ring": 3,
-      "moved": 0,
-      "active": true,
-      "link": "http://arxiv.org/abs/2612.10981v1"
+      "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx"
     }
   ]
 }
