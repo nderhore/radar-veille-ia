@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-14",
   "quadrants": [
     {
       "name": "Confiance & Régulation"
@@ -46,28 +46,20 @@
       "link": "https://github.com/wrong-nebula/sculta"
     },
     {
-      "label": "Gui Grounding",
+      "label": "Code Cursor",
       "quadrant": 2,
-      "ring": 3,
-      "moved": 0,
+      "ring": 2,
+      "moved": 2,
       "active": true,
-      "link": "http://arxiv.org/abs/2612.11116v1"
+      "link": "https://github.com/Justin-sky/experience-engine-skill"
     },
     {
-      "label": "RAG",
-      "quadrant": 1,
-      "ring": 0,
-      "moved": 0,
+      "label": "Server Cli",
+      "quadrant": 2,
+      "ring": 2,
+      "moved": 2,
       "active": true,
-      "link": "https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab"
-    },
-    {
-      "label": "On-device AI",
-      "quadrant": 1,
-      "ring": 0,
-      "moved": 0,
-      "active": true,
-      "link": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/"
+      "link": "https://github.com/JazzuLu/agent-offload"
     },
     {
       "label": "Mixture of Experts",
@@ -78,28 +70,12 @@
       "link": "https://github.com/MiniMax-AI/MiniMax-M4"
     },
     {
-      "label": "Machine unlearning",
-      "quadrant": 0,
-      "ring": 3,
-      "moved": 0,
-      "active": true,
-      "link": "http://arxiv.org/abs/2612.16801v1"
-    },
-    {
-      "label": "Quantization 1-4 bits",
+      "label": "RAG",
       "quadrant": 1,
       "ring": 0,
       "moved": 0,
       "active": true,
-      "link": "https://github.com/zellige-ai/basinkv"
-    },
-    {
-      "label": "Interpretability",
-      "quadrant": 0,
-      "ring": 0,
-      "moved": 0,
-      "active": true,
-      "link": "https://github.com/NandhaKishorM/sthiti"
+      "link": "https://github.com/corpdock-ai/corpdock"
     },
     {
       "label": "Prompt injection",
@@ -110,12 +86,44 @@
       "link": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/"
     },
     {
-      "label": "Computer use",
-      "quadrant": 2,
-      "ring": 1,
+      "label": "Machine unlearning",
+      "quadrant": 0,
+      "ring": 3,
       "moved": 0,
       "active": true,
+      "link": "http://arxiv.org/abs/2612.18849v1"
+    },
+    {
+      "label": "Computer use",
+      "quadrant": 2,
+      "ring": 0,
+      "moved": 1,
+      "active": true,
       "link": "https://github.com/sarvarbekabdupattoyev/dictator-win"
+    },
+    {
+      "label": "On-device AI",
+      "quadrant": 1,
+      "ring": 0,
+      "moved": 0,
+      "active": true,
+      "link": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/"
+    },
+    {
+      "label": "Interpretability",
+      "quadrant": 0,
+      "ring": 0,
+      "moved": 0,
+      "active": true,
+      "link": "https://github.com/NandhaKishorM/sthiti"
+    },
+    {
+      "label": "Quantization 1-4 bits",
+      "quadrant": 1,
+      "ring": 0,
+      "moved": 0,
+      "active": true,
+      "link": "https://github.com/zellige-ai/basinkv"
     },
     {
       "label": "AI Act",
@@ -139,15 +147,7 @@
       "ring": 3,
       "moved": 0,
       "active": true,
-      "link": "http://arxiv.org/abs/2612.17071v1"
-    },
-    {
-      "label": "Speculative decoding",
-      "quadrant": 1,
-      "ring": 3,
-      "moved": 2,
-      "active": true,
-      "link": "http://arxiv.org/abs/2612.16914v1"
+      "link": "http://arxiv.org/abs/2612.18338v1"
     }
   ]
 }
