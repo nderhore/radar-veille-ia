@@ -1,24 +1,30 @@
 {
-  "signaux_total": 26432,
+  "signaux_total": 26679,
   "par_source": {
-    "arxiv": 21868,
-    "hackernews": 2420,
-    "github": 1174,
-    "rss:TechCrunch : AI": 641,
-    "rss:Hugging Face Blog": 153,
-    "rss:MIT Technology Review : AI": 73,
-    "rss:CNIL : Actualités": 52,
+    "arxiv": 22072,
+    "hackernews": 2436,
+    "github": 1192,
+    "rss:TechCrunch : AI": 644,
+    "rss:Hugging Face Blog": 155,
+    "rss:MIT Technology Review : AI": 76,
+    "rss:CNIL : Actualités": 53,
     "rss:Google DeepMind Blog": 51
   },
   "par_axe": {
-    "KIT-1": 10263,
-    "KIT-2": 9809,
-    "KIT-3": 3324,
-    "KIT-4": 2366,
-    "hors périmètre": 670
+    "KIT-1": 10352,
+    "KIT-2": 9919,
+    "KIT-3": 3343,
+    "KIT-4": 2388,
+    "hors périmètre": 677
   },
   "verdicts": {},
   "executions": [
+    {
+      "run_at": "2026-12-16T15:53:10.588992+00:00",
+      "collected": 570,
+      "inserted": 247,
+      "errors": "[]"
+    },
     {
       "run_at": "2026-12-16T00:59:08.036911+00:00",
       "collected": 466,
@@ -72,13 +78,7 @@
       "collected": 920,
       "inserted": 726,
       "errors": "[]"
-    },
-    {
-      "run_at": "2026-12-01T23:37:14.931120+00:00",
-      "collected": 159,
-      "inserted": 112,
-      "errors": "[\"arxiv: échec de la collecte sur export.arxiv.org après 4 tentatives\"]"
     }
   ],
-  "radars_archives": 49
+  "radars_archives": 50
 }

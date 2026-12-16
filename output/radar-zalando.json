@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "quadrants": [
     {
       "name": "Confiance & Régulation"
@@ -30,6 +30,14 @@
   ],
   "entries": [
     {
+      "label": "Recursive Self-Improvement",
+      "quadrant": 2,
+      "ring": 2,
+      "moved": 2,
+      "active": true,
+      "link": "https://www.anthropic.com/research/working-papers/2026-04"
+    },
+    {
       "label": "Model Context Protocol",
       "quadrant": 2,
       "ring": 0,
@@ -38,44 +46,28 @@
       "link": "https://github.com/wrong-nebula/sculta"
     },
     {
-      "label": "Code Cursor",
+      "label": "Trace Act",
+      "quadrant": 0,
+      "ring": 2,
+      "moved": 2,
+      "active": true,
+      "link": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"
+    },
+    {
+      "label": "Robot-Use Agents",
+      "quadrant": 2,
+      "ring": 3,
+      "moved": 2,
+      "active": true,
+      "link": "http://arxiv.org/abs/2612.22791v1"
+    },
+    {
+      "label": "Claude Code Cursor",
       "quadrant": 2,
       "ring": 2,
-      "moved": 0,
+      "moved": 2,
       "active": true,
       "link": "https://github.com/Justin-sky/experience-engine-skill"
-    },
-    {
-      "label": "Server Cli",
-      "quadrant": 2,
-      "ring": 2,
-      "moved": 0,
-      "active": true,
-      "link": "https://github.com/JazzuLu/agent-offload"
-    },
-    {
-      "label": "Mixture of Experts",
-      "quadrant": 3,
-      "ring": 0,
-      "moved": 0,
-      "active": true,
-      "link": "https://github.com/MiniMax-AI/MiniMax-M4"
-    },
-    {
-      "label": "RAG",
-      "quadrant": 1,
-      "ring": 0,
-      "moved": 0,
-      "active": true,
-      "link": "https://github.com/corpdock-ai/corpdock"
-    },
-    {
-      "label": "On-device AI",
-      "quadrant": 1,
-      "ring": 0,
-      "moved": 0,
-      "active": true,
-      "link": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/"
     },
     {
       "label": "Prompt injection",
@@ -86,12 +78,28 @@
       "link": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/"
     },
     {
-      "label": "Interpretability",
-      "quadrant": 0,
+      "label": "Mixture of Experts",
+      "quadrant": 3,
       "ring": 0,
       "moved": 0,
       "active": true,
-      "link": "https://github.com/NandhaKishorM/sthiti"
+      "link": "https://github.com/MiniMax-AI/MiniMax-M4"
+    },
+    {
+      "label": "On-device AI",
+      "quadrant": 1,
+      "ring": 0,
+      "moved": 0,
+      "active": true,
+      "link": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/"
+    },
+    {
+      "label": "RAG",
+      "quadrant": 1,
+      "ring": 0,
+      "moved": 0,
+      "active": true,
+      "link": "https://github.com/corpdock-ai/corpdock"
     },
     {
       "label": "Computer use",
@@ -102,18 +110,18 @@
       "link": "https://github.com/sarvarbekabdupattoyev/dictator-win"
     },
     {
-      "label": "Quantization 1-4 bits",
+      "label": "Speculative decoding",
       "quadrant": 1,
-      "ring": 0,
+      "ring": 1,
       "moved": 0,
       "active": true,
       "link": "https://github.com/0xSero/obliterate-model"
     },
     {
-      "label": "Speculative decoding",
+      "label": "Quantization 1-4 bits",
       "quadrant": 1,
-      "ring": 1,
-      "moved": 2,
+      "ring": 0,
+      "moved": 0,
       "active": true,
       "link": "https://github.com/0xSero/obliterate-model"
     },
@@ -131,7 +139,7 @@
       "ring": 3,
       "moved": 0,
       "active": true,
-      "link": "http://arxiv.org/abs/2612.18849v1"
+      "link": "http://arxiv.org/abs/2612.25035v1"
     },
     {
       "label": "Small Language Models",
@@ -139,15 +147,7 @@
       "ring": 3,
       "moved": 0,
       "active": true,
-      "link": "http://arxiv.org/abs/2612.21229v1"
-    },
-    {
-      "label": "Watermarking",
-      "quadrant": 0,
-      "ring": 3,
-      "moved": 2,
-      "active": true,
-      "link": "http://arxiv.org/abs/2612.22262v1"
+      "link": "http://arxiv.org/abs/2612.25092v1"
     }
   ]
 }
