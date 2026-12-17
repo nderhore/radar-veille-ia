@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "quadrants": [
     {
       "name": "Confiance & Régulation"
@@ -33,7 +33,7 @@
       "label": "Recursive Self-Improvement",
       "quadrant": 2,
       "ring": 2,
-      "moved": 2,
+      "moved": 0,
       "active": true,
       "link": "https://www.anthropic.com/research/working-papers/2026-04"
     },
@@ -43,13 +43,13 @@
       "ring": 0,
       "moved": 0,
       "active": true,
-      "link": "https://github.com/wrong-nebula/sculta"
+      "link": "https://github.com/okimesem1983/blender-ai-mcp-addon"
     },
     {
       "label": "Trace Act",
       "quadrant": 0,
       "ring": 2,
-      "moved": 2,
+      "moved": 0,
       "active": true,
       "link": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"
     },
@@ -57,15 +57,23 @@
       "label": "Robot-Use Agents",
       "quadrant": 2,
       "ring": 3,
-      "moved": 2,
+      "moved": 0,
       "active": true,
       "link": "http://arxiv.org/abs/2612.22791v1"
+    },
+    {
+      "label": "Agent Skill",
+      "quadrant": 2,
+      "ring": 1,
+      "moved": 2,
+      "active": true,
+      "link": "https://github.com/maobao-ai/banana3-25d-parallax"
     },
     {
       "label": "Claude Code Cursor",
       "quadrant": 2,
       "ring": 2,
-      "moved": 2,
+      "moved": 0,
       "active": true,
       "link": "https://github.com/Justin-sky/experience-engine-skill"
     },
@@ -78,28 +86,20 @@
       "link": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/"
     },
     {
-      "label": "Mixture of Experts",
-      "quadrant": 3,
-      "ring": 0,
-      "moved": 0,
-      "active": true,
-      "link": "https://github.com/MiniMax-AI/MiniMax-M4"
-    },
-    {
-      "label": "On-device AI",
-      "quadrant": 1,
-      "ring": 0,
-      "moved": 0,
-      "active": true,
-      "link": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/"
-    },
-    {
       "label": "RAG",
       "quadrant": 1,
       "ring": 0,
       "moved": 0,
       "active": true,
       "link": "https://github.com/corpdock-ai/corpdock"
+    },
+    {
+      "label": "Mixture of Experts",
+      "quadrant": 3,
+      "ring": 0,
+      "moved": 0,
+      "active": true,
+      "link": "https://github.com/MiniMax-AI/MiniMax-M4"
     },
     {
       "label": "Computer use",
@@ -110,17 +110,17 @@
       "link": "https://github.com/sarvarbekabdupattoyev/dictator-win"
     },
     {
+      "label": "On-device AI",
+      "quadrant": 1,
+      "ring": 0,
+      "moved": 0,
+      "active": true,
+      "link": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/"
+    },
+    {
       "label": "Speculative decoding",
       "quadrant": 1,
       "ring": 1,
-      "moved": 0,
-      "active": true,
-      "link": "https://github.com/0xSero/obliterate-model"
-    },
-    {
-      "label": "Quantization 1-4 bits",
-      "quadrant": 1,
-      "ring": 0,
       "moved": 0,
       "active": true,
       "link": "https://github.com/0xSero/obliterate-model"
@@ -134,20 +134,20 @@
       "link": "https://github.com/dongtl/hivescope-agent"
     },
     {
+      "label": "Quantization 1-4 bits",
+      "quadrant": 1,
+      "ring": 0,
+      "moved": 0,
+      "active": true,
+      "link": "https://github.com/0xSero/obliterate-model"
+    },
+    {
       "label": "Machine unlearning",
       "quadrant": 0,
       "ring": 3,
       "moved": 0,
       "active": true,
       "link": "http://arxiv.org/abs/2612.25035v1"
-    },
-    {
-      "label": "Small Language Models",
-      "quadrant": 3,
-      "ring": 3,
-      "moved": 0,
-      "active": true,
-      "link": "http://arxiv.org/abs/2612.25092v1"
     }
   ]
 }
