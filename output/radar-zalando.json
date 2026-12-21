@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "quadrants": [
     {
       "name": "Confiance & Régulation"
@@ -30,36 +30,52 @@
   ],
   "entries": [
     {
-      "label": "Trace Act",
-      "quadrant": 0,
-      "ring": 2,
-      "moved": 0,
-      "active": true,
-      "link": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"
-    },
-    {
-      "label": "Robot-Use Agents",
+      "label": "Production Agent",
       "quadrant": 2,
-      "ring": 3,
-      "moved": 0,
+      "ring": 1,
+      "moved": 2,
       "active": true,
-      "link": "http://arxiv.org/abs/2612.22791v1"
+      "link": "https://github.com/teresamelendez/kling-ai-video-luma-dream-machine-kit"
     },
     {
-      "label": "Claude Code Cursor",
+      "label": "Video Agent",
+      "quadrant": 2,
+      "ring": 1,
+      "moved": 2,
+      "active": true,
+      "link": "https://github.com/Mario1462/sdxl-lora-training-controlnet-pose-video-kit"
+    },
+    {
+      "label": "Cursor Codex",
       "quadrant": 2,
       "ring": 2,
-      "moved": 0,
+      "moved": 2,
       "active": true,
-      "link": "https://github.com/Justin-sky/experience-engine-skill"
+      "link": "https://github.com/teresamelendez/kling-ai-video-luma-dream-machine-kit"
     },
     {
-      "label": "Prompt injection",
-      "quadrant": 0,
-      "ring": 0,
-      "moved": 0,
+      "label": "Code Cursor",
+      "quadrant": 2,
+      "ring": 2,
+      "moved": 2,
       "active": true,
-      "link": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/"
+      "link": "https://github.com/teresamelendez/kling-ai-video-luma-dream-machine-kit"
+    },
+    {
+      "label": "Codex Windsurf",
+      "quadrant": 2,
+      "ring": 2,
+      "moved": 2,
+      "active": true,
+      "link": "https://github.com/teresamelendez/kling-ai-video-luma-dream-machine-kit"
+    },
+    {
+      "label": "Skills Kit",
+      "quadrant": 2,
+      "ring": 2,
+      "moved": 2,
+      "active": true,
+      "link": "https://github.com/teresamelendez/kling-ai-video-luma-dream-machine-kit"
     },
     {
       "label": "Model Context Protocol",
@@ -67,7 +83,7 @@
       "ring": 0,
       "moved": 0,
       "active": true,
-      "link": "https://github.com/okimesem1983/blender-ai-mcp-addon"
+      "link": "https://github.com/Bndrwe/bob"
     },
     {
       "label": "On-device AI",
@@ -86,17 +102,33 @@
       "link": "https://github.com/TianyuCodings/NanoSkydive"
     },
     {
-      "label": "RAG",
-      "quadrant": 1,
+      "label": "Prompt injection",
+      "quadrant": 0,
       "ring": 0,
       "moved": 0,
       "active": true,
-      "link": "https://github.com/corpdock-ai/corpdock"
+      "link": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/"
     },
     {
       "label": "Speculative decoding",
       "quadrant": 1,
       "ring": 1,
+      "moved": 0,
+      "active": true,
+      "link": "https://github.com/0xSero/obliterate-model"
+    },
+    {
+      "label": "RAG",
+      "quadrant": 1,
+      "ring": 0,
+      "moved": 0,
+      "active": true,
+      "link": "https://github.com/henryk149/langchain-ai-sdk-kit"
+    },
+    {
+      "label": "Quantization 1-4 bits",
+      "quadrant": 1,
+      "ring": 0,
       "moved": 0,
       "active": true,
       "link": "https://github.com/0xSero/obliterate-model"
@@ -110,44 +142,12 @@
       "link": "https://github.com/0xSero/obliterate-model"
     },
     {
-      "label": "Quantization 1-4 bits",
-      "quadrant": 1,
-      "ring": 0,
-      "moved": 0,
-      "active": true,
-      "link": "https://github.com/0xSero/obliterate-model"
-    },
-    {
       "label": "Interpretability",
       "quadrant": 0,
       "ring": 0,
-      "moved": 2,
-      "active": true,
-      "link": "https://github.com/ProtectorDevastate/gated-deltanet-llm-engine"
-    },
-    {
-      "label": "Watermarking",
-      "quadrant": 0,
-      "ring": 3,
-      "moved": 2,
-      "active": true,
-      "link": "http://arxiv.org/abs/2612.28856v1"
-    },
-    {
-      "label": "Small Language Models",
-      "quadrant": 3,
-      "ring": 3,
-      "moved": 2,
-      "active": true,
-      "link": "http://arxiv.org/abs/2612.28330v1"
-    },
-    {
-      "label": "Machine unlearning",
-      "quadrant": 0,
-      "ring": 3,
       "moved": 0,
       "active": true,
-      "link": "http://arxiv.org/abs/2612.28435v1"
+      "link": "https://github.com/ProtectorDevastate/gated-deltanet-llm-engine"
     }
   ]
 }
