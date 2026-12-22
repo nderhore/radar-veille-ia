@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "quadrants": [
     {
       "name": "Confiance & Régulation"
@@ -33,7 +33,7 @@
       "label": "Production Agent",
       "quadrant": 2,
       "ring": 1,
-      "moved": 2,
+      "moved": 0,
       "active": true,
       "link": "https://github.com/teresamelendez/kling-ai-video-luma-dream-machine-kit"
     },
@@ -41,12 +41,12 @@
       "label": "Video Agent",
       "quadrant": 2,
       "ring": 1,
-      "moved": 2,
+      "moved": 0,
       "active": true,
       "link": "https://github.com/Mario1462/sdxl-lora-training-controlnet-pose-video-kit"
     },
     {
-      "label": "Cursor Codex",
+      "label": "Code Cursor Codex",
       "quadrant": 2,
       "ring": 2,
       "moved": 2,
@@ -54,7 +54,7 @@
       "link": "https://github.com/teresamelendez/kling-ai-video-luma-dream-machine-kit"
     },
     {
-      "label": "Code Cursor",
+      "label": "Claude Code Cursor",
       "quadrant": 2,
       "ring": 2,
       "moved": 2,
@@ -65,12 +65,12 @@
       "label": "Codex Windsurf",
       "quadrant": 2,
       "ring": 2,
-      "moved": 2,
+      "moved": 0,
       "active": true,
       "link": "https://github.com/teresamelendez/kling-ai-video-luma-dream-machine-kit"
     },
     {
-      "label": "Skills Kit",
+      "label": "Agent Skills Kit",
       "quadrant": 2,
       "ring": 2,
       "moved": 2,
@@ -86,20 +86,20 @@
       "link": "https://github.com/Bndrwe/bob"
     },
     {
+      "label": "Computer use",
+      "quadrant": 2,
+      "ring": 0,
+      "moved": 0,
+      "active": true,
+      "link": "https://github.com/PycKamil/skyfall"
+    },
+    {
       "label": "On-device AI",
       "quadrant": 1,
       "ring": 0,
       "moved": 0,
       "active": true,
       "link": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/"
-    },
-    {
-      "label": "Computer use",
-      "quadrant": 2,
-      "ring": 0,
-      "moved": 0,
-      "active": true,
-      "link": "https://github.com/TianyuCodings/NanoSkydive"
     },
     {
       "label": "Prompt injection",
@@ -126,12 +126,12 @@
       "link": "https://github.com/henryk149/langchain-ai-sdk-kit"
     },
     {
-      "label": "Quantization 1-4 bits",
-      "quadrant": 1,
+      "label": "Interpretability",
+      "quadrant": 0,
       "ring": 0,
       "moved": 0,
       "active": true,
-      "link": "https://github.com/0xSero/obliterate-model"
+      "link": "https://github.com/ProtectorDevastate/gated-deltanet-llm-engine"
     },
     {
       "label": "Mixture of Experts",
@@ -142,12 +142,12 @@
       "link": "https://github.com/0xSero/obliterate-model"
     },
     {
-      "label": "Interpretability",
-      "quadrant": 0,
+      "label": "Quantization 1-4 bits",
+      "quadrant": 1,
       "ring": 0,
       "moved": 0,
       "active": true,
-      "link": "https://github.com/ProtectorDevastate/gated-deltanet-llm-engine"
+      "link": "https://github.com/0xSero/obliterate-model"
     }
   ]
 }
