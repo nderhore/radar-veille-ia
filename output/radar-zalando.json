@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "quadrants": [
     {
       "name": "Confiance & Régulation"
@@ -46,18 +46,10 @@
       "link": "https://github.com/Mario1462/sdxl-lora-training-controlnet-pose-video-kit"
     },
     {
-      "label": "Skills Kit Claude",
+      "label": "Skills Kit",
       "quadrant": 2,
       "ring": 2,
       "moved": 2,
-      "active": true,
-      "link": "https://github.com/teresamelendez/kling-ai-video-luma-dream-machine-kit"
-    },
-    {
-      "label": "Agent Skills Kit",
-      "quadrant": 2,
-      "ring": 2,
-      "moved": 0,
       "active": true,
       "link": "https://github.com/teresamelendez/kling-ai-video-luma-dream-machine-kit"
     },
@@ -65,17 +57,33 @@
       "label": "Kit Claude Code",
       "quadrant": 2,
       "ring": 2,
-      "moved": 2,
+      "moved": 0,
       "active": true,
       "link": "https://github.com/teresamelendez/kling-ai-video-luma-dream-machine-kit"
     },
     {
-      "label": "Cursor Codex",
+      "label": "Code Cursor Codex",
       "quadrant": 2,
       "ring": 2,
       "moved": 2,
       "active": true,
       "link": "https://github.com/teresamelendez/kling-ai-video-luma-dream-machine-kit"
+    },
+    {
+      "label": "Agent Skills",
+      "quadrant": 2,
+      "ring": 1,
+      "moved": 2,
+      "active": true,
+      "link": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+    },
+    {
+      "label": "Agent-to-Agent (A2A)",
+      "quadrant": 2,
+      "ring": 1,
+      "moved": 0,
+      "active": true,
+      "link": "https://github.com/thom-heinrich/piratecontextprotocol"
     },
     {
       "label": "Model Context Protocol",
@@ -86,14 +94,6 @@
       "link": "https://github.com/Bndrwe/bob"
     },
     {
-      "label": "Agent-to-Agent (A2A)",
-      "quadrant": 2,
-      "ring": 1,
-      "moved": 2,
-      "active": true,
-      "link": "https://github.com/thom-heinrich/piratecontextprotocol"
-    },
-    {
       "label": "Computer use",
       "quadrant": 2,
       "ring": 0,
@@ -102,10 +102,26 @@
       "link": "https://github.com/PycKamil/skyfall"
     },
     {
+      "label": "Speculative decoding",
+      "quadrant": 1,
+      "ring": 1,
+      "moved": 0,
+      "active": true,
+      "link": "https://github.com/0xSero/obliterate-model"
+    },
+    {
+      "label": "RAG",
+      "quadrant": 1,
+      "ring": 0,
+      "moved": 0,
+      "active": true,
+      "link": "https://github.com/yaojingang/AIChat"
+    },
+    {
       "label": "On-device AI",
       "quadrant": 1,
       "ring": 1,
-      "moved": -1,
+      "moved": 0,
       "active": true,
       "link": "https://github.com/henryk149/langchain-ai-sdk-kit"
     },
@@ -118,12 +134,12 @@
       "link": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/"
     },
     {
-      "label": "Speculative decoding",
-      "quadrant": 1,
-      "ring": 1,
-      "moved": 0,
+      "label": "Mixture of Experts",
+      "quadrant": 3,
+      "ring": 0,
+      "moved": 2,
       "active": true,
-      "link": "https://github.com/0xSero/obliterate-model"
+      "link": "https://github.com/erfanzar/inferrax"
     },
     {
       "label": "Interpretability",
@@ -132,22 +148,6 @@
       "moved": 0,
       "active": true,
       "link": "https://github.com/ProtectorDevastate/gated-deltanet-llm-engine"
-    },
-    {
-      "label": "RAG",
-      "quadrant": 1,
-      "ring": 0,
-      "moved": 0,
-      "active": true,
-      "link": "https://github.com/yaojingang/AIChat"
-    },
-    {
-      "label": "Quantization 1-4 bits",
-      "quadrant": 1,
-      "ring": 0,
-      "moved": 0,
-      "active": true,
-      "link": "https://github.com/0xSero/obliterate-model"
     }
   ]
 }
