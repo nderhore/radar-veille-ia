@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-28",
   "quadrants": [
     {
       "name": "Confiance & Régulation"
@@ -30,14 +30,6 @@
   ],
   "entries": [
     {
-      "label": "Production Agent",
-      "quadrant": 2,
-      "ring": 1,
-      "moved": 0,
-      "active": true,
-      "link": "https://github.com/teresamelendez/kling-ai-video-luma-dream-machine-kit"
-    },
-    {
       "label": "Video Agent",
       "quadrant": 2,
       "ring": 1,
@@ -46,36 +38,12 @@
       "link": "https://github.com/Mario1462/sdxl-lora-training-controlnet-pose-video-kit"
     },
     {
-      "label": "Kit Claude",
+      "label": "Agent Skills",
       "quadrant": 2,
-      "ring": 2,
+      "ring": 1,
       "moved": 2,
       "active": true,
-      "link": "https://github.com/teresamelendez/kling-ai-video-luma-dream-machine-kit"
-    },
-    {
-      "label": "Agent Skills Kit",
-      "quadrant": 2,
-      "ring": 2,
-      "moved": 2,
-      "active": true,
-      "link": "https://github.com/teresamelendez/kling-ai-video-luma-dream-machine-kit"
-    },
-    {
-      "label": "Code Cursor Codex",
-      "quadrant": 2,
-      "ring": 2,
-      "moved": 0,
-      "active": true,
-      "link": "https://github.com/teresamelendez/kling-ai-video-luma-dream-machine-kit"
-    },
-    {
-      "label": "Developers Building",
-      "quadrant": 2,
-      "ring": 2,
-      "moved": 2,
-      "active": true,
-      "link": "https://github.com/eko-reddy/vectara"
+      "link": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
     },
     {
       "label": "Agent-to-Agent (A2A)",
@@ -84,6 +52,38 @@
       "moved": 0,
       "active": true,
       "link": "https://github.com/thom-heinrich/piratecontextprotocol"
+    },
+    {
+      "label": "Skills Kit Claude",
+      "quadrant": 2,
+      "ring": 2,
+      "moved": 2,
+      "active": true,
+      "link": "https://github.com/teresamelendez/kling-ai-video-luma-dream-machine-kit"
+    },
+    {
+      "label": "Kit Claude Code",
+      "quadrant": 2,
+      "ring": 2,
+      "moved": 2,
+      "active": true,
+      "link": "https://github.com/teresamelendez/kling-ai-video-luma-dream-machine-kit"
+    },
+    {
+      "label": "Developers Building",
+      "quadrant": 2,
+      "ring": 2,
+      "moved": 0,
+      "active": true,
+      "link": "https://github.com/eko-reddy/vectara"
+    },
+    {
+      "label": "Codex Windsurf",
+      "quadrant": 2,
+      "ring": 2,
+      "moved": 2,
+      "active": true,
+      "link": "https://github.com/teresamelendez/kling-ai-video-luma-dream-machine-kit"
     },
     {
       "label": "Model Context Protocol",
@@ -102,14 +102,6 @@
       "link": "https://github.com/deployteampixel93/scrapybara"
     },
     {
-      "label": "On-device AI",
-      "quadrant": 1,
-      "ring": 1,
-      "moved": 0,
-      "active": true,
-      "link": "https://github.com/henryk149/langchain-ai-sdk-kit"
-    },
-    {
       "label": "Speculative decoding",
       "quadrant": 1,
       "ring": 1,
@@ -126,6 +118,22 @@
       "link": "https://github.com/malhotradarya/chatdev"
     },
     {
+      "label": "On-device AI",
+      "quadrant": 1,
+      "ring": 1,
+      "moved": 0,
+      "active": true,
+      "link": "https://github.com/henryk149/langchain-ai-sdk-kit"
+    },
+    {
+      "label": "Mixture of Experts",
+      "quadrant": 3,
+      "ring": 0,
+      "moved": 0,
+      "active": true,
+      "link": "https://github.com/erfanzar/inferrax"
+    },
+    {
       "label": "Prompt injection",
       "quadrant": 0,
       "ring": 0,
@@ -140,14 +148,6 @@
       "moved": 0,
       "active": true,
       "link": "https://github.com/ProtectorDevastate/gated-deltanet-llm-engine"
-    },
-    {
-      "label": "Mixture of Experts",
-      "quadrant": 3,
-      "ring": 0,
-      "moved": 0,
-      "active": true,
-      "link": "https://github.com/erfanzar/inferrax"
     }
   ]
 }
