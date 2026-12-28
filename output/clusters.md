@@ -2,74 +2,79 @@
 
 | Cluster | Termes caractéristiques | R | B | G² | Croissance | Nouveaux acteurs | Sources | Signal |
 |---|---|---|---|---|---|---|---|---|
-| 23 | claude, claude code, code, codex, ai, code codex | 80 | 186 | 19.53 | ×1.85 | 91% | academic, code, community, press | **rupture ?** |
-| 0 | coregold, vcc, usdt, usdt vcc, coregold usdt, ai | 17 | 33 | 6.38 | ×2.24 | 94% | code | **rupture ?** |
-| 45 | kv, cache, kv cache, key value, key, value kv | 36 | 93 | 6.21 | ×1.67 | 0% | academic, code, community |  |
-| 43 | mcp, mcp server, server, ai, mcp mcp, context protocol | 59 | 177 | 5.4 | ×1.44 | 96% | academic, code, community |  |
-| 30 | new, muse, ai, meta, app, apple | 43 | 130 | 3.76 | ×1.43 | 50% | academic, community, press |  |
-| 20 | robot, action, language action, vla, la, vision language | 58 | 185 | 3.73 | ×1.35 | 0% | academic, press, regulatory |  |
-| 44 | quantization, bit, low, low bit, precision, training | 39 | 121 | 2.95 | ×1.39 | 0% | academic, press |  |
-| 19 | harness, openai, gemini, agent, github, copilot | 55 | 185 | 2.43 | ×1.28 | 69% | academic, code, community, press |  |
-| 24 | looped, depth, looped language, transformers, looped transformers, layers | 27 | 83 | 2.15 | ×1.41 | 0% | academic |  |
-| 9 | ask hn, ask, hn, ai, hn ai, software | 39 | 128 | 2.06 | ×1.32 | 0% | community |  |
-| 4 | world, real, real world, world models, agents, world model | 69 | 244 | 1.97 | ×1.22 | 50% | academic, code, community, press |  |
-| 54 | self, improvement, self improvement, recursive, recursive self, rsi | 42 | 143 | 1.68 | ×1.27 | 0% | academic, community, press |  |
-| 22 | ai agents, agents, ai, hn, agent, work | 92 | 339 | 1.67 | ×1.17 | 87% | academic, code, community, press |  |
-| 26 | design, optimization, search, llm, problem, agent | 49 | 170 | 1.67 | ×1.25 | 0% | academic, code, community |  |
-| 46 | prompt, injection, prompt injection, attacks, security, attack | 48 | 172 | 1.19 | ×1.21 | 100% | academic, code, community |  |
-| 8 | open source, source, open, hn, ai, agent | 47 | 171 | 0.98 | ×1.19 | 88% | academic, code, community, press |  |
-| 58 | ai, says, safety, use, companies, ai safety | 97 | 374 | 0.88 | ×1.12 | 50% | academic, code, community, press |  |
-| 17 | speech, text, audio, recognition, voice, audio language | 46 | 175 | 0.52 | ×1.14 | 0% | academic, press |  |
-| 49 | reinforcement learning, reinforcement, learning, rl, learning rl, policy | 62 | 242 | 0.44 | ×1.11 | 0% | academic, code |  |
-| 42 | experts, moe, mixture experts, mixture, expert, experts moe | 26 | 97 | 0.39 | ×1.17 | 0% | academic |  |
-| 12 | hn, tell hn, agent, ai, tell, browser | 73 | 293 | 0.26 | ×1.07 | 95% | community |  |
-| 21 | video, video generation, motion, generation, video understanding, videos | 32 | 124 | 0.26 | ×1.12 | 78% | academic, code, community, press |  |
-| 3 | llm, llm agents, model llm, agents, language model, model | 101 | 412 | 0.21 | ×1.06 | 0% | academic, community |  |
-| 51 | artificial, intelligence, artificial intelligence, ai, intelligence ai, artificial analysis | 33 | 131 | 0.16 | ×1.09 | 71% | academic, code, community, press |  |
-| 53 | foundation, foundation models, tabular, tabular foundation, foundation model, model | 59 | 240 | 0.13 | ×1.06 | 0% | academic, press |  |
-| 18 | open weight, weight, open, weight models, model, weight ai | 31 | 126 | 0.07 | ×1.07 | 69% | academic, code, community, press |  |
-| 48 | research, scientific, agents, discovery, autonomous, ai | 45 | 186 | 0.05 | ×1.05 | 40% | academic, community, press |  |
-| 1 | model, language model, language models, state, steering, token | 65 | 278 | 0.0 | ×1.01 | 0% | academic, community |  |
-| 2 | vision, vision language, vlms, models vlms, visual, language models | 58 | 253 | -0.01 | ×0.99 | 0% | academic, code |  |
-| 57 | diffusion, diffusion language, language models, masked, autoregressive, masked diffusion | 28 | 123 | -0.01 | ×0.99 | 0% | academic |  |
-| 28 | memory, agent memory, agents, long term, agent, term | 50 | 221 | -0.04 | ×0.98 | 60% | academic, community, press |  |
-| 41 | retrieval, knowledge, semantic, generation, based, graph | 101 | 443 | -0.04 | ×0.98 | 0% | academic, community, press |  |
-| 56 | agentic, agentic ai, ai, systems, agent, agentic systems | 48 | 214 | -0.06 | ×0.97 | 67% | academic, code, community, press |  |
-| 25 | answer, question, answers, questions, model, answering | 51 | 229 | -0.09 | ×0.96 | 0% | academic, community, press |  |
-| 50 | coding, coding agents, agents, coding agent, agent, ai coding | 65 | 292 | -0.12 | ×0.96 | 84% | academic, code, community, press |  |
-| 59 | end, end end, agents, large, model, llm | 26 | 120 | -0.12 | ×0.94 | 0% | academic, code, community, press |  |
-| 6 | neural, networks, neural networks, network, neural network, inference | 57 | 259 | -0.16 | ×0.95 | 0% | academic, press |  |
-| 40 | anthropic, ipo, ai, anthropic ipo, openai, openai anthropic | 26 | 123 | -0.21 | ×0.92 | 39% | community, press |  |
-| 55 | skill, skills, agent, agent skills, agent skill, agents | 32 | 151 | -0.25 | ×0.92 | 100% | academic, code, press |  |
-| 14 | data, training, model, training data, language models, pretraining | 62 | 286 | -0.28 | ×0.94 | 0% | academic, community |  |
-| 15 | speculative, decoding, speculative decoding, inference, llm inference, draft | 25 | 122 | -0.36 | ×0.89 | 100% | academic, code, community |  |
-| 33 | google, data, ai, data centers, centers, data center | 37 | 178 | -0.42 | ×0.9 | 36% | academic, community, press |  |
-| 31 | multi agent, multi, agent, agent systems, systems, agents | 57 | 270 | -0.49 | ×0.91 | 0% | academic, code |  |
-| 7 | test time, time, test, time scaling, scaling, inference | 25 | 130 | -0.82 | ×0.84 | 0% | academic |  |
-| 38 | tool, agents, use, agent, tool use, tools | 48 | 239 | -0.94 | ×0.87 | 0% | academic, community |  |
-| 39 | fine tuning, fine, tuning, lora, language models, rank | 42 | 214 | -1.1 | ×0.85 | 0% | academic |  |
-| 52 | learning, inference, machine, machine learning, based, data | 68 | 334 | -1.1 | ×0.88 | 0% | academic |  |
-| 35 | distillation, teacher, student, policy, policy distillation, opd | 20 | 113 | -1.39 | ×0.77 | 0% | academic, community, press |  |
-| 5 | attention, linear, linear attention, state, recurrent, context | 19 | 113 | -1.89 | ×0.74 | 0% | academic, code, community |  |
-| 10 | benchmark, benchmarks, evaluation, introduce, agents, task | 48 | 256 | -2.06 | ×0.81 | 0% | academic |  |
-| 37 | nvidia, huang, jensen, jensen huang, ceo, china | 21 | 126 | -2.22 | ×0.73 | 40% | academic, community, press |  |
-| 11 | rewards, reinforcement, reinforcement learning, learning, verifiable rewards, verifiable | 23 | 140 | -2.66 | ×0.72 | 0% | academic |  |
-| 29 | agent, ai agent, ai, local, desktop, personal | 51 | 278 | -2.68 | ×0.79 | 85% | academic, code, community, press |  |
-| 32 | multimodal, reasoning, multimodal large, mllms, visual, models mllms | 39 | 220 | -2.7 | ×0.77 | 0% | academic |  |
-| 34 | diffusion, diffusion models, flow, generative, sampling, inference | 15 | 99 | -2.71 | ×0.67 | 0% | academic |  |
-| 36 | long horizon, horizon, long, agents, tasks, horizon tasks | 32 | 192 | -3.4 | ×0.72 | 0% | academic |  |
-| 13 | series, time series, time, forecasting, series foundation, foundation | 28 | 173 | -3.55 | ×0.7 | 0% | academic, press |  |
-| 16 | llms, large language, models llms, large, language models, llm | 128 | 697 | -6.87 | ×0.79 | 0% | academic |  |
-| 47 | decision, decision models, decisions, decision making, making, typed | 26 | 191 | -7.69 | ×0.59 | 0% | academic, community, press |  |
+| 28 | claude, claude code, code, codex, ai, code codex | 85 | 188 | 21.94 | ×1.89 | 92% | academic, code, community, press | **rupture ?** |
+| 34 | llm, llm agents, agents, agent, model llm, model | 83 | 221 | 11.54 | ×1.57 | 92% | academic, code, community | **rupture ?** |
+| 37 | computer, use, computer use, use agents, agents, ai | 35 | 84 | 6.99 | ×1.75 | 91% | academic, code, community, press | **rupture ?** |
+| 12 | ask hn, ask, hn, ai, hn ai, hn does | 56 | 138 | 10.31 | ×1.7 | 0% | community |  |
+| 15 | mcp, server, mcp server, ai, mcp mcp, cli | 66 | 185 | 7.31 | ×1.49 | 97% | academic, code, community |  |
+| 51 | robot, action, manipulation, vision, language action, vision language | 54 | 160 | 4.51 | ×1.42 | 0% | academic, press |  |
+| 43 | attention, kv, cache, kv cache, memory, key | 59 | 180 | 4.18 | ×1.37 | 0% | academic, code |  |
+| 42 | video, video generation, generation, motion, videos, video understanding | 36 | 114 | 1.99 | ×1.33 | 75% | academic, code, community, press |  |
+| 58 | foundation, foundation models, tabular, foundation model, tabular foundation, model | 67 | 230 | 1.93 | ×1.22 | 0% | academic, press |  |
+| 25 | improvement, self improvement, self, recursive self, recursive, rsi | 36 | 116 | 1.76 | ×1.31 | 0% | academic, community, press |  |
+| 19 | answer, question, language models, questions, answers, answering | 63 | 217 | 1.75 | ×1.22 | 0% | academic, press |  |
+| 49 | ai agents, agents, ai, hn, agent, work | 93 | 334 | 1.62 | ×1.17 | 85% | academic, code, community, press |  |
+| 40 | google, coregold, gemini, ai, muse, vcc | 49 | 170 | 1.26 | ×1.21 | 65% | academic, code, community, press |  |
+| 4 | open source, source, open, hn, ai, source ai | 46 | 163 | 0.93 | ×1.19 | 92% | academic, code, community, press |  |
+| 6 | hn, tell hn, tell, ai, built, agent | 76 | 284 | 0.72 | ×1.12 | 93% | community |  |
+| 41 | memory, agent memory, agents, long term, agent, term | 55 | 205 | 0.54 | ×1.13 | 83% | academic, code, community |  |
+| 56 | agentic, agentic ai, ai, systems, agent, design | 60 | 225 | 0.53 | ×1.12 | 83% | academic, code, community, press |  |
+| 45 | anthropic, ipo, ai, anthropic ipo, openai, openai anthropic | 32 | 117 | 0.43 | ×1.15 | 26% | community, press |  |
+| 5 | injection, prompt, prompt injection, security, attacks, attack | 45 | 169 | 0.39 | ×1.12 | 80% | academic, code, community, press |  |
+| 2 | multi agent, multi, agent, agent systems, systems, agents | 65 | 257 | 0.15 | ×1.06 | 100% | academic, code |  |
+| 11 | openai, new, ai, startup, says, face | 53 | 210 | 0.11 | ×1.06 | 58% | academic, code, community, press |  |
+| 36 | model, language model, llm, large, large language, model llm | 89 | 357 | 0.11 | ×1.04 | 0% | academic |  |
+| 32 | research, scientific, ai, artificial, intelligence, human | 69 | 278 | 0.07 | ×1.04 | 71% | academic, code, community, press |  |
+| 7 | speech, text, audio, language models, voice, asr | 49 | 199 | 0.03 | ×1.03 | 0% | academic, code, press |  |
+| 22 | agents, llm agents, tasks, llm, agent, task | 61 | 248 | 0.03 | ×1.03 | 0% | academic, community |  |
+| 9 | harness, harnesses, agent, agent harness, model, agent harnesses | 36 | 147 | 0.01 | ×1.03 | 60% | academic, community |  |
+| 39 | world, real, real world, world models, world model, model | 55 | 226 | 0.01 | ×1.02 | 0% | academic, community, press |  |
+| 55 | looped, depth, looped language, transformers, looped transformers, layers | 24 | 98 | 0.01 | ×1.04 | 0% | academic |  |
+| 3 | training, post, post training, model, language models, large | 45 | 186 | 0.0 | ×1.02 | 0% | academic, community |  |
+| 48 | ai, tech, safety, says, ai safety, people | 80 | 333 | 0.0 | ×1.01 | 55% | academic, community, press |  |
+| 53 | distillation, teacher, student, policy, policy distillation, self distillation | 24 | 99 | 0.0 | ×1.03 | 0% | academic, community, press |  |
+| 10 | coding, coding agents, agents, coding agent, agent, ai coding | 71 | 302 | -0.02 | ×0.99 | 88% | academic, code, community, press |  |
+| 31 | neural, networks, neural networks, network, neural network, inference | 59 | 256 | -0.08 | ×0.97 | 0% | academic |  |
+| 17 | test time, time, test, scaling, time scaling, model | 28 | 125 | -0.11 | ×0.95 | 0% | academic, press |  |
+| 35 | agent, ai agent, ai, desktop, windows, personal | 55 | 242 | -0.13 | ×0.95 | 93% | academic, code, community, press |  |
+| 33 | multimodal, multimodal large, mllms, visual, models mllms, large | 37 | 169 | -0.26 | ×0.92 | 0% | academic |  |
+| 21 | diffusion, diffusion language, masked, language models, autoregressive, masked diffusion | 36 | 165 | -0.27 | ×0.92 | 0% | academic |  |
+| 1 | 3d, blender, scene, blender ai, scenes, visual | 15 | 73 | -0.31 | ×0.88 | 0% | academic, code |  |
+| 57 | la, des, et, cnil, la cnil, le | 7 | 37 | -0.35 | ×0.83 | 0% | regulatory |  |
+| 52 | clinical, patient, medical, health, evidence, patients | 36 | 169 | -0.43 | ×0.9 | 0% | academic, community |  |
+| 23 | skill, skills, agent, agent skills, agent skill, agents | 29 | 139 | -0.49 | ×0.88 | 91% | academic, code, community |  |
+| 27 | open weight, weight, open, weight models, model, weight model | 26 | 126 | -0.51 | ×0.87 | 73% | academic, code, community, press |  |
+| 54 | experts, mixture experts, moe, mixture, experts moe, expert | 21 | 104 | -0.54 | ×0.86 | 0% | academic |  |
+| 26 | based, llm, detection, knowledge, level, llm based | 68 | 313 | -0.57 | ×0.91 | 0% | academic |  |
+| 30 | reasoning, speculative, thought, decoding, chain thought, speculative decoding | 42 | 201 | -0.69 | ×0.88 | 0% | academic, code, community, press |  |
+| 44 | quantization, low, bit, precision, low bit, resource | 29 | 143 | -0.71 | ×0.86 | 0% | academic |  |
+| 20 | rewards, reinforcement, reinforcement learning, verifiable rewards, verifiable, rlvr | 19 | 100 | -0.92 | ×0.81 | 0% | academic |  |
+| 24 | vision, vision language, vlms, models vlms, language models, visual | 54 | 260 | -0.98 | ×0.87 | 0% | academic |  |
+| 38 | reinforcement, reinforcement learning, learning, rl, learning rl, policy | 54 | 266 | -1.32 | ×0.85 | 0% | academic |  |
+| 13 | fine tuning, fine, tuning, lora, language models, training | 40 | 204 | -1.44 | ×0.83 | 0% | academic, community |  |
+| 59 | retrieval, retrieval augmented, augmented, augmented generation, rag, generation | 22 | 120 | -1.44 | ×0.78 | 0% | academic, code |  |
+| 16 | long horizon, horizon, long, agents, tasks, horizon tasks | 34 | 178 | -1.58 | ×0.81 | 0% | academic |  |
+| 0 | tool, agents, tool using, tools, tool use, agent | 37 | 199 | -2.18 | ×0.78 | 0% | academic |  |
+| 46 | data, training, data centers, centers, training data, ai | 51 | 295 | -5.14 | ×0.73 | 60% | academic, community, press |  |
+| 47 | series, time series, time, forecasting, series foundation, foundation | 24 | 162 | -5.52 | ×0.63 | 0% | academic |  |
+| 14 | inference, learning, machine, machine learning, based, bayesian | 76 | 424 | -6.03 | ×0.75 | 0% | academic, community |  |
+| 50 | decision, decision models, decisions, decision making, typed, jev | 23 | 162 | -6.38 | ×0.6 | 0% | academic, community, press |  |
+| 8 | llms, large language, models llms, large, language models, llm | 119 | 654 | -8.6 | ×0.76 | 0% | academic, code, community |  |
+| 18 | nvidia, huang, jensen, jensen huang, ceo, china | 10 | 133 | -17.69 | ×0.33 | 60% | community, press |  |
 
 ## Exemples (clusters signalés)
 
-**Cluster 23** (claude, claude code, code)
+**Cluster 28** (claude, claude code, code)
 - xuliang2024/lowb : AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.
-- GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task
-- ndragun92/gamedev-craft : Practical game development skills and guidelines for AI coding agents. Lessons from building and shipping real games. Compatible with Claude Code, Codex and other AI agents.
+- Motionsites-AI/cinematic-scroll : Cinematic Scroll Websites: make your AI agent build cinematic websites that play as you scroll. A free skill for Claude Code, Codex and Cursor, with ten scroll designs and their build prompts. By MotionSites.
+- paipiange2/ai-minigame-publisher : One-click multi-platform AI mini-game publisher Agent Skill covering 13 platforms (Douyin, Bilibili Toy, TapTap, Xiaohongshu, YouTube Playables, Roblox, etc.)
 
-**Cluster 0** (coregold, vcc, usdt)
-- awilakeface294-maker/coregold-usdt-vcc-nvidia-microsoft-openai-agent-interoperability-alliance-guide : 据路透社报道，英伟达、微软与 OpenAI 联合组建跨平台 AI 智能体数据互通联盟，Notion 率先加入——深度拆解在多平台智能体跨软件自动调用、同步上下文时，开发者与团队怎么用 CoreGold 虚拟卡 做好多账号分卡隔离与支出封顶。
-- lashbrookauda-design/coregold-usdt-vcc-fortune-brainstorm-ai-2026-agentic-shopping-ecommerce-guide : 第 6 届《财富》Brainstorm AI 峰会在旧金山举行，多位科技 CEO 预测下一购物季绝大多数消费者将使用 AI 智能体比价下单——深度解析跨境电商卖家与数字营销团队怎么用 CoreGold 虚拟卡 抢占智能体流量与海外投流先机。
-- erickluna015kmparaviaje374-crypto/coregold-usdt-vcc-workday-founder-enterprise-software-agent-workflow-billing-guide : Workday 联合创始人 Aneel Bhusri 在 Fortune Brainstorm AI 现场指出，本轮 AI 正在直接参与认知与决策，重塑企业软件工作流——深度解析现代化软件团队与出海企业在引入新一代 AI SaaS 时，怎么用 CoreGold 虚拟卡 实现敏捷采购与成本闭环。
+**Cluster 34** (llm, llm agents, agents)
+- Opus5.5 safeguards trigger when asking about Huawei GPU and local models
+- erfanzar/inferrax : Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM
+- masonzhou848/agno-agents : Agno Agents is a multi-agent framework for building and running AI agent teams. Includes agent orchestration, tool and memory management, and a Windows-ready developer CLI.
+
+**Cluster 37** (computer, use, computer use)
+- Unexpected goal drift during use of an internal model
+- deployteampixel93/scrapybara : Scrapybara is a browser automation platform that lets AI agents control cloud-hosted virtual desktops to complete web tasks.
+- DeepSeek v4.1 Flash 1214 after an hour of use
