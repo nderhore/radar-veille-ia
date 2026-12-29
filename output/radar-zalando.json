@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "quadrants": [
     {
       "name": "Confiance & Régulation"
@@ -41,7 +41,7 @@
       "label": "Agent Skills",
       "quadrant": 2,
       "ring": 1,
-      "moved": 2,
+      "moved": 0,
       "active": true,
       "link": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
     },
@@ -54,7 +54,7 @@
       "link": "https://github.com/thom-heinrich/piratecontextprotocol"
     },
     {
-      "label": "Skills Kit Claude",
+      "label": "Skills Kit",
       "quadrant": 2,
       "ring": 2,
       "moved": 2,
@@ -65,7 +65,7 @@
       "label": "Kit Claude Code",
       "quadrant": 2,
       "ring": 2,
-      "moved": 2,
+      "moved": 0,
       "active": true,
       "link": "https://github.com/teresamelendez/kling-ai-video-luma-dream-machine-kit"
     },
@@ -81,7 +81,7 @@
       "label": "Codex Windsurf",
       "quadrant": 2,
       "ring": 2,
-      "moved": 2,
+      "moved": 0,
       "active": true,
       "link": "https://github.com/teresamelendez/kling-ai-video-luma-dream-machine-kit"
     },
@@ -94,20 +94,20 @@
       "link": "https://github.com/Bndrwe/bob"
     },
     {
-      "label": "Computer use",
-      "quadrant": 2,
+      "label": "Mixture of Experts",
+      "quadrant": 3,
       "ring": 0,
       "moved": 0,
       "active": true,
-      "link": "https://github.com/deployteampixel93/scrapybara"
+      "link": "https://github.com/erfanzar/inferrax"
     },
     {
-      "label": "Speculative decoding",
-      "quadrant": 1,
+      "label": "Computer use",
+      "quadrant": 2,
       "ring": 1,
-      "moved": 0,
+      "moved": -1,
       "active": true,
-      "link": "https://github.com/0xSero/obliterate-model"
+      "link": "https://github.com/deployteampixel93/scrapybara"
     },
     {
       "label": "RAG",
@@ -118,20 +118,20 @@
       "link": "https://github.com/malhotradarya/chatdev"
     },
     {
+      "label": "Speculative decoding",
+      "quadrant": 1,
+      "ring": 1,
+      "moved": 0,
+      "active": true,
+      "link": "https://github.com/RitOnchain/llm-inference-engineering"
+    },
+    {
       "label": "On-device AI",
       "quadrant": 1,
       "ring": 1,
       "moved": 0,
       "active": true,
       "link": "https://github.com/henryk149/langchain-ai-sdk-kit"
-    },
-    {
-      "label": "Mixture of Experts",
-      "quadrant": 3,
-      "ring": 0,
-      "moved": 0,
-      "active": true,
-      "link": "https://github.com/erfanzar/inferrax"
     },
     {
       "label": "Prompt injection",
