@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "quadrants": [
     {
       "name": "Confiance & Régulation"
@@ -46,26 +46,18 @@
       "link": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
     },
     {
-      "label": "Agent-to-Agent (A2A)",
-      "quadrant": 2,
-      "ring": 1,
-      "moved": 0,
-      "active": true,
-      "link": "https://github.com/thom-heinrich/piratecontextprotocol"
-    },
-    {
       "label": "Skills Kit",
       "quadrant": 2,
       "ring": 2,
-      "moved": 2,
+      "moved": 0,
       "active": true,
       "link": "https://github.com/teresamelendez/kling-ai-video-luma-dream-machine-kit"
     },
     {
-      "label": "Kit Claude Code",
+      "label": "Kit Claude",
       "quadrant": 2,
       "ring": 2,
-      "moved": 0,
+      "moved": 2,
       "active": true,
       "link": "https://github.com/teresamelendez/kling-ai-video-luma-dream-machine-kit"
     },
@@ -86,12 +78,12 @@
       "link": "https://github.com/teresamelendez/kling-ai-video-luma-dream-machine-kit"
     },
     {
-      "label": "Model Context Protocol",
+      "label": "Agent-to-Agent (A2A)",
       "quadrant": 2,
-      "ring": 0,
+      "ring": 1,
       "moved": 0,
       "active": true,
-      "link": "https://github.com/Bndrwe/bob"
+      "link": "https://github.com/thom-heinrich/piratecontextprotocol"
     },
     {
       "label": "Mixture of Experts",
@@ -102,28 +94,12 @@
       "link": "https://github.com/erfanzar/inferrax"
     },
     {
-      "label": "Computer use",
+      "label": "Model Context Protocol",
       "quadrant": 2,
-      "ring": 1,
-      "moved": -1,
-      "active": true,
-      "link": "https://github.com/deployteampixel93/scrapybara"
-    },
-    {
-      "label": "RAG",
-      "quadrant": 1,
       "ring": 0,
       "moved": 0,
       "active": true,
-      "link": "https://github.com/malhotradarya/chatdev"
-    },
-    {
-      "label": "Speculative decoding",
-      "quadrant": 1,
-      "ring": 1,
-      "moved": 0,
-      "active": true,
-      "link": "https://github.com/RitOnchain/llm-inference-engineering"
+      "link": "https://github.com/Bndrwe/bob"
     },
     {
       "label": "On-device AI",
@@ -134,6 +110,30 @@
       "link": "https://github.com/henryk149/langchain-ai-sdk-kit"
     },
     {
+      "label": "Speculative decoding",
+      "quadrant": 1,
+      "ring": 1,
+      "moved": 0,
+      "active": true,
+      "link": "https://github.com/RitOnchain/llm-inference-engineering"
+    },
+    {
+      "label": "RAG",
+      "quadrant": 1,
+      "ring": 0,
+      "moved": 0,
+      "active": true,
+      "link": "https://github.com/malhotradarya/chatdev"
+    },
+    {
+      "label": "Computer use",
+      "quadrant": 2,
+      "ring": 1,
+      "moved": 0,
+      "active": true,
+      "link": "https://github.com/deployteampixel93/scrapybara"
+    },
+    {
       "label": "Prompt injection",
       "quadrant": 0,
       "ring": 0,
@@ -142,12 +142,12 @@
       "link": "https://github.com/valvo2999/claude-jailbreak"
     },
     {
-      "label": "Interpretability",
-      "quadrant": 0,
+      "label": "Quantization 1-4 bits",
+      "quadrant": 1,
       "ring": 0,
-      "moved": 0,
+      "moved": 2,
       "active": true,
-      "link": "https://github.com/ProtectorDevastate/gated-deltanet-llm-engine"
+      "link": "https://github.com/RitOnchain/llm-inference-engineering"
     }
   ]
 }
