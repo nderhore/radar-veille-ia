@@ -1,4 +1,4 @@
-# Note de veille du radar d'innovation IA (arrêté au 2026-12-30)
+# Note de veille du radar d'innovation IA (arrêté au 2026-12-31)
 
 | Rubrique | Valeur |
 |---|---|
@@ -6,7 +6,7 @@
 | Destinataires | CODIR, Direction technique, Product managers |
 | Version du protocole | 1.0.0 |
 | Méthode de qualification | heuristique |
-| Corpus | 2880 signaux récents, 12123 signaux de référence |
+| Corpus | 2876 signaux récents, 12307 signaux de référence |
 | Classification | Diffusion restreinte (interne) |
 
 ## 1. Synthèse exécutive
@@ -17,7 +17,7 @@
 
 ## 2. Mouvements depuis le radar précédent
 
-- Entrées nouvelles : Kit Claude, Quantization 1-4 bits
+- Entrées nouvelles : Skills Kit Claude, Kit Claude Code
 - Rapprochements du centre : aucun
 - Éloignements : aucun
 
@@ -25,20 +25,20 @@
 
 | Sujet | Quadrant | Anneau | TRL | Type | Impact | Confiance | Indice | Mouvement |
 |---|---|---|---|---|---|---|---|---|
-| Model Context Protocol | Agents & Applications | Agir | 7 | incrémentale | 5/5 | 3/5 | 0.365 | stable |
-| RAG | Infrastructure & Outillage | Agir | 7 | incrémentale | 5/5 | 3/5 | 0.270 | stable |
-| Mixture of Experts | Modèles & Techniques | Agir | 7 | incrémentale | 4/5 | 3/5 | 0.372 | stable |
-| Prompt injection | Confiance & Régulation | Agir | 7 | incrémentale | 3/5 | 3/5 | 0.237 | stable |
-| Quantization 1-4 bits | Infrastructure & Outillage | Agir | 7 | incrémentale | 3/5 | 3/5 | 0.215 | nouveau |
+| Model Context Protocol | Agents & Applications | Agir | 7 | incrémentale | 5/5 | 3/5 | 0.367 | stable |
+| RAG | Infrastructure & Outillage | Agir | 7 | incrémentale | 5/5 | 3/5 | 0.318 | stable |
+| Mixture of Experts | Modèles & Techniques | Agir | 7 | incrémentale | 4/5 | 3/5 | 0.371 | stable |
+| Prompt injection | Confiance & Régulation | Agir | 7 | incrémentale | 3/5 | 3/5 | 0.235 | stable |
+| Quantization 1-4 bits | Infrastructure & Outillage | Agir | 7 | incrémentale | 3/5 | 3/5 | 0.217 | stable |
 | Video Agent | Agents & Applications | Préparer | 5 | radicale | 4/5 | 3/5 | 0.467 | stable |
-| Agent Skills | Agents & Applications | Préparer | 5 | incrémentale | 4/5 | 3/5 | 0.447 | stable |
-| Agent-to-Agent (A2A) | Agents & Applications | Préparer | 5 | incrémentale | 4/5 | 3/5 | 0.418 | stable |
-| Computer use | Agents & Applications | Préparer | 5 | incrémentale | 4/5 | 3/5 | 0.257 | stable |
-| On-device AI | Infrastructure & Outillage | Préparer | 5 | incrémentale | 3/5 | 3/5 | 0.323 | stable |
-| Speculative decoding | Infrastructure & Outillage | Préparer | 5 | incrémentale | 3/5 | 3/5 | 0.316 | stable |
-| Developers Building | Agents & Applications | Explorer | 4 | radicale | 5/5 | 2/5 | 0.437 | stable |
-| Skills Kit | Agents & Applications | Explorer | 4 | radicale | 4/5 | 2/5 | 0.443 | stable |
-| Kit Claude | Agents & Applications | Explorer | 4 | radicale | 4/5 | 2/5 | 0.443 | nouveau |
+| Agent Skills | Agents & Applications | Préparer | 5 | incrémentale | 4/5 | 3/5 | 0.448 | stable |
+| Agent-to-Agent (A2A) | Agents & Applications | Préparer | 5 | incrémentale | 4/5 | 3/5 | 0.436 | stable |
+| Speculative decoding | Infrastructure & Outillage | Préparer | 5 | incrémentale | 3/5 | 3/5 | 0.386 | stable |
+| On-device AI | Infrastructure & Outillage | Préparer | 5 | incrémentale | 3/5 | 3/5 | 0.291 | stable |
+| Computer use | Agents & Applications | Préparer | 5 | incrémentale | 3/5 | 3/5 | 0.281 | stable |
+| Developers Building | Agents & Applications | Explorer | 4 | radicale | 5/5 | 2/5 | 0.436 | stable |
+| Skills Kit Claude | Agents & Applications | Explorer | 4 | radicale | 4/5 | 2/5 | 0.442 | nouveau |
+| Kit Claude Code | Agents & Applications | Explorer | 4 | radicale | 4/5 | 2/5 | 0.442 | nouveau |
 | Codex Windsurf | Agents & Applications | Explorer | 4 | radicale | 4/5 | 2/5 | 0.430 | stable |
 
 Lecture des colonnes :
@@ -58,7 +58,7 @@ Lecture des colonnes :
 
 *Agents & Applications, Agir (0–6 mois), TRL 7*
 
-**Analyse.** Axe KIT-2 « Agents autonomes et automatisation des processus métier ». 129 documents récents contre 412 sur la période de référence : sujet en progression (G² = 7.4, non significatif). Présent dans : recherche, code ouvert, communauté ; maturité estimée TRL 7. Enjeu pour l'organisation : Nouvelles offres d'automatisation de bout en bout pour nos clients ; menace sur nos prestations à faible valeur ajoutée.
+**Analyse.** Axe KIT-2 « Agents autonomes et automatisation des processus métier ». 129 documents récents contre 416 sur la période de référence : sujet en progression (G² = 7.8, non significatif). Présent dans : recherche, code ouvert, communauté ; maturité estimée TRL 7. Enjeu pour l'organisation : Nouvelles offres d'automatisation de bout en bout pour nos clients ; menace sur nos prestations à faible valeur ajoutée.
 
 **Action recommandée.** Décider (KIQ-2.2) : instruire au prochain comité radar une décision d'investissement ou d'industrialisation, avec chiffrage du gain attendu et désignation d'un responsable. Question à éclairer : Quels standards d'interopérabilité entre agents s'imposent (MCP, A2A, etc.) ?
 
@@ -75,7 +75,7 @@ Lecture des colonnes :
 
 *Infrastructure & Outillage, Agir (0–6 mois), TRL 7*
 
-**Analyse.** Axe KIT-3 « Infrastructure, inférence, coûts et outillage MLOps/LLMOps ». 56 documents récents contre 203 sur la période de référence : sujet en progression (G² = 1.0, non significatif). Présent dans : recherche, code ouvert ; maturité estimée TRL 7. Enjeu pour l'organisation : Baisse du coût d'inférence et hébergement souverain : marge des offres IA et réponse aux exigences clients.
+**Analyse.** Axe KIT-3 « Infrastructure, inférence, coûts et outillage MLOps/LLMOps ». 60 documents récents contre 198 sur la période de référence : sujet en progression (G² = 3.0, non significatif). Présent dans : recherche, code ouvert ; maturité estimée TRL 7. Enjeu pour l'organisation : Baisse du coût d'inférence et hébergement souverain : marge des offres IA et réponse aux exigences clients.
 
 **Action recommandée.** Décider (KIQ-3.1) : instruire au prochain comité radar une décision d'investissement ou d'industrialisation, avec chiffrage du gain attendu et désignation d'un responsable. Question à éclairer : Quelle trajectoire du coût d'inférence par million de tokens à 18 mois ?
 
@@ -92,7 +92,7 @@ Lecture des colonnes :
 
 *Modèles & Techniques, Agir (0–6 mois), TRL 7*
 
-**Analyse.** Axe KIT-1 « Modèles de fondation et architectures d'apprentissage ». 64 documents récents contre 199 sur la période de référence : sujet en progression (G² = 4.3, non significatif). Présent dans : recherche, code ouvert, communauté ; maturité estimée TRL 7. Enjeu pour l'organisation : Qualité et coût des modèles intégrés à nos offres ; dépendance aux fournisseurs de modèles.
+**Analyse.** Axe KIT-1 « Modèles de fondation et architectures d'apprentissage ». 64 documents récents contre 205 sur la période de référence : sujet en progression (G² = 4.0, non significatif). Présent dans : recherche, code ouvert, communauté ; maturité estimée TRL 7. Enjeu pour l'organisation : Qualité et coût des modèles intégrés à nos offres ; dépendance aux fournisseurs de modèles.
 
 **Action recommandée.** Décider (KIQ-1.1) : instruire au prochain comité radar une décision d'investissement ou d'industrialisation, avec chiffrage du gain attendu et désignation d'un responsable. Question à éclairer : Quelle architecture est en passe de remplacer le Transformer dense sur nos cas d'usage ?
 
@@ -102,14 +102,14 @@ Lecture des colonnes :
 - <https://github.com/erfanzar/inferrax>
 - <https://github.com/alesha-pro/Tundra>
 - <https://github.com/RitOnchain/llm-inference-engineering>
-- <https://github.com/aktor-lab/weight-xray>
 - <https://github.com/Aero-by-AI/demiurge>
+- <https://github.com/aktor-lab/weight-xray>
 
 ### Prompt injection
 
 *Confiance & Régulation, Agir (0–6 mois), TRL 7*
 
-**Analyse.** Axe KIT-4 « Sécurité, fiabilité, conformité réglementaire et éthique de l'IA ». 38 documents récents contre 177 sur la période de référence : sujet stable (G² = -0.3). Présent dans : recherche, code ouvert, communauté ; maturité estimée TRL 7. Enjeu pour l'organisation : Conformité (AI Act, RGPD) et sécurité de nos produits IA : condition d'accès aux marchés santé et public.
+**Analyse.** Axe KIT-4 « Sécurité, fiabilité, conformité réglementaire et éthique de l'IA ». 37 documents récents contre 177 sur la période de référence : sujet stable (G² = -0.4). Présent dans : recherche, code ouvert, communauté ; maturité estimée TRL 7. Enjeu pour l'organisation : Conformité (AI Act, RGPD) et sécurité de nos produits IA : condition d'accès aux marchés santé et public.
 
 **Action recommandée.** Décider (KIQ-4.2) : instruire au prochain comité radar une décision d'investissement ou d'industrialisation, avec chiffrage du gain attendu et désignation d'un responsable. Question à éclairer : Quelles nouvelles classes d'attaques menacent nos systèmes à base de LLM ?
 
@@ -119,14 +119,14 @@ Lecture des colonnes :
 - <https://github.com/valvo2999/claude-jailbreak>
 - <https://github.com/anthod0/fast-prompt-guard>
 - <https://github.com/12123124/0prompt>
-- <http://arxiv.org/abs/2612.46389v1>
-- <http://arxiv.org/abs/2612.46006v1>
+- <http://arxiv.org/abs/2612.47747v1>
+- <http://arxiv.org/abs/2612.47668v1>
 
 ### Quantization 1-4 bits
 
 *Infrastructure & Outillage, Agir (0–6 mois), TRL 7*
 
-**Analyse.** Axe KIT-3 « Infrastructure, inférence, coûts et outillage MLOps/LLMOps ». 71 documents récents contre 320 sur la période de référence : sujet stable (G² = -0.3). Présent dans : recherche, code ouvert, communauté ; maturité estimée TRL 7. Enjeu pour l'organisation : Baisse du coût d'inférence et hébergement souverain : marge des offres IA et réponse aux exigences clients.
+**Analyse.** Axe KIT-3 « Infrastructure, inférence, coûts et outillage MLOps/LLMOps ». 76 documents récents contre 324 sur la période de référence : sujet stable (G² = 0.0). Présent dans : recherche, code ouvert, communauté ; maturité estimée TRL 7. Enjeu pour l'organisation : Baisse du coût d'inférence et hébergement souverain : marge des offres IA et réponse aux exigences clients.
 
 **Action recommandée.** Décider (KIQ-3.1) : instruire au prochain comité radar une décision d'investissement ou d'industrialisation, avec chiffrage du gain attendu et désignation d'un responsable. Question à éclairer : Quelle trajectoire du coût d'inférence par million de tokens à 18 mois ?
 
@@ -137,13 +137,13 @@ Lecture des colonnes :
 - <https://github.com/aktor-lab/weight-xray>
 - <https://github.com/yunjingyu/TruthBenchmark>
 - <https://github.com/MuhammadSadiyev/zllm>
-- <https://github.com/ProjectDMX/BigRabbit>
+- <https://github.com/AmaLS367/AmaFloat>
 
 ### Video Agent
 
 *Agents & Applications, Préparer (6–18 mois), TRL 5*
 
-**Analyse.** Axe KIT-2 « Agents autonomes et automatisation des processus métier ». 5 documents récents contre 0 sur la période de référence : sujet en forte accélération (G² = 16.5, significatif). Présent dans : recherche, code ouvert ; maturité estimée TRL 5. Enjeu pour l'organisation : Nouvelles offres d'automatisation de bout en bout pour nos clients ; menace sur nos prestations à faible valeur ajoutée.
+**Analyse.** Axe KIT-2 « Agents autonomes et automatisation des processus métier ». 5 documents récents contre 0 sur la période de référence : sujet en forte accélération (G² = 16.6, significatif). Présent dans : recherche, code ouvert ; maturité estimée TRL 5. Enjeu pour l'organisation : Nouvelles offres d'automatisation de bout en bout pour nos clients ; menace sur nos prestations à faible valeur ajoutée.
 
 **Action recommandée.** Expérimenter (KIQ-2.1) : lancer une preuve de concept limitée (4 à 6 semaines) sur un cas d'usage interne, avec un critère de succès mesurable. Question à éclairer : Quels processus métier deviennent automatisables de bout en bout par des agents ?
 
@@ -153,14 +153,14 @@ Lecture des colonnes :
 - <https://github.com/Mario1462/sdxl-lora-training-controlnet-pose-video-kit>
 - <https://github.com/jarvis2142/ai-image-generation-ai-avatar-video-kit>
 - <https://github.com/KennyHosseini35/prisma-architecture-ai-video-kit>
-- <http://arxiv.org/abs/2612.28881v1>
 - <http://arxiv.org/abs/2612.28881v2>
+- <http://arxiv.org/abs/2612.28881v1>
 
 ### Agent Skills
 
 *Agents & Applications, Préparer (6–18 mois), TRL 5*
 
-**Analyse.** Axe KIT-2 « Agents autonomes et automatisation des processus métier ». 40 documents récents contre 43 sur la période de référence : sujet en forte accélération (G² = 35.7, significatif). Présent dans : recherche, code ouvert, communauté ; maturité estimée TRL 5. Enjeu pour l'organisation : Nouvelles offres d'automatisation de bout en bout pour nos clients ; menace sur nos prestations à faible valeur ajoutée.
+**Analyse.** Axe KIT-2 « Agents autonomes et automatisation des processus métier ». 40 documents récents contre 43 sur la période de référence : sujet en forte accélération (G² = 36.5, significatif). Présent dans : recherche, code ouvert, communauté ; maturité estimée TRL 5. Enjeu pour l'organisation : Nouvelles offres d'automatisation de bout en bout pour nos clients ; menace sur nos prestations à faible valeur ajoutée.
 
 **Action recommandée.** Expérimenter (KIQ-2.1) : lancer une preuve de concept limitée (4 à 6 semaines) sur un cas d'usage interne, avec un critère de succès mesurable. Question à éclairer : Quels processus métier deviennent automatisables de bout en bout par des agents ?
 
@@ -177,7 +177,7 @@ Lecture des colonnes :
 
 *Agents & Applications, Préparer (6–18 mois), TRL 5*
 
-**Analyse.** Axe KIT-2 « Agents autonomes et automatisation des processus métier ». 11 documents récents contre 11 sur la période de référence : sujet en progression (G² = 10.5, non significatif). Présent dans : recherche, code ouvert ; maturité estimée TRL 5. Enjeu pour l'organisation : Nouvelles offres d'automatisation de bout en bout pour nos clients ; menace sur nos prestations à faible valeur ajoutée.
+**Analyse.** Axe KIT-2 « Agents autonomes et automatisation des processus métier ». 12 documents récents contre 11 sur la période de référence : sujet en forte accélération (G² = 12.7, significatif). Présent dans : recherche, code ouvert ; maturité estimée TRL 5. Enjeu pour l'organisation : Nouvelles offres d'automatisation de bout en bout pour nos clients ; menace sur nos prestations à faible valeur ajoutée.
 
 **Action recommandée.** Expérimenter (KIQ-2.2) : lancer une preuve de concept limitée (4 à 6 semaines) sur un cas d'usage interne, avec un critère de succès mesurable. Question à éclairer : Quels standards d'interopérabilité entre agents s'imposent (MCP, A2A, etc.) ?
 
@@ -190,11 +190,45 @@ Lecture des colonnes :
 - <https://github.com/dongsheikh27/google-adk>
 - <https://github.com/Cli-red/autogen>
 
+### Speculative decoding
+
+*Infrastructure & Outillage, Préparer (6–18 mois), TRL 5*
+
+**Analyse.** Axe KIT-3 « Infrastructure, inférence, coûts et outillage MLOps/LLMOps ». 43 documents récents contre 101 sur la période de référence : sujet en progression (G² = 10.0, non significatif). Présent dans : recherche, code ouvert ; maturité estimée TRL 5. Enjeu pour l'organisation : Baisse du coût d'inférence et hébergement souverain : marge des offres IA et réponse aux exigences clients.
+
+**Action recommandée.** Expérimenter (KIQ-3.1) : lancer une preuve de concept limitée (4 à 6 semaines) sur un cas d'usage interne, avec un critère de succès mesurable. Question à éclairer : Quelle trajectoire du coût d'inférence par million de tokens à 18 mois ?
+
+**KIQ adressées.** KIQ-3.1 : Quelle trajectoire du coût d'inférence par million de tokens à 18 mois ?
+
+**Preuves.**
+- <https://github.com/RitOnchain/llm-inference-engineering>
+- <http://arxiv.org/abs/2612.49068v1>
+- <http://arxiv.org/abs/2612.48839v1>
+- <http://arxiv.org/abs/2612.48743v1>
+- <http://arxiv.org/abs/2612.47992v1>
+
+### On-device AI
+
+*Infrastructure & Outillage, Préparer (6–18 mois), TRL 5*
+
+**Analyse.** Axe KIT-3 « Infrastructure, inférence, coûts et outillage MLOps/LLMOps ». 32 documents récents contre 109 sur la période de référence : sujet en progression (G² = 1.2, non significatif). Présent dans : recherche, code ouvert, communauté ; maturité estimée TRL 5. Enjeu pour l'organisation : Baisse du coût d'inférence et hébergement souverain : marge des offres IA et réponse aux exigences clients.
+
+**Action recommandée.** Expérimenter (KIQ-3.2) : lancer une preuve de concept limitée (4 à 6 semaines) sur un cas d'usage interne, avec un critère de succès mesurable. Question à éclairer : Quelles technologies permettent une IA souveraine ou embarquée (on-device) ?
+
+**KIQ adressées.** KIQ-3.2 : Quelles technologies permettent une IA souveraine ou embarquée (on-device) ?
+
+**Preuves.**
+- <https://github.com/henryk149/langchain-ai-sdk-kit>
+- <https://github.com/MuhammadSadiyev/zllm>
+- <https://www.bbc.co.uk/news/articles/cw3dd82971jgo>
+- <https://github.com/jwmoss/awesome-strix-halo>
+- <https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard>
+
 ### Computer use
 
 *Agents & Applications, Préparer (6–18 mois), TRL 5*
 
-**Analyse.** Axe KIT-2 « Agents autonomes et automatisation des processus métier ». 23 documents récents contre 80 sur la période de référence : sujet en progression (G² = 0.6, non significatif). Présent dans : recherche, code ouvert, communauté ; maturité estimée TRL 5. Enjeu pour l'organisation : Nouvelles offres d'automatisation de bout en bout pour nos clients ; menace sur nos prestations à faible valeur ajoutée.
+**Analyse.** Axe KIT-2 « Agents autonomes et automatisation des processus métier ». 25 documents récents contre 82 sur la période de référence : sujet en progression (G² = 1.3, non significatif). Présent dans : recherche, code ouvert, communauté ; maturité estimée TRL 5. Enjeu pour l'organisation : Nouvelles offres d'automatisation de bout en bout pour nos clients ; menace sur nos prestations à faible valeur ajoutée.
 
 **Action recommandée.** Expérimenter (KIQ-2.1) : lancer une preuve de concept limitée (4 à 6 semaines) sur un cas d'usage interne, avec un critère de succès mesurable. Question à éclairer : Quels processus métier deviennent automatisables de bout en bout par des agents ?
 
@@ -204,48 +238,14 @@ Lecture des colonnes :
 - <https://github.com/deployteampixel93/scrapybara>
 - <https://github.com/PycKamil/skyfall>
 - <https://github.com/lusor-ai/blood-phone>
-- <https://github.com/web-casa/divemakeup>
-- <https://github.com/shreyvaughn/osmodive>
-
-### On-device AI
-
-*Infrastructure & Outillage, Préparer (6–18 mois), TRL 5*
-
-**Analyse.** Axe KIT-3 « Infrastructure, inférence, coûts et outillage MLOps/LLMOps ». 35 documents récents contre 107 sur la période de référence : sujet en progression (G² = 2.6, non significatif). Présent dans : recherche, code ouvert, communauté ; maturité estimée TRL 5. Enjeu pour l'organisation : Baisse du coût d'inférence et hébergement souverain : marge des offres IA et réponse aux exigences clients.
-
-**Action recommandée.** Expérimenter (KIQ-3.2) : lancer une preuve de concept limitée (4 à 6 semaines) sur un cas d'usage interne, avec un critère de succès mesurable. Question à éclairer : Quelles technologies permettent une IA souveraine ou embarquée (on-device) ?
-
-**KIQ adressées.** KIQ-3.2 : Quelles technologies permettent une IA souveraine ou embarquée (on-device) ?
-
-**Preuves.**
-- <https://github.com/henryk149/langchain-ai-sdk-kit>
-- <https://github.com/MuhammadSadiyev/zllm>
-- <https://github.com/jwmoss/awesome-strix-halo>
-- <https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard>
-- <https://www.bbc.co.uk/news/articles/cw3dd82971jgo>
-
-### Speculative decoding
-
-*Infrastructure & Outillage, Préparer (6–18 mois), TRL 5*
-
-**Analyse.** Axe KIT-3 « Infrastructure, inférence, coûts et outillage MLOps/LLMOps ». 35 documents récents contre 101 sur la période de référence : sujet en progression (G² = 3.5, non significatif). Présent dans : recherche, code ouvert ; maturité estimée TRL 5. Enjeu pour l'organisation : Baisse du coût d'inférence et hébergement souverain : marge des offres IA et réponse aux exigences clients.
-
-**Action recommandée.** Expérimenter (KIQ-3.1) : lancer une preuve de concept limitée (4 à 6 semaines) sur un cas d'usage interne, avec un critère de succès mesurable. Question à éclairer : Quelle trajectoire du coût d'inférence par million de tokens à 18 mois ?
-
-**KIQ adressées.** KIQ-3.1 : Quelle trajectoire du coût d'inférence par million de tokens à 18 mois ?
-
-**Preuves.**
-- <https://github.com/RitOnchain/llm-inference-engineering>
-- <http://arxiv.org/abs/2612.47105v1>
-- <http://arxiv.org/abs/2612.47059v1>
-- <http://arxiv.org/abs/2612.46599v1>
-- <http://arxiv.org/abs/2612.46503v1>
+- <https://github.com/vibheksoni/skydive-sdk>
+- <https://github.com/robzilla1738/blood-computer-use>
 
 ### Developers Building
 
 *Agents & Applications, Explorer (18–36 mois), TRL 4*
 
-**Analyse.** Axe KIT-2 « Agents autonomes et automatisation des processus métier ». 8 documents récents contre 0 sur la période de référence : sujet en forte accélération (G² = 26.4, significatif). Présent dans : code ouvert ; maturité estimée TRL 4. Enjeu pour l'organisation : Nouvelles offres d'automatisation de bout en bout pour nos clients ; menace sur nos prestations à faible valeur ajoutée.
+**Analyse.** Axe KIT-2 « Agents autonomes et automatisation des processus métier ». 8 documents récents contre 0 sur la période de référence : sujet en forte accélération (G² = 26.6, significatif). Présent dans : code ouvert ; maturité estimée TRL 4. Enjeu pour l'organisation : Nouvelles offres d'automatisation de bout en bout pour nos clients ; menace sur nos prestations à faible valeur ajoutée.
 
 **Action recommandée.** Approfondir (KIQ-2.2) : rédiger une fiche d'analyse, identifier 2 ou 3 acteurs ou laboratoires de référence et renforcer la collecte sur ce sujet. Question à éclairer : Quels standards d'interopérabilité entre agents s'imposent (MCP, A2A, etc.) ?
 
@@ -258,11 +258,11 @@ Lecture des colonnes :
 - <https://github.com/Ilhamyildiz62/make-mcp>
 - <https://github.com/paul-wallac3470/dspy>
 
-### Skills Kit
+### Skills Kit Claude
 
 *Agents & Applications, Explorer (18–36 mois), TRL 4*
 
-**Analyse.** Axe KIT-2 « Agents autonomes et automatisation des processus métier ». 14 documents récents contre 0 sur la période de référence : sujet en forte accélération (G² = 46.3, significatif). Présent dans : code ouvert ; maturité estimée TRL 4. Enjeu pour l'organisation : Nouvelles offres d'automatisation de bout en bout pour nos clients ; menace sur nos prestations à faible valeur ajoutée.
+**Analyse.** Axe KIT-2 « Agents autonomes et automatisation des processus métier ». 14 documents récents contre 0 sur la période de référence : sujet en forte accélération (G² = 46.6, significatif). Présent dans : code ouvert ; maturité estimée TRL 4. Enjeu pour l'organisation : Nouvelles offres d'automatisation de bout en bout pour nos clients ; menace sur nos prestations à faible valeur ajoutée.
 
 **Action recommandée.** Approfondir (KIQ-2.1) : rédiger une fiche d'analyse, identifier 2 ou 3 acteurs ou laboratoires de référence et renforcer la collecte sur ce sujet. Question à éclairer : Quels processus métier deviennent automatisables de bout en bout par des agents ?
 
@@ -275,11 +275,11 @@ Lecture des colonnes :
 - <https://github.com/EstebanHartman68/solana-security-kit>
 - <https://github.com/checksumsilverline3788/ai-agent-dart-kit>
 
-### Kit Claude
+### Kit Claude Code
 
 *Agents & Applications, Explorer (18–36 mois), TRL 4*
 
-**Analyse.** Axe KIT-2 « Agents autonomes et automatisation des processus métier ». 14 documents récents contre 0 sur la période de référence : sujet en forte accélération (G² = 46.3, significatif). Présent dans : code ouvert ; maturité estimée TRL 4. Enjeu pour l'organisation : Nouvelles offres d'automatisation de bout en bout pour nos clients ; menace sur nos prestations à faible valeur ajoutée.
+**Analyse.** Axe KIT-2 « Agents autonomes et automatisation des processus métier ». 14 documents récents contre 0 sur la période de référence : sujet en forte accélération (G² = 46.6, significatif). Présent dans : code ouvert ; maturité estimée TRL 4. Enjeu pour l'organisation : Nouvelles offres d'automatisation de bout en bout pour nos clients ; menace sur nos prestations à faible valeur ajoutée.
 
 **Action recommandée.** Approfondir (KIQ-2.1) : rédiger une fiche d'analyse, identifier 2 ou 3 acteurs ou laboratoires de référence et renforcer la collecte sur ce sujet. Question à éclairer : Quels processus métier deviennent automatisables de bout en bout par des agents ?
 
@@ -296,7 +296,7 @@ Lecture des colonnes :
 
 *Agents & Applications, Explorer (18–36 mois), TRL 4*
 
-**Analyse.** Axe KIT-2 « Agents autonomes et automatisation des processus métier ». 15 documents récents contre 1 sur la période de référence : sujet en forte accélération (G² = 42.5, significatif). Présent dans : code ouvert ; maturité estimée TRL 4. Enjeu pour l'organisation : Nouvelles offres d'automatisation de bout en bout pour nos clients ; menace sur nos prestations à faible valeur ajoutée.
+**Analyse.** Axe KIT-2 « Agents autonomes et automatisation des processus métier ». 15 documents récents contre 1 sur la période de référence : sujet en forte accélération (G² = 42.9, significatif). Présent dans : code ouvert ; maturité estimée TRL 4. Enjeu pour l'organisation : Nouvelles offres d'automatisation de bout en bout pour nos clients ; menace sur nos prestations à faible valeur ajoutée.
 
 **Action recommandée.** Approfondir (KIQ-2.1) : rédiger une fiche d'analyse, identifier 2 ou 3 acteurs ou laboratoires de référence et renforcer la collecte sur ce sujet. Question à éclairer : Quels processus métier deviennent automatisables de bout en bout par des agents ?
 

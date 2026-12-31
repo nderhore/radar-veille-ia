@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "quadrants": [
     {
       "name": "Confiance & Régulation"
@@ -46,15 +46,15 @@
       "link": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
     },
     {
-      "label": "Skills Kit",
+      "label": "Skills Kit Claude",
       "quadrant": 2,
       "ring": 2,
-      "moved": 0,
+      "moved": 2,
       "active": true,
       "link": "https://github.com/teresamelendez/kling-ai-video-luma-dream-machine-kit"
     },
     {
-      "label": "Kit Claude",
+      "label": "Kit Claude Code",
       "quadrant": 2,
       "ring": 2,
       "moved": 2,
@@ -70,6 +70,14 @@
       "link": "https://github.com/eko-reddy/vectara"
     },
     {
+      "label": "Agent-to-Agent (A2A)",
+      "quadrant": 2,
+      "ring": 1,
+      "moved": 0,
+      "active": true,
+      "link": "https://github.com/thom-heinrich/piratecontextprotocol"
+    },
+    {
       "label": "Codex Windsurf",
       "quadrant": 2,
       "ring": 2,
@@ -78,12 +86,12 @@
       "link": "https://github.com/teresamelendez/kling-ai-video-luma-dream-machine-kit"
     },
     {
-      "label": "Agent-to-Agent (A2A)",
-      "quadrant": 2,
+      "label": "Speculative decoding",
+      "quadrant": 1,
       "ring": 1,
       "moved": 0,
       "active": true,
-      "link": "https://github.com/thom-heinrich/piratecontextprotocol"
+      "link": "https://github.com/RitOnchain/llm-inference-engineering"
     },
     {
       "label": "Mixture of Experts",
@@ -102,28 +110,20 @@
       "link": "https://github.com/Bndrwe/bob"
     },
     {
-      "label": "On-device AI",
-      "quadrant": 1,
-      "ring": 1,
-      "moved": 0,
-      "active": true,
-      "link": "https://github.com/henryk149/langchain-ai-sdk-kit"
-    },
-    {
-      "label": "Speculative decoding",
-      "quadrant": 1,
-      "ring": 1,
-      "moved": 0,
-      "active": true,
-      "link": "https://github.com/RitOnchain/llm-inference-engineering"
-    },
-    {
       "label": "RAG",
       "quadrant": 1,
       "ring": 0,
       "moved": 0,
       "active": true,
       "link": "https://github.com/malhotradarya/chatdev"
+    },
+    {
+      "label": "On-device AI",
+      "quadrant": 1,
+      "ring": 1,
+      "moved": 0,
+      "active": true,
+      "link": "https://github.com/henryk149/langchain-ai-sdk-kit"
     },
     {
       "label": "Computer use",
@@ -145,7 +145,7 @@
       "label": "Quantization 1-4 bits",
       "quadrant": 1,
       "ring": 0,
-      "moved": 2,
+      "moved": 0,
       "active": true,
       "link": "https://github.com/RitOnchain/llm-inference-engineering"
     }

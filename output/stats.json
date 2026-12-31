@@ -1,24 +1,30 @@
 {
-  "signaux_total": 29707,
+  "signaux_total": 30000,
   "par_source": {
-    "arxiv": 24290,
-    "hackernews": 2842,
-    "github": 1499,
-    "rss:TechCrunch : AI": 719,
+    "arxiv": 24521,
+    "hackernews": 2883,
+    "github": 1519,
+    "rss:TechCrunch : AI": 720,
     "rss:Hugging Face Blog": 163,
     "rss:MIT Technology Review : AI": 82,
     "rss:CNIL : Actualités": 57,
     "rss:Google DeepMind Blog": 55
   },
   "par_axe": {
-    "KIT-1": 11367,
-    "KIT-2": 11197,
-    "KIT-3": 3668,
-    "KIT-4": 2735,
-    "hors périmètre": 740
+    "KIT-1": 11499,
+    "KIT-2": 11292,
+    "KIT-3": 3701,
+    "KIT-4": 2767,
+    "hors périmètre": 741
   },
   "verdicts": {},
   "executions": [
+    {
+      "run_at": "2026-12-31T12:57:07.551358+00:00",
+      "collected": 741,
+      "inserted": 293,
+      "errors": "[]"
+    },
     {
       "run_at": "2026-12-30T12:39:25.784578+00:00",
       "collected": 606,
@@ -72,13 +78,7 @@
       "collected": 801,
       "inserted": 310,
       "errors": "[]"
-    },
-    {
-      "run_at": "2026-12-17T11:32:51.529242+00:00",
-      "collected": 712,
-      "inserted": 297,
-      "errors": "[]"
     }
   ],
-  "radars_archives": 60
+  "radars_archives": 61
 }
