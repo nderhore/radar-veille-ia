@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "quadrants": [
     {
       "name": "Confiance & Régulation"
@@ -30,23 +30,15 @@
   ],
   "entries": [
     {
-      "label": "Video Agent",
+      "label": "Agent-to-Agent (A2A)",
       "quadrant": 2,
       "ring": 1,
       "moved": 0,
       "active": true,
-      "link": "https://github.com/Mario1462/sdxl-lora-training-controlnet-pose-video-kit"
+      "link": "https://github.com/thom-heinrich/piratecontextprotocol"
     },
     {
-      "label": "Agent Skills",
-      "quadrant": 2,
-      "ring": 1,
-      "moved": 0,
-      "active": true,
-      "link": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
-    },
-    {
-      "label": "Skills Kit Claude",
+      "label": "Production Agent Skills",
       "quadrant": 2,
       "ring": 2,
       "moved": 2,
@@ -55,6 +47,22 @@
     },
     {
       "label": "Kit Claude Code",
+      "quadrant": 2,
+      "ring": 2,
+      "moved": 0,
+      "active": true,
+      "link": "https://github.com/teresamelendez/kling-ai-video-luma-dream-machine-kit"
+    },
+    {
+      "label": "Skills Kit Claude",
+      "quadrant": 2,
+      "ring": 2,
+      "moved": 0,
+      "active": true,
+      "link": "https://github.com/teresamelendez/kling-ai-video-luma-dream-machine-kit"
+    },
+    {
+      "label": "Agent Skills Kit",
       "quadrant": 2,
       "ring": 2,
       "moved": 2,
@@ -70,12 +78,12 @@
       "link": "https://github.com/eko-reddy/vectara"
     },
     {
-      "label": "Agent-to-Agent (A2A)",
-      "quadrant": 2,
-      "ring": 1,
-      "moved": 0,
+      "label": "Speculative decoding",
+      "quadrant": 1,
+      "ring": 0,
+      "moved": 1,
       "active": true,
-      "link": "https://github.com/thom-heinrich/piratecontextprotocol"
+      "link": "https://github.com/RitOnchain/llm-inference-engineering"
     },
     {
       "label": "Codex Windsurf",
@@ -84,14 +92,6 @@
       "moved": 0,
       "active": true,
       "link": "https://github.com/teresamelendez/kling-ai-video-luma-dream-machine-kit"
-    },
-    {
-      "label": "Speculative decoding",
-      "quadrant": 1,
-      "ring": 1,
-      "moved": 0,
-      "active": true,
-      "link": "https://github.com/RitOnchain/llm-inference-engineering"
     },
     {
       "label": "Mixture of Experts",
@@ -118,20 +118,20 @@
       "link": "https://github.com/malhotradarya/chatdev"
     },
     {
+      "label": "Computer use",
+      "quadrant": 2,
+      "ring": 1,
+      "moved": 0,
+      "active": true,
+      "link": "https://github.com/KinGao294/voicedive"
+    },
+    {
       "label": "On-device AI",
       "quadrant": 1,
       "ring": 1,
       "moved": 0,
       "active": true,
       "link": "https://github.com/henryk149/langchain-ai-sdk-kit"
-    },
-    {
-      "label": "Computer use",
-      "quadrant": 2,
-      "ring": 1,
-      "moved": 0,
-      "active": true,
-      "link": "https://github.com/deployteampixel93/scrapybara"
     },
     {
       "label": "Prompt injection",
@@ -142,12 +142,12 @@
       "link": "https://github.com/valvo2999/claude-jailbreak"
     },
     {
-      "label": "Quantization 1-4 bits",
-      "quadrant": 1,
+      "label": "Interpretability",
+      "quadrant": 0,
       "ring": 0,
-      "moved": 0,
+      "moved": 2,
       "active": true,
-      "link": "https://github.com/RitOnchain/llm-inference-engineering"
+      "link": "https://github.com/Aero-by-AI/demiurge"
     }
   ]
 }
